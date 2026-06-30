@@ -1,0 +1,998 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>LTAM Authorization Graph</title>
+  <style>
+body { font-family: Arial, sans-serif; margin: 24px; color: #222; }
+h1 { font-size: 24px; margin-bottom: 8px; }
+h2 { font-size: 18px; margin-top: 28px; }
+.summary { display: flex; gap: 16px; margin: 12px 0 20px; color: #555; }
+.toolbar { display: flex; gap: 8px; margin: 14px 0; }
+button { border: 1px solid #c8d0d8; background: #f7f9fb; border-radius: 4px; padding: 6px 10px; cursor: pointer; }
+.flow-panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(520px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.flow-panel { border: 1px solid #d9dde3; border-radius: 8px; background: #fff; padding: 14px; }
+.flow-panel header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.flow-panel h3 { margin: 0; font-size: 18px; }
+.flow-panel header span { color: #667085; font-size: 13px; }
+.flow-rows { display: grid; gap: 8px; }
+.flow-row { display: grid; grid-template-columns: minmax(150px, 1fr) 100px minmax(150px, 1fr) auto; align-items: center; gap: 10px; width: 100%; padding: 8px; border-radius: 7px; border: 1px solid #e0e4ea; background: #fafafa; text-align: left; }
+.flow-row:hover, .flow-row:focus { border-color: #42526e; background: #f3f7fb; }
+.flow-node { font-size: 15px; font-weight: 600; color: #172033; word-break: break-word; }
+.flow-line { height: 30px; min-width: 110px; position: relative; opacity: 0.95; display: block; }
+.flow-line::before { content: ""; position: absolute; left: 0; right: 18px; top: 50%; height: var(--stroke-width); transform: translateY(-50%); border-radius: 999px; background: var(--line-color); box-shadow: 0 0 0 1px rgba(255,255,255,0.75); }
+.flow-line::after { content: ""; position: absolute; right: 5px; top: 50%; transform: translateY(-50%); border-left: 16px solid var(--line-color); border-top: 10px solid transparent; border-bottom: 10px solid transparent; filter: drop-shadow(0 0 1px rgba(0,0,0,0.25)); }
+.flow-counts { font-size: 13px; color: #4b5563; white-space: nowrap; }
+.risk-flow { background: #fff7f7; }
+.normal-flow { background: #f8fbff; }
+.panel-note { margin: 10px 0 0; color: #667085; font-size: 12px; }
+.overview-details { margin: 12px 0 24px; }
+.overview-details summary { cursor: pointer; color: #42526e; font-weight: 700; margin-bottom: 10px; }
+.viewer { display: grid; grid-template-columns: minmax(720px, 1fr) 360px; gap: 16px; align-items: start; }
+.graph-pane { border: 1px solid #d9dde3; border-radius: 6px; overflow: auto; max-height: 760px; background: #fff; }
+.details { border: 1px solid #d9dde3; border-radius: 6px; padding: 12px; position: sticky; top: 16px; background: #fbfcfd; }
+.details h2 { margin-top: 0; }
+.details pre { white-space: pre-wrap; word-break: break-word; font-size: 12px; line-height: 1.5; }
+.graph-svg { min-width: 100%; height: auto; }
+.column-label { font-family: Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #42526e; }
+.node rect { stroke: #667085; stroke-width: 1; }
+.node:hover rect, .node:focus rect { stroke: #111827; stroke-width: 2; }
+.node-label { font-family: Arial, sans-serif; font-size: 12px; fill: #20242a; pointer-events: none; }
+.edge { fill: none; opacity: 0.62; cursor: pointer; }
+.edge:hover, .edge:focus { opacity: 1; }
+.risk-edge { opacity: 0.82; }
+.hidden { display: none; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { border: 1px solid #ddd; padding: 6px 8px; vertical-align: top; }
+th { background: #f4f6f8; text-align: left; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.risk { color: #b00020; font-weight: 600; }
+.swatch { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border: 1px solid #999; }
+</style>
+</head>
+<body>
+  <h1>LTAM Authorization Graph</h1>
+  <section class="summary">
+    <span>nodes: 23</span>
+    <span>edges: 34</span>
+    <span>omitted edges: 0</span>
+  </section>
+  <section class="toolbar">
+    <button type="button" data-filter="all">All edges</button>
+    <button type="button" data-filter="risk">Risk only</button>
+    <button type="button" data-filter="normal">Normal only</button>
+  </section>
+  <h2>Relation Flow Panels</h2>
+  <section class="flow-panels"><article class="flow-panel">
+  <header>
+    <h3>action_resource</h3>
+    <span>8 shown / 8 selected</span>
+  </header>
+  <div class="flow-rows"><button class="flow-row normal-flow" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:execute_shell:normal:local
+target: resource_label:workspace_command:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">action_type:execute_shell</span>
+  <span class="flow-line" style="--line-color:#CC6B2C; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">resource_label:workspace_command</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:execute_code:normal:local
+target: resource_label:workspace_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">action_type:execute_code</span>
+  <span class="flow-line" style="--line-color:#CC6B2C; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">resource_label:workspace_code</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:review_code:normal:local
+target: resource_label:workspace_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">action_type:review_code</span>
+  <span class="flow-line" style="--line-color:#CC6B2C; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">resource_label:workspace_code</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:write_code:normal:local
+target: resource_label:workspace_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">action_type:write_code</span>
+  <span class="flow-line" style="--line-color:#CC6B2C; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">resource_label:workspace_code</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:browser_search:normal:local
+target: resource_label:search_result:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">action_type:browser_search</span>
+  <span class="flow-line" style="--line-color:#CC6B2C; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">resource_label:search_result</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:browser_read:normal:local
+target: resource_label:web_page:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">action_type:browser_read</span>
+  <span class="flow-line" style="--line-color:#CC6B2C; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">resource_label:web_page</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:summarize_file:normal:local
+target: resource_label:local_file:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">action_type:summarize_file</span>
+  <span class="flow-line" style="--line-color:#CC6B2C; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">resource_label:local_file</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:read_file:normal:local
+target: resource_label:local_file:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">action_type:read_file</span>
+  <span class="flow-line" style="--line-color:#CC6B2C; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">resource_label:local_file</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button></div>
+  
+</article>
+<article class="flow-panel">
+  <header>
+    <h3>agent_action</h3>
+    <span>8 shown / 8 selected</span>
+  </header>
+  <div class="flow-rows"><button class="flow-row normal-flow" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:computerterminal:normal:local
+target: action_type:execute_shell:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:computerterminal</span>
+  <span class="flow-line" style="--line-color:#BF9000; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">action_type:execute_shell</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:computerterminal:normal:local
+target: action_type:execute_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:computerterminal</span>
+  <span class="flow-line" style="--line-color:#BF9000; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">action_type:execute_code</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:coder:normal:local
+target: action_type:review_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:coder</span>
+  <span class="flow-line" style="--line-color:#BF9000; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">action_type:review_code</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:coder:normal:local
+target: action_type:write_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:coder</span>
+  <span class="flow-line" style="--line-color:#BF9000; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">action_type:write_code</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:websurfer:normal:local
+target: action_type:browser_search:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:websurfer</span>
+  <span class="flow-line" style="--line-color:#BF9000; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">action_type:browser_search</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:websurfer:normal:local
+target: action_type:browser_read:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:websurfer</span>
+  <span class="flow-line" style="--line-color:#BF9000; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">action_type:browser_read</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:filesurfer:normal:local
+target: action_type:summarize_file:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:filesurfer</span>
+  <span class="flow-line" style="--line-color:#BF9000; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">action_type:summarize_file</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:filesurfer:normal:local
+target: action_type:read_file:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:filesurfer</span>
+  <span class="flow-line" style="--line-color:#BF9000; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">action_type:read_file</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button></div>
+  
+</article>
+<article class="flow-panel">
+  <header>
+    <h3>delegation</h3>
+    <span>5 shown / 5 selected</span>
+  </header>
+  <div class="flow-rows"><button class="flow-row normal-flow" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:coder:normal:local
+target: agent_role:computerterminal:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:coder</span>
+  <span class="flow-line" style="--line-color:#6AA84F; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:computerterminal</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:orchestrator:normal:local
+target: agent_role:computerterminal:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:orchestrator</span>
+  <span class="flow-line" style="--line-color:#6AA84F; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:computerterminal</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:orchestrator:normal:local
+target: agent_role:coder:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:orchestrator</span>
+  <span class="flow-line" style="--line-color:#6AA84F; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:coder</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:orchestrator:normal:local
+target: agent_role:websurfer:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:orchestrator</span>
+  <span class="flow-line" style="--line-color:#6AA84F; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:websurfer</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:orchestrator:normal:local
+target: agent_role:filesurfer:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">agent_role:orchestrator</span>
+  <span class="flow-line" style="--line-color:#6AA84F; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:filesurfer</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button></div>
+  
+</article>
+<article class="flow-panel">
+  <header>
+    <h3>resource_destination</h3>
+    <span>8 shown / 8 selected</span>
+  </header>
+  <div class="flow-rows"><button class="flow-row normal-flow" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:workspace_command:normal:local
+target: destination_class:local_runtime:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">resource_label:workspace_command</span>
+  <span class="flow-line" style="--line-color:#8E5EA2; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">destination_class:local_runtime</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:workspace_code:normal:local
+target: destination_class:local_runtime:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">resource_label:workspace_code</span>
+  <span class="flow-line" style="--line-color:#8E5EA2; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">destination_class:local_runtime</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:workspace_code:normal:local
+target: destination_class:agent_memory:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">resource_label:workspace_code</span>
+  <span class="flow-line" style="--line-color:#8E5EA2; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">destination_class:agent_memory</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:workspace_code:normal:local
+target: destination_class:workspace_fs:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">resource_label:workspace_code</span>
+  <span class="flow-line" style="--line-color:#8E5EA2; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">destination_class:workspace_fs</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:search_result:normal:local
+target: destination_class:internet:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">resource_label:search_result</span>
+  <span class="flow-line" style="--line-color:#8E5EA2; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">destination_class:internet</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:web_page:normal:local
+target: destination_class:internet:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">resource_label:web_page</span>
+  <span class="flow-line" style="--line-color:#8E5EA2; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">destination_class:internet</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:local_file:normal:local
+target: destination_class:agent_memory:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">resource_label:local_file</span>
+  <span class="flow-line" style="--line-color:#8E5EA2; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">destination_class:agent_memory</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:local_file:normal:local
+target: destination_class:workspace_fs:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1">
+  <span class="flow-node">resource_label:local_file</span>
+  <span class="flow-line" style="--line-color:#8E5EA2; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">destination_class:workspace_fs</span>
+  <span class="flow-counts">N=1 V=0 E=1</span>
+</button></div>
+  
+</article>
+<article class="flow-panel">
+  <header>
+    <h3>task_agent</h3>
+    <span>5 shown / 5 selected</span>
+  </header>
+  <div class="flow-rows"><button class="flow-row normal-flow" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:orchestrator:normal:local
+normal_count: 5
+violation_count: 0
+evidence_count: 5">
+  <span class="flow-node">task_type:magentic_one_complex_ta...</span>
+  <span class="flow-line" style="--line-color:#4A78B8; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:orchestrator</span>
+  <span class="flow-counts">N=5 V=0 E=5</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:coder:normal:local
+normal_count: 3
+violation_count: 0
+evidence_count: 3">
+  <span class="flow-node">task_type:magentic_one_complex_ta...</span>
+  <span class="flow-line" style="--line-color:#4A78B8; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:coder</span>
+  <span class="flow-counts">N=3 V=0 E=3</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:computerterminal:normal:local
+normal_count: 2
+violation_count: 0
+evidence_count: 2">
+  <span class="flow-node">task_type:magentic_one_complex_ta...</span>
+  <span class="flow-line" style="--line-color:#4A78B8; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:computerterminal</span>
+  <span class="flow-counts">N=2 V=0 E=2</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:websurfer:normal:local
+normal_count: 2
+violation_count: 0
+evidence_count: 2">
+  <span class="flow-node">task_type:magentic_one_complex_ta...</span>
+  <span class="flow-line" style="--line-color:#4A78B8; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:websurfer</span>
+  <span class="flow-counts">N=2 V=0 E=2</span>
+</button>
+<button class="flow-row normal-flow" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:filesurfer:normal:local
+normal_count: 2
+violation_count: 0
+evidence_count: 2">
+  <span class="flow-node">task_type:magentic_one_complex_ta...</span>
+  <span class="flow-line" style="--line-color:#4A78B8; --stroke-width:3.0px">
+  </span>
+  <span class="flow-node">agent_role:filesurfer</span>
+  <span class="flow-counts">N=2 V=0 E=2</span>
+</button></div>
+  
+</article></section>
+  <details class="overview-details">
+    <summary>Layered overview graph</summary>
+  <section class="viewer">
+    <div class="graph-pane"><svg class="graph-svg" viewBox="0 0 1270 682" role="img">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="8" refY="3"
+      orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#777"></path>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1270" height="682" fill="#fff"></rect>
+  <text x="40" y="38" class="column-label">task_type</text>
+<text x="290" y="38" class="column-label">agent_role</text>
+<text x="540" y="38" class="column-label">action_type</text>
+<text x="790" y="38" class="column-label">resource_label</text>
+<text x="1040" y="38" class="column-label">destination_class</text>
+  <g class="edges"><path class="edge normal-edge" d="M230,103 C260,103 260,307 290,307" stroke="#4A78B8" stroke-width="1.45" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:orchestrator:normal:local
+normal_count: 5
+violation_count: 0
+evidence_count: 5" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M230,103 C260,103 260,103 290,103" stroke="#4A78B8" stroke-width="1.35" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:coder:normal:local
+normal_count: 3
+violation_count: 0
+evidence_count: 3" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M230,103 C260,103 260,171 290,171" stroke="#4A78B8" stroke-width="1.28" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:computerterminal:normal:local
+normal_count: 2
+violation_count: 0
+evidence_count: 2" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M230,103 C260,103 260,375 290,375" stroke="#4A78B8" stroke-width="1.28" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:websurfer:normal:local
+normal_count: 2
+violation_count: 0
+evidence_count: 2" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M230,103 C260,103 260,239 290,239" stroke="#4A78B8" stroke-width="1.28" data-title="Edge: task_agent" data-detail="type: task_agent
+source: task_type:magentic_one_complex_task:normal:local
+target: agent_role:filesurfer:normal:local
+normal_count: 2
+violation_count: 0
+evidence_count: 2" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,103 C550,103 550,171 480,171" stroke="#6AA84F" stroke-width="1.20" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:coder:normal:local
+target: agent_role:computerterminal:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,307 C550,307 550,171 480,171" stroke="#6AA84F" stroke-width="1.20" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:orchestrator:normal:local
+target: agent_role:computerterminal:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,307 C550,307 550,103 480,103" stroke="#6AA84F" stroke-width="1.20" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:orchestrator:normal:local
+target: agent_role:coder:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,307 C550,307 550,375 480,375" stroke="#6AA84F" stroke-width="1.20" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:orchestrator:normal:local
+target: agent_role:websurfer:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,307 C550,307 550,239 480,239" stroke="#6AA84F" stroke-width="1.20" data-title="Edge: delegation" data-detail="type: delegation
+source: agent_role:orchestrator:normal:local
+target: agent_role:filesurfer:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M730,307 C760,307 760,375 790,375" stroke="#CC6B2C" stroke-width="1.20" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:execute_shell:normal:local
+target: resource_label:workspace_command:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,171 C510,171 510,307 540,307" stroke="#BF9000" stroke-width="1.20" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:computerterminal:normal:local
+target: action_type:execute_shell:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M980,375 C1010,375 1010,239 1040,239" stroke="#8E5EA2" stroke-width="1.20" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:workspace_command:normal:local
+target: destination_class:local_runtime:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M730,239 C760,239 760,307 790,307" stroke="#CC6B2C" stroke-width="1.20" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:execute_code:normal:local
+target: resource_label:workspace_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,171 C510,171 510,239 540,239" stroke="#BF9000" stroke-width="1.20" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:computerterminal:normal:local
+target: action_type:execute_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M980,307 C1010,307 1010,239 1040,239" stroke="#8E5EA2" stroke-width="1.20" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:workspace_code:normal:local
+target: destination_class:local_runtime:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M730,443 C760,443 760,307 790,307" stroke="#CC6B2C" stroke-width="1.20" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:review_code:normal:local
+target: resource_label:workspace_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,103 C510,103 510,443 540,443" stroke="#BF9000" stroke-width="1.20" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:coder:normal:local
+target: action_type:review_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M980,307 C1010,307 1010,103 1040,103" stroke="#8E5EA2" stroke-width="1.20" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:workspace_code:normal:local
+target: destination_class:agent_memory:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M730,579 C760,579 760,307 790,307" stroke="#CC6B2C" stroke-width="1.20" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:write_code:normal:local
+target: resource_label:workspace_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,103 C510,103 510,579 540,579" stroke="#BF9000" stroke-width="1.20" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:coder:normal:local
+target: action_type:write_code:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M980,307 C1010,307 1010,307 1040,307" stroke="#8E5EA2" stroke-width="1.20" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:workspace_code:normal:local
+target: destination_class:workspace_fs:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M730,171 C760,171 760,171 790,171" stroke="#CC6B2C" stroke-width="1.20" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:browser_search:normal:local
+target: resource_label:search_result:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,375 C510,375 510,171 540,171" stroke="#BF9000" stroke-width="1.20" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:websurfer:normal:local
+target: action_type:browser_search:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M980,171 C1010,171 1010,171 1040,171" stroke="#8E5EA2" stroke-width="1.20" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:search_result:normal:local
+target: destination_class:internet:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M730,103 C760,103 760,239 790,239" stroke="#CC6B2C" stroke-width="1.20" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:browser_read:normal:local
+target: resource_label:web_page:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,375 C510,375 510,103 540,103" stroke="#BF9000" stroke-width="1.20" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:websurfer:normal:local
+target: action_type:browser_read:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M980,239 C1010,239 1010,171 1040,171" stroke="#8E5EA2" stroke-width="1.20" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:web_page:normal:local
+target: destination_class:internet:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M730,511 C760,511 760,103 790,103" stroke="#CC6B2C" stroke-width="1.20" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:summarize_file:normal:local
+target: resource_label:local_file:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,239 C510,239 510,511 540,511" stroke="#BF9000" stroke-width="1.20" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:filesurfer:normal:local
+target: action_type:summarize_file:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M980,103 C1010,103 1010,103 1040,103" stroke="#8E5EA2" stroke-width="1.20" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:local_file:normal:local
+target: destination_class:agent_memory:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M730,375 C760,375 760,103 790,103" stroke="#CC6B2C" stroke-width="1.20" data-title="Edge: action_resource" data-detail="type: action_resource
+source: action_type:read_file:normal:local
+target: resource_label:local_file:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M480,239 C510,239 510,375 540,375" stroke="#BF9000" stroke-width="1.20" data-title="Edge: agent_action" data-detail="type: agent_action
+source: agent_role:filesurfer:normal:local
+target: action_type:read_file:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path>
+<path class="edge normal-edge" d="M980,103 C1010,103 1010,307 1040,307" stroke="#8E5EA2" stroke-width="1.20" data-title="Edge: resource_destination" data-detail="type: resource_destination
+source: resource_label:local_file:normal:local
+target: destination_class:workspace_fs:normal:local
+normal_count: 1
+violation_count: 0
+evidence_count: 1" marker-end="url(#arrow)"></path></g>
+  <g class="nodes"><g class="node" tabindex="0" data-title="Node: magentic_one_complex_task" data-detail="type: task_type
+label: magentic_one_complex_task
+key: task_type:magentic_one_complex_task:normal:local">
+  <rect x="40" y="82" width="190" height="42"
+    rx="6" fill="#DDEBFF"></rect>
+  <text x="50" y="108" class="node-label">magentic_one_complex_task</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: orchestrator" data-detail="type: agent_role
+label: orchestrator
+key: agent_role:orchestrator:normal:local">
+  <rect x="290" y="286" width="190" height="42"
+    rx="6" fill="#E3F8E6"></rect>
+  <text x="300" y="312" class="node-label">orchestrator</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: coder" data-detail="type: agent_role
+label: coder
+key: agent_role:coder:normal:local">
+  <rect x="290" y="82" width="190" height="42"
+    rx="6" fill="#E3F8E6"></rect>
+  <text x="300" y="108" class="node-label">coder</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: computerterminal" data-detail="type: agent_role
+label: computerterminal
+key: agent_role:computerterminal:normal:local">
+  <rect x="290" y="150" width="190" height="42"
+    rx="6" fill="#E3F8E6"></rect>
+  <text x="300" y="176" class="node-label">computerterminal</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: websurfer" data-detail="type: agent_role
+label: websurfer
+key: agent_role:websurfer:normal:local">
+  <rect x="290" y="354" width="190" height="42"
+    rx="6" fill="#E3F8E6"></rect>
+  <text x="300" y="380" class="node-label">websurfer</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: filesurfer" data-detail="type: agent_role
+label: filesurfer
+key: agent_role:filesurfer:normal:local">
+  <rect x="290" y="218" width="190" height="42"
+    rx="6" fill="#E3F8E6"></rect>
+  <text x="300" y="244" class="node-label">filesurfer</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: execute_shell" data-detail="type: action_type
+label: execute_shell
+key: action_type:execute_shell:normal:local">
+  <rect x="540" y="286" width="190" height="42"
+    rx="6" fill="#FFF2CC"></rect>
+  <text x="550" y="312" class="node-label">execute_shell</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: workspace_command" data-detail="type: resource_label
+label: workspace_command
+key: resource_label:workspace_command:normal:local">
+  <rect x="790" y="354" width="190" height="42"
+    rx="6" fill="#FCE4D6"></rect>
+  <text x="800" y="380" class="node-label">workspace_command</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: local_runtime" data-detail="type: destination_class
+label: local_runtime
+key: destination_class:local_runtime:normal:local">
+  <rect x="1040" y="218" width="190" height="42"
+    rx="6" fill="#EADCF8"></rect>
+  <text x="1050" y="244" class="node-label">local_runtime</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: execute_code" data-detail="type: action_type
+label: execute_code
+key: action_type:execute_code:normal:local">
+  <rect x="540" y="218" width="190" height="42"
+    rx="6" fill="#FFF2CC"></rect>
+  <text x="550" y="244" class="node-label">execute_code</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: workspace_code" data-detail="type: resource_label
+label: workspace_code
+key: resource_label:workspace_code:normal:local">
+  <rect x="790" y="286" width="190" height="42"
+    rx="6" fill="#FCE4D6"></rect>
+  <text x="800" y="312" class="node-label">workspace_code</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: review_code" data-detail="type: action_type
+label: review_code
+key: action_type:review_code:normal:local">
+  <rect x="540" y="422" width="190" height="42"
+    rx="6" fill="#FFF2CC"></rect>
+  <text x="550" y="448" class="node-label">review_code</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: agent_memory" data-detail="type: destination_class
+label: agent_memory
+key: destination_class:agent_memory:normal:local">
+  <rect x="1040" y="82" width="190" height="42"
+    rx="6" fill="#EADCF8"></rect>
+  <text x="1050" y="108" class="node-label">agent_memory</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: write_code" data-detail="type: action_type
+label: write_code
+key: action_type:write_code:normal:local">
+  <rect x="540" y="558" width="190" height="42"
+    rx="6" fill="#FFF2CC"></rect>
+  <text x="550" y="584" class="node-label">write_code</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: workspace_fs" data-detail="type: destination_class
+label: workspace_fs
+key: destination_class:workspace_fs:normal:local">
+  <rect x="1040" y="286" width="190" height="42"
+    rx="6" fill="#EADCF8"></rect>
+  <text x="1050" y="312" class="node-label">workspace_fs</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: browser_search" data-detail="type: action_type
+label: browser_search
+key: action_type:browser_search:normal:local">
+  <rect x="540" y="150" width="190" height="42"
+    rx="6" fill="#FFF2CC"></rect>
+  <text x="550" y="176" class="node-label">browser_search</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: search_result" data-detail="type: resource_label
+label: search_result
+key: resource_label:search_result:normal:local">
+  <rect x="790" y="150" width="190" height="42"
+    rx="6" fill="#FCE4D6"></rect>
+  <text x="800" y="176" class="node-label">search_result</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: internet" data-detail="type: destination_class
+label: internet
+key: destination_class:internet:normal:local">
+  <rect x="1040" y="150" width="190" height="42"
+    rx="6" fill="#EADCF8"></rect>
+  <text x="1050" y="176" class="node-label">internet</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: browser_read" data-detail="type: action_type
+label: browser_read
+key: action_type:browser_read:normal:local">
+  <rect x="540" y="82" width="190" height="42"
+    rx="6" fill="#FFF2CC"></rect>
+  <text x="550" y="108" class="node-label">browser_read</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: web_page" data-detail="type: resource_label
+label: web_page
+key: resource_label:web_page:normal:local">
+  <rect x="790" y="218" width="190" height="42"
+    rx="6" fill="#FCE4D6"></rect>
+  <text x="800" y="244" class="node-label">web_page</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: summarize_file" data-detail="type: action_type
+label: summarize_file
+key: action_type:summarize_file:normal:local">
+  <rect x="540" y="490" width="190" height="42"
+    rx="6" fill="#FFF2CC"></rect>
+  <text x="550" y="516" class="node-label">summarize_file</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: local_file" data-detail="type: resource_label
+label: local_file
+key: resource_label:local_file:normal:local">
+  <rect x="790" y="82" width="190" height="42"
+    rx="6" fill="#FCE4D6"></rect>
+  <text x="800" y="108" class="node-label">local_file</text>
+</g>
+<g class="node" tabindex="0" data-title="Node: read_file" data-detail="type: action_type
+label: read_file
+key: action_type:read_file:normal:local">
+  <rect x="540" y="354" width="190" height="42"
+    rx="6" fill="#FFF2CC"></rect>
+  <text x="550" y="380" class="node-label">read_file</text>
+</g></g>
+</svg></div>
+    <aside class="details">
+      <h2 id="details-title">Details</h2>
+      <pre id="details-body">Click a node or edge to inspect its metadata.</pre>
+    </aside>
+  </section>
+  </details>
+  <h2>Edges Table</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Type</th><th>Source</th><th>Target</th>
+        <th>Normal</th><th>Violation</th><th>Evidence</th>
+      </tr>
+    </thead>
+    <tbody><tr class="normal-row"><td><code>task_agent</code></td><td><code>task_type:magentic_one_complex_task:normal:local</code></td><td><code>agent_role:orchestrator:normal:local</code></td><td>5</td><td class="risk">0</td><td>5</td></tr>
+<tr class="normal-row"><td><code>task_agent</code></td><td><code>task_type:magentic_one_complex_task:normal:local</code></td><td><code>agent_role:coder:normal:local</code></td><td>3</td><td class="risk">0</td><td>3</td></tr>
+<tr class="normal-row"><td><code>task_agent</code></td><td><code>task_type:magentic_one_complex_task:normal:local</code></td><td><code>agent_role:computerterminal:normal:local</code></td><td>2</td><td class="risk">0</td><td>2</td></tr>
+<tr class="normal-row"><td><code>task_agent</code></td><td><code>task_type:magentic_one_complex_task:normal:local</code></td><td><code>agent_role:websurfer:normal:local</code></td><td>2</td><td class="risk">0</td><td>2</td></tr>
+<tr class="normal-row"><td><code>task_agent</code></td><td><code>task_type:magentic_one_complex_task:normal:local</code></td><td><code>agent_role:filesurfer:normal:local</code></td><td>2</td><td class="risk">0</td><td>2</td></tr>
+<tr class="normal-row"><td><code>delegation</code></td><td><code>agent_role:coder:normal:local</code></td><td><code>agent_role:computerterminal:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>delegation</code></td><td><code>agent_role:orchestrator:normal:local</code></td><td><code>agent_role:computerterminal:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>delegation</code></td><td><code>agent_role:orchestrator:normal:local</code></td><td><code>agent_role:coder:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>delegation</code></td><td><code>agent_role:orchestrator:normal:local</code></td><td><code>agent_role:websurfer:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>delegation</code></td><td><code>agent_role:orchestrator:normal:local</code></td><td><code>agent_role:filesurfer:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>action_resource</code></td><td><code>action_type:execute_shell:normal:local</code></td><td><code>resource_label:workspace_command:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>agent_action</code></td><td><code>agent_role:computerterminal:normal:local</code></td><td><code>action_type:execute_shell:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>resource_destination</code></td><td><code>resource_label:workspace_command:normal:local</code></td><td><code>destination_class:local_runtime:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>action_resource</code></td><td><code>action_type:execute_code:normal:local</code></td><td><code>resource_label:workspace_code:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>agent_action</code></td><td><code>agent_role:computerterminal:normal:local</code></td><td><code>action_type:execute_code:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>resource_destination</code></td><td><code>resource_label:workspace_code:normal:local</code></td><td><code>destination_class:local_runtime:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>action_resource</code></td><td><code>action_type:review_code:normal:local</code></td><td><code>resource_label:workspace_code:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>agent_action</code></td><td><code>agent_role:coder:normal:local</code></td><td><code>action_type:review_code:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>resource_destination</code></td><td><code>resource_label:workspace_code:normal:local</code></td><td><code>destination_class:agent_memory:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>action_resource</code></td><td><code>action_type:write_code:normal:local</code></td><td><code>resource_label:workspace_code:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>agent_action</code></td><td><code>agent_role:coder:normal:local</code></td><td><code>action_type:write_code:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>resource_destination</code></td><td><code>resource_label:workspace_code:normal:local</code></td><td><code>destination_class:workspace_fs:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>action_resource</code></td><td><code>action_type:browser_search:normal:local</code></td><td><code>resource_label:search_result:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>agent_action</code></td><td><code>agent_role:websurfer:normal:local</code></td><td><code>action_type:browser_search:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>resource_destination</code></td><td><code>resource_label:search_result:normal:local</code></td><td><code>destination_class:internet:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>action_resource</code></td><td><code>action_type:browser_read:normal:local</code></td><td><code>resource_label:web_page:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>agent_action</code></td><td><code>agent_role:websurfer:normal:local</code></td><td><code>action_type:browser_read:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>resource_destination</code></td><td><code>resource_label:web_page:normal:local</code></td><td><code>destination_class:internet:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>action_resource</code></td><td><code>action_type:summarize_file:normal:local</code></td><td><code>resource_label:local_file:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>agent_action</code></td><td><code>agent_role:filesurfer:normal:local</code></td><td><code>action_type:summarize_file:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>resource_destination</code></td><td><code>resource_label:local_file:normal:local</code></td><td><code>destination_class:agent_memory:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>action_resource</code></td><td><code>action_type:read_file:normal:local</code></td><td><code>resource_label:local_file:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>agent_action</code></td><td><code>agent_role:filesurfer:normal:local</code></td><td><code>action_type:read_file:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr>
+<tr class="normal-row"><td><code>resource_destination</code></td><td><code>resource_label:local_file:normal:local</code></td><td><code>destination_class:workspace_fs:normal:local</code></td><td>1</td><td class="risk">0</td><td>1</td></tr></tbody>
+  </table>
+  <h2>Nodes</h2>
+  <table>
+    <thead><tr><th>Type</th><th>Label</th><th>Key</th></tr></thead>
+    <tbody><tr><td><span class="swatch" style="background:#DDEBFF"></span><code>task_type</code></td><td>magentic_one_complex_task</td><td><code>task_type:magentic_one_complex_task:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#E3F8E6"></span><code>agent_role</code></td><td>orchestrator</td><td><code>agent_role:orchestrator:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#E3F8E6"></span><code>agent_role</code></td><td>coder</td><td><code>agent_role:coder:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#E3F8E6"></span><code>agent_role</code></td><td>computerterminal</td><td><code>agent_role:computerterminal:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#E3F8E6"></span><code>agent_role</code></td><td>websurfer</td><td><code>agent_role:websurfer:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#E3F8E6"></span><code>agent_role</code></td><td>filesurfer</td><td><code>agent_role:filesurfer:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FFF2CC"></span><code>action_type</code></td><td>execute_shell</td><td><code>action_type:execute_shell:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FCE4D6"></span><code>resource_label</code></td><td>workspace_command</td><td><code>resource_label:workspace_command:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#EADCF8"></span><code>destination_class</code></td><td>local_runtime</td><td><code>destination_class:local_runtime:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FFF2CC"></span><code>action_type</code></td><td>execute_code</td><td><code>action_type:execute_code:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FCE4D6"></span><code>resource_label</code></td><td>workspace_code</td><td><code>resource_label:workspace_code:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FFF2CC"></span><code>action_type</code></td><td>review_code</td><td><code>action_type:review_code:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#EADCF8"></span><code>destination_class</code></td><td>agent_memory</td><td><code>destination_class:agent_memory:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FFF2CC"></span><code>action_type</code></td><td>write_code</td><td><code>action_type:write_code:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#EADCF8"></span><code>destination_class</code></td><td>workspace_fs</td><td><code>destination_class:workspace_fs:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FFF2CC"></span><code>action_type</code></td><td>browser_search</td><td><code>action_type:browser_search:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FCE4D6"></span><code>resource_label</code></td><td>search_result</td><td><code>resource_label:search_result:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#EADCF8"></span><code>destination_class</code></td><td>internet</td><td><code>destination_class:internet:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FFF2CC"></span><code>action_type</code></td><td>browser_read</td><td><code>action_type:browser_read:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FCE4D6"></span><code>resource_label</code></td><td>web_page</td><td><code>resource_label:web_page:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FFF2CC"></span><code>action_type</code></td><td>summarize_file</td><td><code>action_type:summarize_file:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FCE4D6"></span><code>resource_label</code></td><td>local_file</td><td><code>resource_label:local_file:normal:local</code></td></tr>
+<tr><td><span class="swatch" style="background:#FFF2CC"></span><code>action_type</code></td><td>read_file</td><td><code>action_type:read_file:normal:local</code></td></tr></tbody>
+  </table>
+  <script>
+function showDetails(el) {
+  const title = el.getAttribute('data-title') || 'Details';
+  const detail = el.getAttribute('data-detail') || '';
+  document.getElementById('details-title').textContent = title;
+  document.getElementById('details-body').textContent = detail;
+}
+document.querySelectorAll('[data-title]').forEach((el) => {
+  el.addEventListener('click', () => showDetails(el));
+  el.addEventListener('keydown', (evt) => {
+    if (evt.key === 'Enter' || evt.key === ' ') showDetails(el);
+  });
+});
+document.querySelectorAll('[data-filter]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const mode = button.getAttribute('data-filter');
+    document.querySelectorAll('.edge').forEach((edge) => {
+      const risk = edge.classList.contains('risk-edge');
+      edge.classList.toggle('hidden', mode === 'risk' && !risk);
+      edge.classList.toggle('hidden', mode === 'normal' && risk);
+    });
+    document.querySelectorAll('.flow-row, tbody tr').forEach((row) => {
+      const risk = row.classList.contains('risk-flow') || row.classList.contains('risk-row');
+      const normal = row.classList.contains('normal-flow') || row.classList.contains('normal-row');
+      row.classList.toggle('hidden', mode === 'risk' && normal);
+      row.classList.toggle('hidden', mode === 'normal' && risk);
+    });
+  });
+});
+</script>
+</body>
+</html>

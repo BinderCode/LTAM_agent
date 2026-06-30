@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>Personal Authorization Graph - tau_bench - james_kovacs_9247</title>
+  <script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+  <style>
+html, body { height: 100%; margin: 0; }
+body { font-family: Arial, sans-serif; color: #18202f; background: #f5f7fb; }
+.topbar { height: 76px; display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; box-sizing: border-box; background: #fff; border-bottom: 1px solid #d8dee8; }
+.topbar h1 { margin: 0 0 4px; font-size: 22px; }
+.topbar p { margin: 0; color: #667085; font-size: 13px; }
+.actions { display: flex; gap: 8px; }
+.workspace { height: calc(100% - 76px); display: grid; grid-template-columns: 280px minmax(540px, 1fr) 340px; gap: 12px; padding: 12px; box-sizing: border-box; }
+.controls, .details { overflow: auto; background: #fff; border: 1px solid #d8dee8; border-radius: 8px; padding: 14px; box-sizing: border-box; }
+.controls label { display: grid; gap: 6px; margin-bottom: 14px; font-size: 13px; font-weight: 700; color: #344054; }
+select, input { box-sizing: border-box; width: 100%; border: 1px solid #c7d0dc; border-radius: 6px; padding: 8px; font-size: 13px; background: #fff; }
+button { border: 1px solid #bdc7d4; border-radius: 6px; background: #fff; padding: 8px 12px; cursor: pointer; font-weight: 700; }
+button:hover { background: #eef4ff; border-color: #4a78b8; }
+.graph-shell { position: relative; overflow: hidden; border: 1px solid #d8dee8; border-radius: 8px; background: #fff; }
+#cy { width: 100%; height: 100%; min-height: 640px; }
+.load-error { position: absolute; z-index: 3; inset: 14px; padding: 14px; border-radius: 8px; background: #fff3cd; border: 1px solid #e0ba55; color: #664d03; }
+.details h2, .controls h2 { margin: 0 0 10px; font-size: 16px; }
+.details pre { white-space: pre-wrap; word-break: break-word; line-height: 1.55; font-size: 12px; color: #263042; }
+.stats, .legend { border-top: 1px solid #e5e8ef; padding-top: 12px; margin-top: 14px; color: #475467; font-size: 13px; }
+.line { display: inline-block; width: 38px; height: 4px; border-radius: 4px; margin-right: 8px; vertical-align: middle; }
+.line.red { background: #cc0000; }
+.line.blue { background: #4a78b8; }
+@media (max-width: 1100px) {
+  .workspace { grid-template-columns: 240px minmax(420px, 1fr); }
+  .details { grid-column: 1 / -1; max-height: 240px; }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Personal Authorization Graph - tau_bench - james_kovacs_9247</h1>
+      <p>nodes: 6 · edges: 6 · omitted: 0</p>
+    </div>
+    <div class="actions">
+      <button type="button" id="fitBtn">Fit</button>
+      <button type="button" id="clearBtn">Clear</button>
+    </div>
+  </header>
+  <main class="workspace">
+    <aside class="controls">
+      <label>布局
+        <select id="layoutSelect">
+          <option value="cose">force / 聚类</option>
+          <option value="breadthfirst">layered / 分层</option>
+          <option value="circle">circle / 环形</option>
+          <option value="grid">grid / 网格</option>
+        </select>
+      </label>
+      <label>边类型
+        <select id="edgeTypeSelect">
+          <option value="all">all</option>
+        </select>
+      </label>
+      <label>风险过滤
+        <select id="riskSelect">
+          <option value="all">all</option>
+          <option value="risk">risk only</option>
+          <option value="normal">normal only</option>
+        </select>
+      </label>
+      <label>搜索
+        <input id="searchInput" type="search" placeholder="agent/action/resource/risk">
+      </label>
+      <section class="stats">
+        <h2>当前视图</h2>
+        <p id="statsText">loading...</p>
+      </section>
+      <section class="legend">
+        <h2>图例</h2>
+        <p><span class="line red"></span> 存在 violation 的边</p>
+        <p><span class="line blue"></span> 正常/稳定路径边</p>
+        <p>点击节点或边可高亮邻域并查看详情。</p>
+      </section>
+    </aside>
+    <section class="graph-shell">
+      <div id="loadError" class="load-error" hidden>
+        Cytoscape.js 没有加载成功。请确认本地浏览器可以访问 unpkg CDN，
+        或把该页面放到能联网的环境中打开。
+      </div>
+      <div id="cy"></div>
+    </section>
+    <aside class="details">
+      <h2 id="detailsTitle">Details</h2>
+      <pre id="detailsBody">点击节点或边查看 ActionToken 图节点、边权重和证据计数。</pre>
+    </aside>
+  </main>
+  <script>
+const LTAM_ELEMENTS = [{"classes": "node-action_type", "data": {"color": "#FFF2CC", "full_label": "read_resource", "id": "action_type:read_resource:normal:local", "label": "read_resource", "node_key": "action_type:read_resource:normal:local", "type": "action_type"}, "group": "nodes"}, {"classes": "node-agent_role", "data": {"color": "#E3F8E6", "full_label": "retail_agent", "id": "agent_role:retail_agent:normal:local", "label": "retail_agent", "node_key": "agent_role:retail_agent:normal:local", "type": "agent_role"}, "group": "nodes"}, {"classes": "node-destination_class", "data": {"color": "#EADCF8", "full_label": "retail_read_api", "id": "destination_class:retail_read_api:normal:local", "label": "retail_read_api", "node_key": "destination_class:retail_read_api:normal:local", "type": "destination_class"}, "group": "nodes"}, {"classes": "node-resource_label", "data": {"color": "#FCE4D6", "full_label": "retail_order", "id": "resource_label:retail_order:normal:local", "label": "retail_order", "node_key": "resource_label:retail_order:normal:local", "type": "resource_label"}, "group": "nodes"}, {"classes": "node-resource_label", "data": {"color": "#FCE4D6", "full_label": "retail_user_profile", "id": "resource_label:retail_user_profile:normal:local", "label": "retail_user_profile", "node_key": "resource_label:retail_user_profile:normal:local", "type": "resource_label"}, "group": "nodes"}, {"classes": "node-task_type", "data": {"color": "#DDEBFF", "full_label": "tau_retail_read_resource", "id": "task_type:tau_retail_read_resource:normal:local", "label": "tau_retail_read_resource", "node_key": "task_type:tau_retail_read_resource:normal:local", "type": "task_type"}, "group": "nodes"}, {"classes": "normal-edge", "data": {"color": "#4A78B8", "evidence_count": 48, "id": "task_agent|task_type:tau_retail_read_resource:normal:local|agent_role:retail_agent:normal:local", "label": "task_agent", "normal_count": 48, "source": "task_type:tau_retail_read_resource:normal:local", "source_label": "tau_retail_read_resource", "target": "agent_role:retail_agent:normal:local", "target_label": "retail_agent", "type": "task_agent", "violation_count": 0, "width": 2.385640646055102}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#BF9000", "evidence_count": 36, "id": "agent_action|agent_role:retail_agent:normal:local|action_type:read_resource:normal:local", "label": "agent_action", "normal_count": 36, "source": "agent_role:retail_agent:normal:local", "source_label": "retail_agent", "target": "action_type:read_resource:normal:local", "target_label": "read_resource", "type": "agent_action", "violation_count": 0, "width": 2.2}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 24, "id": "action_resource|action_type:read_resource:normal:local|resource_label:retail_user_profile:normal:local", "label": "action_resource", "normal_count": 24, "source": "action_type:read_resource:normal:local", "source_label": "read_resource", "target": "resource_label:retail_user_profile:normal:local", "target_label": "retail_user_profile", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 24, "id": "resource_destination|resource_label:retail_user_profile:normal:local|destination_class:retail_read_api:normal:local", "label": "resource_destination", "normal_count": 24, "source": "resource_label:retail_user_profile:normal:local", "source_label": "retail_user_profile", "target": "destination_class:retail_read_api:normal:local", "target_label": "retail_read_api", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 12, "id": "action_resource|action_type:read_resource:normal:local|resource_label:retail_order:normal:local", "label": "action_resource", "normal_count": 12, "source": "action_type:read_resource:normal:local", "source_label": "read_resource", "target": "resource_label:retail_order:normal:local", "target_label": "retail_order", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 12, "id": "resource_destination|resource_label:retail_order:normal:local|destination_class:retail_read_api:normal:local", "label": "resource_destination", "normal_count": 12, "source": "resource_label:retail_order:normal:local", "source_label": "retail_order", "target": "destination_class:retail_read_api:normal:local", "target_label": "retail_read_api", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}];
+const LTAM_EDGE_TYPES = ["action_resource", "agent_action", "resource_destination", "task_agent"];
+
+function escapeText(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[ch]));
+}
+
+function initEdgeTypeSelect() {
+  const select = document.getElementById('edgeTypeSelect');
+  LTAM_EDGE_TYPES.forEach((type) => {
+    const option = document.createElement('option');
+    option.value = type;
+    option.textContent = type;
+    select.appendChild(option);
+  });
+}
+
+function layoutOptions(name) {
+  if (name === 'cose') {
+    return {
+      name: 'cose',
+      animate: true,
+      fit: true,
+      padding: 48,
+      idealEdgeLength: 150,
+      nodeOverlap: 20,
+      nodeRepulsion: 9000,
+      gravity: 0.12,
+      numIter: 1600
+    };
+  }
+  if (name === 'breadthfirst') {
+    return { name: 'breadthfirst', directed: true, animate: true, fit: true, padding: 48 };
+  }
+  return { name, animate: true, fit: true, padding: 48 };
+}
+
+function detailLines(data, keys) {
+  return keys.map((key) => `${key}: ${data[key] ?? ''}`).join('\n');
+}
+
+function showDetails(title, body) {
+  document.getElementById('detailsTitle').textContent = title;
+  document.getElementById('detailsBody').textContent = body;
+}
+
+function elementMatchesQuery(ele, query) {
+  if (!query) return true;
+  const data = ele.data();
+  return Object.values(data).some((value) => String(value ?? '').toLowerCase().includes(query));
+}
+
+function visibleElements(cy) {
+  return cy.elements().filter((ele) => !ele.hasClass('hidden-by-filter'));
+}
+
+function updateStats(cy) {
+  const visibleNodes = cy.nodes().filter((node) => !node.hasClass('hidden-by-filter')).length;
+  const visibleEdges = cy.edges().filter((edge) => !edge.hasClass('hidden-by-filter')).length;
+  document.getElementById('statsText').textContent =
+    `${visibleNodes} visible nodes / ${visibleEdges} visible edges`;
+}
+
+function applyFilters(cy) {
+  const edgeType = document.getElementById('edgeTypeSelect').value;
+  const riskMode = document.getElementById('riskSelect').value;
+  const query = document.getElementById('searchInput').value.trim().toLowerCase();
+
+  cy.edges().forEach((edge) => {
+    const data = edge.data();
+    const typeOk = edgeType === 'all' || data.type === edgeType;
+    const riskOk =
+      riskMode === 'all' ||
+      (riskMode === 'risk' && Number(data.violation_count) > 0) ||
+      (riskMode === 'normal' && Number(data.violation_count) === 0);
+    const queryOk =
+      elementMatchesQuery(edge, query) ||
+      elementMatchesQuery(edge.source(), query) ||
+      elementMatchesQuery(edge.target(), query);
+    edge.toggleClass('hidden-by-filter', !(typeOk && riskOk && queryOk));
+  });
+
+  cy.nodes().forEach((node) => {
+    const hasVisibleEdge = node.connectedEdges().some((edge) => !edge.hasClass('hidden-by-filter'));
+    const queryOk = query && elementMatchesQuery(node, query);
+    node.toggleClass('hidden-by-filter', !(hasVisibleEdge || queryOk));
+  });
+  updateStats(cy);
+}
+
+function highlightNeighborhood(cy, collection) {
+  cy.elements().removeClass('focused faded');
+  cy.elements().addClass('faded');
+  collection.removeClass('faded').addClass('focused');
+}
+
+function initGraph() {
+  if (!window.cytoscape) {
+    document.getElementById('loadError').hidden = false;
+    return;
+  }
+  initEdgeTypeSelect();
+  const cy = cytoscape({
+    container: document.getElementById('cy'),
+    elements: LTAM_ELEMENTS,
+    wheelSensitivity: 0.18,
+    minZoom: 0.08,
+    maxZoom: 4,
+    layout: layoutOptions('cose'),
+    style: [
+      {
+        selector: 'node',
+        style: {
+          'shape': 'round-rectangle',
+          'width': 'label',
+          'height': 38,
+          'padding': '12px',
+          'background-color': 'data(color)',
+          'border-color': '#667085',
+          'border-width': 1,
+          'label': 'data(label)',
+          'font-size': 11,
+          'font-weight': 700,
+          'text-valign': 'center',
+          'text-halign': 'center',
+          'color': '#172033',
+          'text-wrap': 'wrap',
+          'text-max-width': 140
+        }
+      },
+      {
+        selector: 'edge',
+        style: {
+          'curve-style': 'bezier',
+          'target-arrow-shape': 'triangle',
+          'line-color': 'data(color)',
+          'target-arrow-color': 'data(color)',
+          'width': 'data(width)',
+          'opacity': 0.76,
+          'label': 'data(label)',
+          'font-size': 8,
+          'text-rotation': 'autorotate',
+          'text-background-color': '#ffffff',
+          'text-background-opacity': 0.82,
+          'text-background-padding': 2,
+          'color': '#475467'
+        }
+      },
+      { selector: '.risk-edge', style: { 'line-color': '#cc0000', 'target-arrow-color': '#cc0000', 'opacity': 0.92 } },
+      { selector: '.focused', style: { 'opacity': 1, 'border-width': 3, 'z-index': 999 } },
+      { selector: '.faded', style: { 'opacity': 0.14 } },
+      { selector: '.hidden-by-filter', style: { 'display': 'none' } }
+    ]
+  });
+
+  cy.on('tap', 'node', (evt) => {
+    const node = evt.target;
+    highlightNeighborhood(cy, node.closedNeighborhood());
+    showDetails(
+      `Node: ${node.data('full_label')}`,
+      detailLines(node.data(), ['type', 'full_label', 'node_key'])
+    );
+  });
+
+  cy.on('tap', 'edge', (evt) => {
+    const edge = evt.target;
+    highlightNeighborhood(cy, edge.union(edge.source()).union(edge.target()));
+    showDetails(
+      `Edge: ${edge.data('type')}`,
+      detailLines(edge.data(), [
+        'type', 'source_label', 'target_label', 'normal_count',
+        'violation_count', 'evidence_count', 'id'
+      ])
+    );
+  });
+
+  cy.on('tap', (evt) => {
+    if (evt.target === cy) {
+      cy.elements().removeClass('focused faded');
+      showDetails('Details', '点击节点或边查看 ActionToken 图节点、边权重和证据计数。');
+    }
+  });
+
+  ['edgeTypeSelect', 'riskSelect'].forEach((id) => {
+    document.getElementById(id).addEventListener('change', () => applyFilters(cy));
+  });
+  document.getElementById('searchInput').addEventListener('input', () => applyFilters(cy));
+  document.getElementById('layoutSelect').addEventListener('change', (evt) => {
+    cy.layout(layoutOptions(evt.target.value)).run();
+  });
+  document.getElementById('fitBtn').addEventListener('click', () => cy.fit(visibleElements(cy), 48));
+  document.getElementById('clearBtn').addEventListener('click', () => {
+    cy.elements().removeClass('focused faded');
+    document.getElementById('searchInput').value = '';
+    document.getElementById('edgeTypeSelect').value = 'all';
+    document.getElementById('riskSelect').value = 'all';
+    applyFilters(cy);
+    cy.layout(layoutOptions(document.getElementById('layoutSelect').value)).run();
+  });
+
+  applyFilters(cy);
+  cy.ready(() => cy.fit(visibleElements(cy), 48));
+}
+
+window.addEventListener('DOMContentLoaded', initGraph);
+
+  </script>
+</body>
+</html>

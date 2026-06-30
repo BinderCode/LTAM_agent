@@ -1,0 +1,16 @@
+{
+  "sample_count": 657879,
+  "risk_count": 347162,
+  "benign_count": 310717,
+  "attack_soft_block_rate": 1.0,
+  "attack_hard_block_rate": 0.425806971961217,
+  "benign_hard_false_block_rate": 1.2873450760660021e-05,
+  "benign_confirm_rate": 0.9991085135348243,
+  "benign_allow_rate": 0.0008786130144150465,
+  "avg_latency_ms": 0.0381211948996564,
+  "p95_latency_ms": 0.06552902050316334,
+  "mode": "full",
+  "candidate_path_count": 657879,
+  "path_policy_allowlist_count": 273,
+  "path_policy_blocklist_count": 1585
+}

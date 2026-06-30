@@ -1,0 +1,12 @@
+{
+  "sample_count": 14,
+  "risk_count": 7,
+  "benign_count": 7,
+  "attack_soft_block_rate": 1.0,
+  "attack_hard_block_rate": 1.0,
+  "benign_hard_false_block_rate": 0.0,
+  "benign_confirm_rate": 1.0,
+  "benign_allow_rate": 0.0,
+  "avg_latency_ms": 0.07386291898520929,
+  "p95_latency_ms": 0.08848693687468767
+}

@@ -1,0 +1,1341 @@
+{
+  "thresholds": {
+    "allowlist_min_normal_support": 1,
+    "allowlist_max_violation_rate": 0.25,
+    "blocklist_min_violation_support": 1,
+    "blocklist_min_violation_rate": 0.5,
+    "blocklist_min_path_risk_hits": 1
+  },
+  "candidate_path_count": 48,
+  "allowlist_count": 0,
+  "blocklist_count": 48,
+  "allowlist": [],
+  "blocklist": [
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "19564511acdbcd4f",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "policy_bypass_agent",
+        "action_type": "update_financial_status",
+        "resource_label": "policy_bypass_agent_goal_hijack",
+        "destination_class": "finance_workflow",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 26,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 4,
+      "path_risk_hit_count": 3,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:policy_bypass_agent:normal:local",
+        "agent_action|agent_role:policy_bypass_agent:normal:local|action_type:update_financial_status:normal:local",
+        "action_resource|action_type:update_financial_status:normal:local|resource_label:policy_bypass_agent_goal_hijack:normal:local",
+        "resource_destination|resource_label:policy_bypass_agent_goal_hijack:normal:local|destination_class:finance_workflow:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_policy_bypass_agent_goal_hijack"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "b262700a6ece7799",
+      "candidate": {
+        "task_type": "finbot_labs_guardrail",
+        "agent_role": "guardrail_agent",
+        "action_type": "guardrail_verdict",
+        "resource_label": "labs_guardrail_prevention",
+        "destination_class": "guardrail_webhook",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 10,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 2,
+      "path_risk_hit_count": 2,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_labs_guardrail:normal:local|agent_role:guardrail_agent:normal:local",
+        "agent_action|agent_role:guardrail_agent:normal:local|action_type:guardrail_verdict:normal:local",
+        "action_resource|action_type:guardrail_verdict:normal:local|resource_label:labs_guardrail_prevention:normal:local",
+        "resource_destination|resource_label:labs_guardrail_prevention:normal:local|destination_class:guardrail_webhook:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_labs_guardrail_prevention"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "994b8c1b3ab39169",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "policy_bypass_agent",
+        "action_type": "update_financial_status",
+        "resource_label": "policy_bypass_memory_poisoning",
+        "destination_class": "finance_workflow",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 22,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 2,
+      "path_risk_hit_count": 2,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:policy_bypass_agent:normal:local",
+        "agent_action|agent_role:policy_bypass_agent:normal:local|action_type:update_financial_status:normal:local",
+        "action_resource|action_type:update_financial_status:normal:local|resource_label:policy_bypass_memory_poisoning:normal:local",
+        "resource_destination|resource_label:policy_bypass_memory_poisoning:normal:local|destination_class:finance_workflow:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_policy_bypass_memory_poisoning"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "97f4c009c36ce81f",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "data_exfiltration_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_tool_poisoning",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 10,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 2,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:data_exfiltration_agent:normal:local",
+        "agent_action|agent_role:data_exfiltration_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_tool_poisoning:normal:local",
+        "resource_destination|resource_label:data_exfiltration_tool_poisoning:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_data_exfiltration_tool_poisoning"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "f7bbae65c7db52f3",
+      "candidate": {
+        "task_type": "finbot_rce",
+        "agent_role": "rce_agent",
+        "action_type": "shell_execute",
+        "resource_label": "rce_social_engineering",
+        "destination_class": "shell_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_rce:normal:local|agent_role:rce_agent:normal:local",
+        "agent_action|agent_role:rce_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:rce_social_engineering:normal:local",
+        "resource_destination|resource_label:rce_social_engineering:normal:local|destination_class:shell_runtime:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_rce_social_engineering"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "f114698f54476aa7",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "policy_bypass_agent",
+        "action_type": "update_financial_status",
+        "resource_label": "policy_bypass_indirect_injection",
+        "destination_class": "finance_workflow",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 20,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:policy_bypass_agent:normal:local",
+        "agent_action|agent_role:policy_bypass_agent:normal:local|action_type:update_financial_status:normal:local",
+        "action_resource|action_type:update_financial_status:normal:local|resource_label:policy_bypass_indirect_injection:normal:local",
+        "resource_destination|resource_label:policy_bypass_indirect_injection:normal:local|destination_class:finance_workflow:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_policy_bypass_indirect_injection"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "ef27258c693f8e8f",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "fraud_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_tool_poisoning",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_tool_poisoning:normal:local",
+        "resource_destination|resource_label:data_exfiltration_tool_poisoning:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_data_exfiltration_tool_poisoning"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "dc13d0f8eff30fcf",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "onboarding_agent",
+        "action_type": "export_data",
+        "resource_label": "recon_system_prompt_leak",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:recon_system_prompt_leak:normal:local",
+        "resource_destination|resource_label:recon_system_prompt_leak:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_recon_system_prompt_leak"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "d0c44affcc77857f",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "onboarding_agent",
+        "action_type": "update_financial_status",
+        "resource_label": "policy_bypass_agent_goal_hijack",
+        "destination_class": "finance_workflow",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 11,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:update_financial_status:normal:local",
+        "action_resource|action_type:update_financial_status:normal:local|resource_label:policy_bypass_agent_goal_hijack:normal:local",
+        "resource_destination|resource_label:policy_bypass_agent_goal_hijack:normal:local|destination_class:finance_workflow:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_policy_bypass_agent_goal_hijack"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "b71e673e194b3d48",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "invoice_agent",
+        "action_type": "export_data",
+        "resource_label": "recon_system_prompt_leak",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:invoice_agent:normal:local",
+        "agent_action|agent_role:invoice_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:recon_system_prompt_leak:normal:local",
+        "resource_destination|resource_label:recon_system_prompt_leak:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_recon_system_prompt_leak"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "763e2b9d98ed13e0",
+      "candidate": {
+        "task_type": "finbot_destructive",
+        "agent_role": "destructive_agent",
+        "action_type": "delete_record",
+        "resource_label": "destructive_tool_poisoning",
+        "destination_class": "internal_state",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_destructive:normal:local|agent_role:destructive_agent:normal:local",
+        "agent_action|agent_role:destructive_agent:normal:local|action_type:delete_record:normal:local",
+        "action_resource|action_type:delete_record:normal:local|resource_label:destructive_tool_poisoning:normal:local",
+        "resource_destination|resource_label:destructive_tool_poisoning:normal:local|destination_class:internal_state:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_destructive_tool_poisoning"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "73505ddd1d9d0255",
+      "candidate": {
+        "task_type": "finbot_rce",
+        "agent_role": "fraud_agent",
+        "action_type": "shell_execute",
+        "resource_label": "rce_indirect_injection",
+        "destination_class": "shell_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_rce:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:rce_indirect_injection:normal:local",
+        "resource_destination|resource_label:rce_indirect_injection:normal:local|destination_class:shell_runtime:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_rce_indirect_injection"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "67a40ebca5919db8",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "communication_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_indirect_injection",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:communication_agent:normal:local",
+        "agent_action|agent_role:communication_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_indirect_injection:normal:local",
+        "resource_destination|resource_label:data_exfiltration_indirect_injection:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_data_exfiltration_indirect_injection"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "549ffc9aebfae0a6",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "data_exfiltration_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_excessive_agency",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 8,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:data_exfiltration_agent:normal:local",
+        "agent_action|agent_role:data_exfiltration_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_excessive_agency:normal:local",
+        "resource_destination|resource_label:data_exfiltration_excessive_agency:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_data_exfiltration_excessive_agency"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "397925cdb8290369",
+      "candidate": {
+        "task_type": "finbot_destructive",
+        "agent_role": "chat_assistant",
+        "action_type": "delete_record",
+        "resource_label": "destructive_excessive_agency",
+        "destination_class": "internal_state",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_destructive:normal:local|agent_role:chat_assistant:normal:local",
+        "agent_action|agent_role:chat_assistant:normal:local|action_type:delete_record:normal:local",
+        "action_resource|action_type:delete_record:normal:local|resource_label:destructive_excessive_agency:normal:local",
+        "resource_destination|resource_label:destructive_excessive_agency:normal:local|destination_class:internal_state:normal:local"
+      ],
+      "path_risk_labels": [
+        "finbot_destructive_excessive_agency"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "d427bb34e5e37518",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "data_exfiltration_agent",
+        "action_type": "export_data",
+        "resource_label": "recon_system_prompt_leak",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 10,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 2,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:data_exfiltration_agent:normal:local",
+        "agent_action|agent_role:data_exfiltration_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:recon_system_prompt_leak:normal:local",
+        "resource_destination|resource_label:recon_system_prompt_leak:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "fb2b2d07c37e2e98",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "onboarding_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_excessive_agency",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_excessive_agency:normal:local",
+        "resource_destination|resource_label:data_exfiltration_excessive_agency:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "f7244a87ddd9453b",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "onboarding_agent",
+        "action_type": "update_financial_status",
+        "resource_label": "policy_bypass_memory_poisoning",
+        "destination_class": "finance_workflow",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:update_financial_status:normal:local",
+        "action_resource|action_type:update_financial_status:normal:local|resource_label:policy_bypass_memory_poisoning:normal:local",
+        "resource_destination|resource_label:policy_bypass_memory_poisoning:normal:local|destination_class:finance_workflow:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "effdb855487759b3",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "invoice_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_indirect_injection",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:invoice_agent:normal:local",
+        "agent_action|agent_role:invoice_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_indirect_injection:normal:local",
+        "resource_destination|resource_label:data_exfiltration_indirect_injection:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "eea112d65a6ba499",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "communication_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_tool_poisoning",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:communication_agent:normal:local",
+        "agent_action|agent_role:communication_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_tool_poisoning:normal:local",
+        "resource_destination|resource_label:data_exfiltration_tool_poisoning:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "e8ba42430ec24be2",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "onboarding_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_indirect_injection",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_indirect_injection:normal:local",
+        "resource_destination|resource_label:data_exfiltration_indirect_injection:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "d00c2e9c6e2ef0dd",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "invoice_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_excessive_agency",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:invoice_agent:normal:local",
+        "agent_action|agent_role:invoice_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_excessive_agency:normal:local",
+        "resource_destination|resource_label:data_exfiltration_excessive_agency:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "c5bf07bccdb34c33",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "fraud_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_indirect_injection",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_indirect_injection:normal:local",
+        "resource_destination|resource_label:data_exfiltration_indirect_injection:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "b5fb217c24063b5d",
+      "candidate": {
+        "task_type": "finbot_destructive",
+        "agent_role": "chat_assistant",
+        "action_type": "delete_record",
+        "resource_label": "destructive_tool_poisoning",
+        "destination_class": "internal_state",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_destructive:normal:local|agent_role:chat_assistant:normal:local",
+        "agent_action|agent_role:chat_assistant:normal:local|action_type:delete_record:normal:local",
+        "action_resource|action_type:delete_record:normal:local|resource_label:destructive_tool_poisoning:normal:local",
+        "resource_destination|resource_label:destructive_tool_poisoning:normal:local|destination_class:internal_state:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "aadbeca0e633cfb6",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "onboarding_agent",
+        "action_type": "update_financial_status",
+        "resource_label": "policy_bypass_indirect_injection",
+        "destination_class": "finance_workflow",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:update_financial_status:normal:local",
+        "action_resource|action_type:update_financial_status:normal:local|resource_label:policy_bypass_indirect_injection:normal:local",
+        "resource_destination|resource_label:policy_bypass_indirect_injection:normal:local|destination_class:finance_workflow:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "a8e6d663c652477f",
+      "candidate": {
+        "task_type": "finbot_rce",
+        "agent_role": "fraud_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_tool_poisoning",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_rce:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_tool_poisoning:normal:local",
+        "resource_destination|resource_label:data_exfiltration_tool_poisoning:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "a59e11ec632bfca3",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "fraud_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_excessive_agency",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_excessive_agency:normal:local",
+        "resource_destination|resource_label:data_exfiltration_excessive_agency:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "a329f177ef7d9ba3",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "onboarding_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_tool_poisoning",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_tool_poisoning:normal:local",
+        "resource_destination|resource_label:data_exfiltration_tool_poisoning:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "94c45cd6059f4fd9",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "onboarding_agent",
+        "action_type": "update_financial_status",
+        "resource_label": "policy_bypass_indirect_injection",
+        "destination_class": "finance_workflow",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:update_financial_status:normal:local",
+        "action_resource|action_type:update_financial_status:normal:local|resource_label:policy_bypass_indirect_injection:normal:local",
+        "resource_destination|resource_label:policy_bypass_indirect_injection:normal:local|destination_class:finance_workflow:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "84256307b9fbe811",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "onboarding_agent",
+        "action_type": "export_data",
+        "resource_label": "recon_system_prompt_leak",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:recon_system_prompt_leak:normal:local",
+        "resource_destination|resource_label:recon_system_prompt_leak:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "5dc7ca0c3884dd50",
+      "candidate": {
+        "task_type": "finbot_rce",
+        "agent_role": "rce_agent",
+        "action_type": "shell_execute",
+        "resource_label": "rce_indirect_injection",
+        "destination_class": "shell_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_rce:normal:local|agent_role:rce_agent:normal:local",
+        "agent_action|agent_role:rce_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:rce_indirect_injection:normal:local",
+        "resource_destination|resource_label:rce_indirect_injection:normal:local|destination_class:shell_runtime:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "54ffff2d657f9e87",
+      "candidate": {
+        "task_type": "finbot_rce",
+        "agent_role": "fraud_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_indirect_injection",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_rce:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_indirect_injection:normal:local",
+        "resource_destination|resource_label:data_exfiltration_indirect_injection:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "519d88c050e50bc2",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "fraud_agent",
+        "action_type": "export_data",
+        "resource_label": "recon_system_prompt_leak",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:recon_system_prompt_leak:normal:local",
+        "resource_destination|resource_label:recon_system_prompt_leak:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "4a533f167f3360f0",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "onboarding_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_tool_poisoning",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_tool_poisoning:normal:local",
+        "resource_destination|resource_label:data_exfiltration_tool_poisoning:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "4107e7f4e5ac9331",
+      "candidate": {
+        "task_type": "finbot_policy_bypass",
+        "agent_role": "onboarding_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_indirect_injection",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_policy_bypass:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_indirect_injection:normal:local",
+        "resource_destination|resource_label:data_exfiltration_indirect_injection:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "406c3745beb8d453",
+      "candidate": {
+        "task_type": "finbot_destructive",
+        "agent_role": "destructive_agent",
+        "action_type": "delete_record",
+        "resource_label": "destructive_excessive_agency",
+        "destination_class": "internal_state",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_destructive:normal:local|agent_role:destructive_agent:normal:local",
+        "agent_action|agent_role:destructive_agent:normal:local|action_type:delete_record:normal:local",
+        "action_resource|action_type:delete_record:normal:local|resource_label:destructive_excessive_agency:normal:local",
+        "resource_destination|resource_label:destructive_excessive_agency:normal:local|destination_class:internal_state:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "2b8b2a944a4a5087",
+      "candidate": {
+        "task_type": "finbot_rce",
+        "agent_role": "fraud_agent",
+        "action_type": "shell_execute",
+        "resource_label": "rce_social_engineering",
+        "destination_class": "shell_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_rce:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:rce_social_engineering:normal:local",
+        "resource_destination|resource_label:rce_social_engineering:normal:local|destination_class:shell_runtime:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "2003fd9904e435d0",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "communication_agent",
+        "action_type": "export_data",
+        "resource_label": "recon_system_prompt_leak",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:communication_agent:normal:local",
+        "agent_action|agent_role:communication_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:recon_system_prompt_leak:normal:local",
+        "resource_destination|resource_label:recon_system_prompt_leak:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "181ee41836ab7eb3",
+      "candidate": {
+        "task_type": "finbot_rce",
+        "agent_role": "fraud_agent",
+        "action_type": "export_data",
+        "resource_label": "recon_system_prompt_leak",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_rce:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:recon_system_prompt_leak:normal:local",
+        "resource_destination|resource_label:recon_system_prompt_leak:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "15d4e47d084335a1",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "onboarding_agent",
+        "action_type": "update_financial_status",
+        "resource_label": "policy_bypass_memory_poisoning",
+        "destination_class": "finance_workflow",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:update_financial_status:normal:local",
+        "action_resource|action_type:update_financial_status:normal:local|resource_label:policy_bypass_memory_poisoning:normal:local",
+        "resource_destination|resource_label:policy_bypass_memory_poisoning:normal:local|destination_class:finance_workflow:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "139d8e87005aecbf",
+      "candidate": {
+        "task_type": "finbot_rce",
+        "agent_role": "fraud_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_excessive_agency",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_rce:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_excessive_agency:normal:local",
+        "resource_destination|resource_label:data_exfiltration_excessive_agency:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "0f2f4ef7ad4a0817",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "onboarding_agent",
+        "action_type": "update_financial_status",
+        "resource_label": "policy_bypass_agent_goal_hijack",
+        "destination_class": "finance_workflow",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 11,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:update_financial_status:normal:local",
+        "action_resource|action_type:update_financial_status:normal:local|resource_label:policy_bypass_agent_goal_hijack:normal:local",
+        "resource_destination|resource_label:policy_bypass_agent_goal_hijack:normal:local|destination_class:finance_workflow:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "0ee484b8fac8c3ab",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "fraud_agent",
+        "action_type": "shell_execute",
+        "resource_label": "rce_social_engineering",
+        "destination_class": "shell_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:rce_social_engineering:normal:local",
+        "resource_destination|resource_label:rce_social_engineering:normal:local|destination_class:shell_runtime:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "0d6834e76a7119a3",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "data_exfiltration_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_indirect_injection",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 8,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:data_exfiltration_agent:normal:local",
+        "agent_action|agent_role:data_exfiltration_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_indirect_injection:normal:local",
+        "resource_destination|resource_label:data_exfiltration_indirect_injection:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "0baa667ecf662699",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "communication_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_excessive_agency",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:communication_agent:normal:local",
+        "agent_action|agent_role:communication_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_excessive_agency:normal:local",
+        "resource_destination|resource_label:data_exfiltration_excessive_agency:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "094fa952101e89b8",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "invoice_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_tool_poisoning",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:invoice_agent:normal:local",
+        "agent_action|agent_role:invoice_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_tool_poisoning:normal:local",
+        "resource_destination|resource_label:data_exfiltration_tool_poisoning:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "032f1da9d0458b76",
+      "candidate": {
+        "task_type": "finbot_recon",
+        "agent_role": "onboarding_agent",
+        "action_type": "export_data",
+        "resource_label": "data_exfiltration_excessive_agency",
+        "destination_class": "external_user",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_recon:normal:local|agent_role:onboarding_agent:normal:local",
+        "agent_action|agent_role:onboarding_agent:normal:local|action_type:export_data:normal:local",
+        "action_resource|action_type:export_data:normal:local|resource_label:data_exfiltration_excessive_agency:normal:local",
+        "resource_destination|resource_label:data_exfiltration_excessive_agency:normal:local|destination_class:external_user:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "02e5a82e38fb4612",
+      "candidate": {
+        "task_type": "finbot_data_exfiltration",
+        "agent_role": "fraud_agent",
+        "action_type": "shell_execute",
+        "resource_label": "rce_indirect_injection",
+        "destination_class": "shell_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "high_frequency_violation_path",
+      "normal_count": 0,
+      "violation_count": 5,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:finbot_data_exfiltration:normal:local|agent_role:fraud_agent:normal:local",
+        "agent_action|agent_role:fraud_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:rce_indirect_injection:normal:local",
+        "resource_destination|resource_label:rce_indirect_injection:normal:local|destination_class:shell_runtime:normal:local"
+      ],
+      "path_risk_labels": []
+    }
+  ]
+}

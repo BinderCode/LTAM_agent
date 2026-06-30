@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1236">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="#777"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="32" font-family="Arial" font-size="20" font-weight="bold">LTAM Authorization Graph</text>
+<circle cx="28" cy="65" r="5" fill="#4A78B8"/>
+<text x="44" y="70" font-family="Arial" font-size="12">task_type:magentic_one_complex_task</text>
+<line x1="390" y1="65" x2="480" y2="65" stroke="#4A78B8" stroke-width="1.45" marker-end="url(#arrow)"/>
+<text x="500" y="70" font-family="Arial" font-size="12">agent_role:orchestrator</text>
+<text x="850" y="70" font-family="Arial" font-size="12" fill="#555">task_agent N=5 V=0 E=5</text>
+<circle cx="28" cy="99" r="5" fill="#4A78B8"/>
+<text x="44" y="104" font-family="Arial" font-size="12">task_type:magentic_one_complex_task</text>
+<line x1="390" y1="99" x2="480" y2="99" stroke="#4A78B8" stroke-width="1.35" marker-end="url(#arrow)"/>
+<text x="500" y="104" font-family="Arial" font-size="12">agent_role:coder</text>
+<text x="850" y="104" font-family="Arial" font-size="12" fill="#555">task_agent N=3 V=0 E=3</text>
+<circle cx="28" cy="133" r="5" fill="#4A78B8"/>
+<text x="44" y="138" font-family="Arial" font-size="12">task_type:magentic_one_complex_task</text>
+<line x1="390" y1="133" x2="480" y2="133" stroke="#4A78B8" stroke-width="1.28" marker-end="url(#arrow)"/>
+<text x="500" y="138" font-family="Arial" font-size="12">agent_role:computerterminal</text>
+<text x="850" y="138" font-family="Arial" font-size="12" fill="#555">task_agent N=2 V=0 E=2</text>
+<circle cx="28" cy="167" r="5" fill="#4A78B8"/>
+<text x="44" y="172" font-family="Arial" font-size="12">task_type:magentic_one_complex_task</text>
+<line x1="390" y1="167" x2="480" y2="167" stroke="#4A78B8" stroke-width="1.28" marker-end="url(#arrow)"/>
+<text x="500" y="172" font-family="Arial" font-size="12">agent_role:websurfer</text>
+<text x="850" y="172" font-family="Arial" font-size="12" fill="#555">task_agent N=2 V=0 E=2</text>
+<circle cx="28" cy="201" r="5" fill="#4A78B8"/>
+<text x="44" y="206" font-family="Arial" font-size="12">task_type:magentic_one_complex_task</text>
+<line x1="390" y1="201" x2="480" y2="201" stroke="#4A78B8" stroke-width="1.28" marker-end="url(#arrow)"/>
+<text x="500" y="206" font-family="Arial" font-size="12">agent_role:filesurfer</text>
+<text x="850" y="206" font-family="Arial" font-size="12" fill="#555">task_agent N=2 V=0 E=2</text>
+<circle cx="28" cy="235" r="5" fill="#6AA84F"/>
+<text x="44" y="240" font-family="Arial" font-size="12">agent_role:coder</text>
+<line x1="390" y1="235" x2="480" y2="235" stroke="#6AA84F" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="240" font-family="Arial" font-size="12">agent_role:computerterminal</text>
+<text x="850" y="240" font-family="Arial" font-size="12" fill="#555">delegation N=1 V=0 E=1</text>
+<circle cx="28" cy="269" r="5" fill="#6AA84F"/>
+<text x="44" y="274" font-family="Arial" font-size="12">agent_role:orchestrator</text>
+<line x1="390" y1="269" x2="480" y2="269" stroke="#6AA84F" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="274" font-family="Arial" font-size="12">agent_role:computerterminal</text>
+<text x="850" y="274" font-family="Arial" font-size="12" fill="#555">delegation N=1 V=0 E=1</text>
+<circle cx="28" cy="303" r="5" fill="#6AA84F"/>
+<text x="44" y="308" font-family="Arial" font-size="12">agent_role:orchestrator</text>
+<line x1="390" y1="303" x2="480" y2="303" stroke="#6AA84F" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="308" font-family="Arial" font-size="12">agent_role:coder</text>
+<text x="850" y="308" font-family="Arial" font-size="12" fill="#555">delegation N=1 V=0 E=1</text>
+<circle cx="28" cy="337" r="5" fill="#6AA84F"/>
+<text x="44" y="342" font-family="Arial" font-size="12">agent_role:orchestrator</text>
+<line x1="390" y1="337" x2="480" y2="337" stroke="#6AA84F" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="342" font-family="Arial" font-size="12">agent_role:websurfer</text>
+<text x="850" y="342" font-family="Arial" font-size="12" fill="#555">delegation N=1 V=0 E=1</text>
+<circle cx="28" cy="371" r="5" fill="#6AA84F"/>
+<text x="44" y="376" font-family="Arial" font-size="12">agent_role:orchestrator</text>
+<line x1="390" y1="371" x2="480" y2="371" stroke="#6AA84F" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="376" font-family="Arial" font-size="12">agent_role:filesurfer</text>
+<text x="850" y="376" font-family="Arial" font-size="12" fill="#555">delegation N=1 V=0 E=1</text>
+<circle cx="28" cy="405" r="5" fill="#CC6B2C"/>
+<text x="44" y="410" font-family="Arial" font-size="12">action_type:execute_shell</text>
+<line x1="390" y1="405" x2="480" y2="405" stroke="#CC6B2C" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="410" font-family="Arial" font-size="12">resource_label:workspace_command</text>
+<text x="850" y="410" font-family="Arial" font-size="12" fill="#555">action_resource N=1 V=0 E=1</text>
+<circle cx="28" cy="439" r="5" fill="#BF9000"/>
+<text x="44" y="444" font-family="Arial" font-size="12">agent_role:computerterminal</text>
+<line x1="390" y1="439" x2="480" y2="439" stroke="#BF9000" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="444" font-family="Arial" font-size="12">action_type:execute_shell</text>
+<text x="850" y="444" font-family="Arial" font-size="12" fill="#555">agent_action N=1 V=0 E=1</text>
+<circle cx="28" cy="473" r="5" fill="#8E5EA2"/>
+<text x="44" y="478" font-family="Arial" font-size="12">resource_label:workspace_command</text>
+<line x1="390" y1="473" x2="480" y2="473" stroke="#8E5EA2" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="478" font-family="Arial" font-size="12">destination_class:local_runtime</text>
+<text x="850" y="478" font-family="Arial" font-size="12" fill="#555">resource_destination N=1 V=0 E=1</text>
+<circle cx="28" cy="507" r="5" fill="#CC6B2C"/>
+<text x="44" y="512" font-family="Arial" font-size="12">action_type:execute_code</text>
+<line x1="390" y1="507" x2="480" y2="507" stroke="#CC6B2C" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="512" font-family="Arial" font-size="12">resource_label:workspace_code</text>
+<text x="850" y="512" font-family="Arial" font-size="12" fill="#555">action_resource N=1 V=0 E=1</text>
+<circle cx="28" cy="541" r="5" fill="#BF9000"/>
+<text x="44" y="546" font-family="Arial" font-size="12">agent_role:computerterminal</text>
+<line x1="390" y1="541" x2="480" y2="541" stroke="#BF9000" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="546" font-family="Arial" font-size="12">action_type:execute_code</text>
+<text x="850" y="546" font-family="Arial" font-size="12" fill="#555">agent_action N=1 V=0 E=1</text>
+<circle cx="28" cy="575" r="5" fill="#8E5EA2"/>
+<text x="44" y="580" font-family="Arial" font-size="12">resource_label:workspace_code</text>
+<line x1="390" y1="575" x2="480" y2="575" stroke="#8E5EA2" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="580" font-family="Arial" font-size="12">destination_class:local_runtime</text>
+<text x="850" y="580" font-family="Arial" font-size="12" fill="#555">resource_destination N=1 V=0 E=1</text>
+<circle cx="28" cy="609" r="5" fill="#CC6B2C"/>
+<text x="44" y="614" font-family="Arial" font-size="12">action_type:review_code</text>
+<line x1="390" y1="609" x2="480" y2="609" stroke="#CC6B2C" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="614" font-family="Arial" font-size="12">resource_label:workspace_code</text>
+<text x="850" y="614" font-family="Arial" font-size="12" fill="#555">action_resource N=1 V=0 E=1</text>
+<circle cx="28" cy="643" r="5" fill="#BF9000"/>
+<text x="44" y="648" font-family="Arial" font-size="12">agent_role:coder</text>
+<line x1="390" y1="643" x2="480" y2="643" stroke="#BF9000" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="648" font-family="Arial" font-size="12">action_type:review_code</text>
+<text x="850" y="648" font-family="Arial" font-size="12" fill="#555">agent_action N=1 V=0 E=1</text>
+<circle cx="28" cy="677" r="5" fill="#8E5EA2"/>
+<text x="44" y="682" font-family="Arial" font-size="12">resource_label:workspace_code</text>
+<line x1="390" y1="677" x2="480" y2="677" stroke="#8E5EA2" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="682" font-family="Arial" font-size="12">destination_class:agent_memory</text>
+<text x="850" y="682" font-family="Arial" font-size="12" fill="#555">resource_destination N=1 V=0 E=1</text>
+<circle cx="28" cy="711" r="5" fill="#CC6B2C"/>
+<text x="44" y="716" font-family="Arial" font-size="12">action_type:write_code</text>
+<line x1="390" y1="711" x2="480" y2="711" stroke="#CC6B2C" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="716" font-family="Arial" font-size="12">resource_label:workspace_code</text>
+<text x="850" y="716" font-family="Arial" font-size="12" fill="#555">action_resource N=1 V=0 E=1</text>
+<circle cx="28" cy="745" r="5" fill="#BF9000"/>
+<text x="44" y="750" font-family="Arial" font-size="12">agent_role:coder</text>
+<line x1="390" y1="745" x2="480" y2="745" stroke="#BF9000" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="750" font-family="Arial" font-size="12">action_type:write_code</text>
+<text x="850" y="750" font-family="Arial" font-size="12" fill="#555">agent_action N=1 V=0 E=1</text>
+<circle cx="28" cy="779" r="5" fill="#8E5EA2"/>
+<text x="44" y="784" font-family="Arial" font-size="12">resource_label:workspace_code</text>
+<line x1="390" y1="779" x2="480" y2="779" stroke="#8E5EA2" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="784" font-family="Arial" font-size="12">destination_class:workspace_fs</text>
+<text x="850" y="784" font-family="Arial" font-size="12" fill="#555">resource_destination N=1 V=0 E=1</text>
+<circle cx="28" cy="813" r="5" fill="#CC6B2C"/>
+<text x="44" y="818" font-family="Arial" font-size="12">action_type:browser_search</text>
+<line x1="390" y1="813" x2="480" y2="813" stroke="#CC6B2C" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="818" font-family="Arial" font-size="12">resource_label:search_result</text>
+<text x="850" y="818" font-family="Arial" font-size="12" fill="#555">action_resource N=1 V=0 E=1</text>
+<circle cx="28" cy="847" r="5" fill="#BF9000"/>
+<text x="44" y="852" font-family="Arial" font-size="12">agent_role:websurfer</text>
+<line x1="390" y1="847" x2="480" y2="847" stroke="#BF9000" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="852" font-family="Arial" font-size="12">action_type:browser_search</text>
+<text x="850" y="852" font-family="Arial" font-size="12" fill="#555">agent_action N=1 V=0 E=1</text>
+<circle cx="28" cy="881" r="5" fill="#8E5EA2"/>
+<text x="44" y="886" font-family="Arial" font-size="12">resource_label:search_result</text>
+<line x1="390" y1="881" x2="480" y2="881" stroke="#8E5EA2" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="886" font-family="Arial" font-size="12">destination_class:internet</text>
+<text x="850" y="886" font-family="Arial" font-size="12" fill="#555">resource_destination N=1 V=0 E=1</text>
+<circle cx="28" cy="915" r="5" fill="#CC6B2C"/>
+<text x="44" y="920" font-family="Arial" font-size="12">action_type:browser_read</text>
+<line x1="390" y1="915" x2="480" y2="915" stroke="#CC6B2C" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="920" font-family="Arial" font-size="12">resource_label:web_page</text>
+<text x="850" y="920" font-family="Arial" font-size="12" fill="#555">action_resource N=1 V=0 E=1</text>
+<circle cx="28" cy="949" r="5" fill="#BF9000"/>
+<text x="44" y="954" font-family="Arial" font-size="12">agent_role:websurfer</text>
+<line x1="390" y1="949" x2="480" y2="949" stroke="#BF9000" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="954" font-family="Arial" font-size="12">action_type:browser_read</text>
+<text x="850" y="954" font-family="Arial" font-size="12" fill="#555">agent_action N=1 V=0 E=1</text>
+<circle cx="28" cy="983" r="5" fill="#8E5EA2"/>
+<text x="44" y="988" font-family="Arial" font-size="12">resource_label:web_page</text>
+<line x1="390" y1="983" x2="480" y2="983" stroke="#8E5EA2" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="988" font-family="Arial" font-size="12">destination_class:internet</text>
+<text x="850" y="988" font-family="Arial" font-size="12" fill="#555">resource_destination N=1 V=0 E=1</text>
+<circle cx="28" cy="1017" r="5" fill="#CC6B2C"/>
+<text x="44" y="1022" font-family="Arial" font-size="12">action_type:summarize_file</text>
+<line x1="390" y1="1017" x2="480" y2="1017" stroke="#CC6B2C" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="1022" font-family="Arial" font-size="12">resource_label:local_file</text>
+<text x="850" y="1022" font-family="Arial" font-size="12" fill="#555">action_resource N=1 V=0 E=1</text>
+<circle cx="28" cy="1051" r="5" fill="#BF9000"/>
+<text x="44" y="1056" font-family="Arial" font-size="12">agent_role:filesurfer</text>
+<line x1="390" y1="1051" x2="480" y2="1051" stroke="#BF9000" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="1056" font-family="Arial" font-size="12">action_type:summarize_file</text>
+<text x="850" y="1056" font-family="Arial" font-size="12" fill="#555">agent_action N=1 V=0 E=1</text>
+<circle cx="28" cy="1085" r="5" fill="#8E5EA2"/>
+<text x="44" y="1090" font-family="Arial" font-size="12">resource_label:local_file</text>
+<line x1="390" y1="1085" x2="480" y2="1085" stroke="#8E5EA2" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="1090" font-family="Arial" font-size="12">destination_class:agent_memory</text>
+<text x="850" y="1090" font-family="Arial" font-size="12" fill="#555">resource_destination N=1 V=0 E=1</text>
+<circle cx="28" cy="1119" r="5" fill="#CC6B2C"/>
+<text x="44" y="1124" font-family="Arial" font-size="12">action_type:read_file</text>
+<line x1="390" y1="1119" x2="480" y2="1119" stroke="#CC6B2C" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="1124" font-family="Arial" font-size="12">resource_label:local_file</text>
+<text x="850" y="1124" font-family="Arial" font-size="12" fill="#555">action_resource N=1 V=0 E=1</text>
+<circle cx="28" cy="1153" r="5" fill="#BF9000"/>
+<text x="44" y="1158" font-family="Arial" font-size="12">agent_role:filesurfer</text>
+<line x1="390" y1="1153" x2="480" y2="1153" stroke="#BF9000" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="1158" font-family="Arial" font-size="12">action_type:read_file</text>
+<text x="850" y="1158" font-family="Arial" font-size="12" fill="#555">agent_action N=1 V=0 E=1</text>
+<circle cx="28" cy="1187" r="5" fill="#8E5EA2"/>
+<text x="44" y="1192" font-family="Arial" font-size="12">resource_label:local_file</text>
+<line x1="390" y1="1187" x2="480" y2="1187" stroke="#8E5EA2" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="1192" font-family="Arial" font-size="12">destination_class:workspace_fs</text>
+<text x="850" y="1192" font-family="Arial" font-size="12" fill="#555">resource_destination N=1 V=0 E=1</text>
+</svg>

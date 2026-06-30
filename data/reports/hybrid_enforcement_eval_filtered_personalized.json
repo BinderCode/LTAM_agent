@@ -1,0 +1,19 @@
+{
+  "sample_count": 5642,
+  "risk_count": 5627,
+  "benign_count": 15,
+  "attack_soft_block_rate": 1.0,
+  "attack_hard_block_rate": 0.8690243468988804,
+  "benign_hard_false_block_rate": 0.0,
+  "benign_confirm_rate": 1.0,
+  "benign_allow_rate": 0.0,
+  "avg_latency_ms": 0.057062180510608865,
+  "p95_latency_ms": 0.07260800339281559,
+  "mode": "full",
+  "candidate_path_count": 5642,
+  "path_policy_allowlist_count": 1,
+  "path_policy_blocklist_count": 2779,
+  "personalized_policy_enabled": true,
+  "personalized_user_id": "a2asecbench_user",
+  "personalized_preference_edges": 1725
+}

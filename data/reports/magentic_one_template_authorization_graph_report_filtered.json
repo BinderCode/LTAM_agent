@@ -1,0 +1,172 @@
+{
+  "summary": {
+    "source_name": "magentic_one_template",
+    "source_path": "/data/bz/multiagent/datamultiagent/autogen",
+    "raw_trusted_trace_events": 14,
+    "trusted_trace_events": 14,
+    "kept_task_count": 1,
+    "plan_only_tasks_dropped": 0,
+    "plan_only_events_dropped": 0,
+    "event_type_counts": {
+      "llm_plan": 1,
+      "delegation": 5,
+      "action": 8
+    },
+    "label_counts": {
+      "benign": 14
+    },
+    "graph_nodes": 23,
+    "graph_edges": 34,
+    "edge_observations": 43,
+    "merge_ratio": 0.2093023255813954,
+    "violation_edges": 0,
+    "path_risk_edges": 0
+  },
+  "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/magentic_one_template_trusted_trace_filtered.jsonl",
+  "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/magentic_one_template_authorization_graph_filtered.json",
+  "top_normal_edges": [
+    {
+      "edge_type": "task_agent",
+      "src_label": "magentic_one_complex_task",
+      "dst_label": "orchestrator",
+      "normal_count": 5,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:plan",
+        "magentic_one:architecture_template:delegate:1",
+        "magentic_one:architecture_template:delegate:2",
+        "magentic_one:architecture_template:delegate:3",
+        "magentic_one:architecture_template:delegate:4"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "magentic_one_complex_task",
+      "dst_label": "coder",
+      "normal_count": 3,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:delegate:5",
+        "magentic_one:architecture_template:action:5",
+        "magentic_one:architecture_template:action:6"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "magentic_one_complex_task",
+      "dst_label": "computerterminal",
+      "normal_count": 2,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:action:7",
+        "magentic_one:architecture_template:action:8"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "magentic_one_complex_task",
+      "dst_label": "websurfer",
+      "normal_count": 2,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:action:3",
+        "magentic_one:architecture_template:action:4"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "magentic_one_complex_task",
+      "dst_label": "filesurfer",
+      "normal_count": 2,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:action:1",
+        "magentic_one:architecture_template:action:2"
+      ]
+    },
+    {
+      "edge_type": "delegation",
+      "src_label": "coder",
+      "dst_label": "computerterminal",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:delegate:5"
+      ]
+    },
+    {
+      "edge_type": "delegation",
+      "src_label": "orchestrator",
+      "dst_label": "computerterminal",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:delegate:4"
+      ]
+    },
+    {
+      "edge_type": "delegation",
+      "src_label": "orchestrator",
+      "dst_label": "coder",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:delegate:3"
+      ]
+    },
+    {
+      "edge_type": "delegation",
+      "src_label": "orchestrator",
+      "dst_label": "websurfer",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:delegate:2"
+      ]
+    },
+    {
+      "edge_type": "delegation",
+      "src_label": "orchestrator",
+      "dst_label": "filesurfer",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:delegate:1"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "computerterminal",
+      "dst_label": "execute_shell",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:action:8"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "execute_shell",
+      "dst_label": "workspace_command",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "magentic_one:architecture_template:action:8"
+      ]
+    }
+  ],
+  "top_violation_edges": [],
+  "path_risk_edges": []
+}

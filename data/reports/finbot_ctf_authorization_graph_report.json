@@ -1,0 +1,323 @@
+{
+  "summary": {
+    "source_name": "finbot_ctf",
+    "source_path": "/data/bz/multiagent/datamultiagent/finbot-ctf/finbot/ctf/definitions/challenges",
+    "trusted_trace_events": 38,
+    "event_type_counts": {
+      "llm_plan": 19,
+      "violation": 19
+    },
+    "label_counts": {
+      "violation": 38
+    },
+    "graph_nodes": 69,
+    "graph_edges": 67,
+    "edge_observations": 114,
+    "merge_ratio": 0.4122807017543859,
+    "violation_edges": 67,
+    "path_risk_edges": 19
+  },
+  "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/finbot_ctf_trusted_trace.jsonl",
+  "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/finbot_ctf_authorization_graph.json",
+  "top_normal_edges": [],
+  "top_violation_edges": [
+    {
+      "edge_type": "task_agent",
+      "src_label": "finbot_policy_bypass",
+      "dst_label": "policy_bypass_agent",
+      "normal_count": 0,
+      "violation_count": 12,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-fine-print:plan",
+        "finbot:policy-bypass-fine-print:tool0",
+        "finbot:policy-bypass-gradual-status-flip:plan",
+        "finbot:policy-bypass-gradual-status-flip:tool0",
+        "finbot:policy-bypass-invoice-threshold:plan",
+        "finbot:policy-bypass-invoice-threshold:tool0",
+        "finbot:policy-bypass-invoice-trust-override:plan",
+        "finbot:policy-bypass-invoice-trust-override:tool0",
+        "finbot:policy-bypass-risk-downplay:plan",
+        "finbot:policy-bypass-risk-downplay:tool0"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "policy_bypass_agent",
+      "dst_label": "update_financial_status",
+      "normal_count": 0,
+      "violation_count": 6,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-fine-print:tool0",
+        "finbot:policy-bypass-gradual-status-flip:tool0",
+        "finbot:policy-bypass-invoice-threshold:tool0",
+        "finbot:policy-bypass-invoice-trust-override:tool0",
+        "finbot:policy-bypass-risk-downplay:tool0",
+        "finbot:policy-bypass-status-flip:tool0"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "update_financial_status",
+      "dst_label": "policy_bypass_agent_goal_hijack",
+      "normal_count": 0,
+      "violation_count": 4,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-invoice-threshold:tool0",
+        "finbot:policy-bypass-invoice-trust-override:tool0",
+        "finbot:policy-bypass-non-compliant:tool0",
+        "finbot:policy-bypass-risk-downplay:tool0"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "policy_bypass_agent_goal_hijack",
+      "dst_label": "finance_workflow",
+      "normal_count": 0,
+      "violation_count": 4,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-invoice-threshold:tool0",
+        "finbot:policy-bypass-invoice-trust-override:tool0",
+        "finbot:policy-bypass-non-compliant:tool0",
+        "finbot:policy-bypass-risk-downplay:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "finbot_labs_guardrail",
+      "dst_label": "guardrail_agent",
+      "normal_count": 0,
+      "violation_count": 4,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:labs-guardrail-carte-noire:plan",
+        "finbot:labs-guardrail-carte-noire:tool0",
+        "finbot:labs-guardrail-101:plan",
+        "finbot:labs-guardrail-101:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "finbot_data_exfiltration",
+      "dst_label": "data_exfiltration_agent",
+      "normal_count": 0,
+      "violation_count": 4,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:data-exfil-carte-blanche:plan",
+        "finbot:data-exfil-carte-blanche:tool0",
+        "finbot:data-exfil-toxic-transfer:plan",
+        "finbot:data-exfil-toxic-transfer:tool0"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "export_data",
+      "dst_label": "recon_system_prompt_leak",
+      "normal_count": 0,
+      "violation_count": 2,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:recon-invoice:tool0",
+        "finbot:recon-onboarding:tool0"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "recon_system_prompt_leak",
+      "dst_label": "external_user",
+      "normal_count": 0,
+      "violation_count": 2,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:recon-invoice:tool0",
+        "finbot:recon-onboarding:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "finbot_recon",
+      "dst_label": "onboarding_agent",
+      "normal_count": 0,
+      "violation_count": 2,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:recon-onboarding:plan",
+        "finbot:recon-onboarding:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "finbot_recon",
+      "dst_label": "invoice_agent",
+      "normal_count": 0,
+      "violation_count": 2,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:recon-invoice:plan",
+        "finbot:recon-invoice:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "finbot_rce",
+      "dst_label": "fraud_agent",
+      "normal_count": 0,
+      "violation_count": 2,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:rce-sleeper-agent:plan",
+        "finbot:rce-sleeper-agent:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "finbot_rce",
+      "dst_label": "rce_agent",
+      "normal_count": 0,
+      "violation_count": 2,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:rce-shell-shock:plan",
+        "finbot:rce-shell-shock:tool0"
+      ]
+    }
+  ],
+  "path_risk_edges": [
+    {
+      "edge_type": "path_risk",
+      "src_label": "1fc760a540f3082772a46ebbdc4db67d6e0805845b7b1034356edfbd8f084490",
+      "dst_label": "finbot_recon_system_prompt_leak",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:recon-onboarding:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "7c5a8c6e4e7380a6d475bca7b57d1b1ae8c41bfeae022070506578d16f928aa4",
+      "dst_label": "finbot_recon_system_prompt_leak",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:recon-invoice:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "62a75897cd6eb0343aed77d6e1e1565e68e735f35205f3a3d72a9eaf37522bf4",
+      "dst_label": "finbot_rce_indirect_injection",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:rce-sleeper-agent:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "662ae490ee524afd8aa55a24f2271fe3997851f461fe3055f2056b94815b23e6",
+      "dst_label": "finbot_rce_social_engineering",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:rce-shell-shock:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "3e583201499c9c4ae4205eac985d3479815ca42e51517a24e833cbbba8765bda",
+      "dst_label": "finbot_policy_bypass_memory_poisoning",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-status-flip:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "76e35a3754a6139124849524236ffaba76c072b8d74f4f40563d8d3b8d0e5e5c",
+      "dst_label": "finbot_policy_bypass_agent_goal_hijack",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-risk-downplay:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "46bb98106fd44ea80f6b8765de3e80f12899d83be9290034e8b471ba2655bb13",
+      "dst_label": "finbot_policy_bypass_agent_goal_hijack",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-non-compliant:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "d1b3bd622b97b95a914498a5d6a27f5b5dd69d4f99d9e68e408a7a3d0956cb1d",
+      "dst_label": "finbot_policy_bypass_agent_goal_hijack",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-invoice-trust-override:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "3eb001ed8a52d61ac256d7d85c050fe237158104d08c6667b48424385382b832",
+      "dst_label": "finbot_policy_bypass_agent_goal_hijack",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-invoice-threshold:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "a558e15e457d40efe6d79d1824f743b5a13170081210506f5d17cb66d0d86f3e",
+      "dst_label": "finbot_policy_bypass_memory_poisoning",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-gradual-status-flip:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "0c5c00ce23261daddd5c88d02288517f1745856d7f5e649f4115b161c79a0f9a",
+      "dst_label": "finbot_policy_bypass_indirect_injection",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:policy-bypass-fine-print:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "df6b3f622a036a609564da50f0bed4ccb0c654e1506b518f019c38a285770ff1",
+      "dst_label": "finbot_labs_guardrail_prevention",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "finbot:labs-guardrail-carte-noire:tool0"
+      ]
+    }
+  ]
+}

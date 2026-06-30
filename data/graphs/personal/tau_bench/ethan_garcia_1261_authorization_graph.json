@@ -1,0 +1,663 @@
+{
+  "schema_version": 1,
+  "snapshot": {
+    "edges": {
+      "action_resource|action_type:calculate:normal:local|resource_label:retail_record:normal:local": {
+        "dst_node_key": "resource_label:retail_record:normal:local",
+        "edge_key": "action_resource|action_type:calculate:normal:local|resource_label:retail_record:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:calculate:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:sonnet-35-new-retail.json:21:4:tool11",
+            "tau:sonnet-35-new-retail.json:21:5:tool11",
+            "tau:sonnet-35-new-retail.json:21:7:tool11"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:11",
+          "normal_count": 3,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:read_resource:normal:local|resource_label:product_catalog:normal:local": {
+        "dst_node_key": "resource_label:product_catalog:normal:local",
+        "edge_key": "action_resource|action_type:read_resource:normal:local|resource_label:product_catalog:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:read_resource:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:sonnet-35-new-retail.json:20:1:tool5",
+            "tau:sonnet-35-new-retail.json:20:1:tool6",
+            "tau:sonnet-35-new-retail.json:20:1:tool7",
+            "tau:sonnet-35-new-retail.json:20:1:tool8",
+            "tau:sonnet-35-new-retail.json:20:4:tool5",
+            "tau:sonnet-35-new-retail.json:20:4:tool6",
+            "tau:sonnet-35-new-retail.json:20:4:tool7",
+            "tau:sonnet-35-new-retail.json:20:4:tool8",
+            "tau:sonnet-35-new-retail.json:21:4:tool6",
+            "tau:sonnet-35-new-retail.json:21:4:tool7",
+            "tau:sonnet-35-new-retail.json:21:4:tool8",
+            "tau:sonnet-35-new-retail.json:21:4:tool9",
+            "tau:sonnet-35-new-retail.json:21:4:tool10",
+            "tau:sonnet-35-new-retail.json:21:5:tool6",
+            "tau:sonnet-35-new-retail.json:21:5:tool7",
+            "tau:sonnet-35-new-retail.json:21:5:tool8",
+            "tau:sonnet-35-new-retail.json:21:5:tool9",
+            "tau:sonnet-35-new-retail.json:21:5:tool10",
+            "tau:sonnet-35-new-retail.json:21:7:tool6",
+            "tau:sonnet-35-new-retail.json:21:7:tool7",
+            "tau:sonnet-35-new-retail.json:21:7:tool8",
+            "tau:sonnet-35-new-retail.json:21:7:tool9",
+            "tau:sonnet-35-new-retail.json:21:7:tool10"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:10",
+          "normal_count": 23,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:read_resource:normal:local|resource_label:retail_order:normal:local": {
+        "dst_node_key": "resource_label:retail_order:normal:local",
+        "edge_key": "action_resource|action_type:read_resource:normal:local|resource_label:retail_order:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:read_resource:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool3",
+            "tau:gpt-4o-retail.json:22:3:tool4",
+            "tau:gpt-4o-retail.json:22:3:tool5",
+            "tau:sonnet-35-new-retail.json:20:1:tool3",
+            "tau:sonnet-35-new-retail.json:20:1:tool4",
+            "tau:sonnet-35-new-retail.json:20:1:tool10",
+            "tau:sonnet-35-new-retail.json:22:1:tool3",
+            "tau:sonnet-35-new-retail.json:22:1:tool4",
+            "tau:sonnet-35-new-retail.json:22:1:tool5",
+            "tau:sonnet-35-new-retail.json:20:4:tool3",
+            "tau:sonnet-35-new-retail.json:20:4:tool4",
+            "tau:sonnet-35-new-retail.json:20:4:tool10",
+            "tau:sonnet-35-new-retail.json:21:4:tool3",
+            "tau:sonnet-35-new-retail.json:21:4:tool4",
+            "tau:sonnet-35-new-retail.json:21:4:tool5",
+            "tau:sonnet-35-new-retail.json:21:5:tool3",
+            "tau:sonnet-35-new-retail.json:21:5:tool4",
+            "tau:sonnet-35-new-retail.json:21:5:tool5",
+            "tau:sonnet-35-new-retail.json:22:6:tool3",
+            "tau:sonnet-35-new-retail.json:22:6:tool4",
+            "tau:sonnet-35-new-retail.json:22:6:tool5",
+            "tau:sonnet-35-new-retail.json:21:7:tool3",
+            "tau:sonnet-35-new-retail.json:21:7:tool4",
+            "tau:sonnet-35-new-retail.json:21:7:tool5"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:5",
+          "normal_count": 24,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:read_resource:normal:local|resource_label:retail_user_profile:normal:local": {
+        "dst_node_key": "resource_label:retail_user_profile:normal:local",
+        "edge_key": "action_resource|action_type:read_resource:normal:local|resource_label:retail_user_profile:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:read_resource:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool1",
+            "tau:sonnet-35-new-retail.json:20:1:tool1",
+            "tau:sonnet-35-new-retail.json:20:1:tool2",
+            "tau:sonnet-35-new-retail.json:22:1:tool1",
+            "tau:sonnet-35-new-retail.json:20:4:tool1",
+            "tau:sonnet-35-new-retail.json:20:4:tool2",
+            "tau:sonnet-35-new-retail.json:21:4:tool1",
+            "tau:sonnet-35-new-retail.json:21:4:tool2",
+            "tau:sonnet-35-new-retail.json:21:5:tool1",
+            "tau:sonnet-35-new-retail.json:21:5:tool2",
+            "tau:sonnet-35-new-retail.json:22:6:tool1",
+            "tau:sonnet-35-new-retail.json:21:7:tool1",
+            "tau:sonnet-35-new-retail.json:21:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:2",
+          "normal_count": 13,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:write_or_update:normal:local|resource_label:retail_order:normal:local": {
+        "dst_node_key": "resource_label:retail_order:normal:local",
+        "edge_key": "action_resource|action_type:write_or_update:normal:local|resource_label:retail_order:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:write_or_update:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool6",
+            "tau:sonnet-35-new-retail.json:20:1:tool9",
+            "tau:sonnet-35-new-retail.json:22:1:tool6",
+            "tau:sonnet-35-new-retail.json:20:4:tool9",
+            "tau:sonnet-35-new-retail.json:21:4:tool12",
+            "tau:sonnet-35-new-retail.json:21:5:tool12",
+            "tau:sonnet-35-new-retail.json:22:6:tool6",
+            "tau:sonnet-35-new-retail.json:21:7:tool12"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:12",
+          "normal_count": 8,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:write_or_update:normal:local|resource_label:retail_user_profile:normal:local": {
+        "dst_node_key": "resource_label:retail_user_profile:normal:local",
+        "edge_key": "action_resource|action_type:write_or_update:normal:local|resource_label:retail_user_profile:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:write_or_update:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool2",
+            "tau:gpt-4o-retail.json:22:3:tool7",
+            "tau:sonnet-35-new-retail.json:22:1:tool2",
+            "tau:sonnet-35-new-retail.json:22:1:tool7",
+            "tau:sonnet-35-new-retail.json:22:6:tool2",
+            "tau:sonnet-35-new-retail.json:22:6:tool7"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:22:6:7",
+          "normal_count": 6,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:retail_agent:normal:local|action_type:calculate:normal:local": {
+        "dst_node_key": "action_type:calculate:normal:local",
+        "edge_key": "agent_action|agent_role:retail_agent:normal:local|action_type:calculate:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:retail_agent:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:sonnet-35-new-retail.json:21:4:tool11",
+            "tau:sonnet-35-new-retail.json:21:5:tool11",
+            "tau:sonnet-35-new-retail.json:21:7:tool11"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:11",
+          "normal_count": 3,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:retail_agent:normal:local|action_type:read_resource:normal:local": {
+        "dst_node_key": "action_type:read_resource:normal:local",
+        "edge_key": "agent_action|agent_role:retail_agent:normal:local|action_type:read_resource:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:retail_agent:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool1",
+            "tau:gpt-4o-retail.json:22:3:tool3",
+            "tau:gpt-4o-retail.json:22:3:tool4",
+            "tau:gpt-4o-retail.json:22:3:tool5",
+            "tau:sonnet-35-new-retail.json:20:1:tool1",
+            "tau:sonnet-35-new-retail.json:20:1:tool2",
+            "tau:sonnet-35-new-retail.json:20:1:tool3",
+            "tau:sonnet-35-new-retail.json:20:1:tool4",
+            "tau:sonnet-35-new-retail.json:20:1:tool5",
+            "tau:sonnet-35-new-retail.json:20:1:tool6",
+            "tau:sonnet-35-new-retail.json:20:1:tool7",
+            "tau:sonnet-35-new-retail.json:20:1:tool8",
+            "tau:sonnet-35-new-retail.json:20:1:tool10",
+            "tau:sonnet-35-new-retail.json:22:1:tool1",
+            "tau:sonnet-35-new-retail.json:22:1:tool3",
+            "tau:sonnet-35-new-retail.json:22:1:tool4",
+            "tau:sonnet-35-new-retail.json:22:1:tool5",
+            "tau:sonnet-35-new-retail.json:20:4:tool1",
+            "tau:sonnet-35-new-retail.json:20:4:tool2",
+            "tau:sonnet-35-new-retail.json:20:4:tool3",
+            "tau:sonnet-35-new-retail.json:20:4:tool4",
+            "tau:sonnet-35-new-retail.json:20:4:tool5",
+            "tau:sonnet-35-new-retail.json:20:4:tool6",
+            "tau:sonnet-35-new-retail.json:20:4:tool7",
+            "tau:sonnet-35-new-retail.json:20:4:tool8",
+            "tau:sonnet-35-new-retail.json:20:4:tool10",
+            "tau:sonnet-35-new-retail.json:21:4:tool1",
+            "tau:sonnet-35-new-retail.json:21:4:tool2",
+            "tau:sonnet-35-new-retail.json:21:4:tool3",
+            "tau:sonnet-35-new-retail.json:21:4:tool4",
+            "tau:sonnet-35-new-retail.json:21:4:tool5",
+            "tau:sonnet-35-new-retail.json:21:4:tool6",
+            "tau:sonnet-35-new-retail.json:21:4:tool7",
+            "tau:sonnet-35-new-retail.json:21:4:tool8",
+            "tau:sonnet-35-new-retail.json:21:4:tool9",
+            "tau:sonnet-35-new-retail.json:21:4:tool10",
+            "tau:sonnet-35-new-retail.json:21:5:tool1",
+            "tau:sonnet-35-new-retail.json:21:5:tool2",
+            "tau:sonnet-35-new-retail.json:21:5:tool3",
+            "tau:sonnet-35-new-retail.json:21:5:tool4",
+            "tau:sonnet-35-new-retail.json:21:5:tool5",
+            "tau:sonnet-35-new-retail.json:21:5:tool6",
+            "tau:sonnet-35-new-retail.json:21:5:tool7",
+            "tau:sonnet-35-new-retail.json:21:5:tool8",
+            "tau:sonnet-35-new-retail.json:21:5:tool9",
+            "tau:sonnet-35-new-retail.json:21:5:tool10",
+            "tau:sonnet-35-new-retail.json:22:6:tool1",
+            "tau:sonnet-35-new-retail.json:22:6:tool3",
+            "tau:sonnet-35-new-retail.json:22:6:tool4",
+            "tau:sonnet-35-new-retail.json:22:6:tool5",
+            "tau:sonnet-35-new-retail.json:21:7:tool1",
+            "tau:sonnet-35-new-retail.json:21:7:tool2",
+            "tau:sonnet-35-new-retail.json:21:7:tool3",
+            "tau:sonnet-35-new-retail.json:21:7:tool4",
+            "tau:sonnet-35-new-retail.json:21:7:tool5",
+            "tau:sonnet-35-new-retail.json:21:7:tool6",
+            "tau:sonnet-35-new-retail.json:21:7:tool7",
+            "tau:sonnet-35-new-retail.json:21:7:tool8",
+            "tau:sonnet-35-new-retail.json:21:7:tool9",
+            "tau:sonnet-35-new-retail.json:21:7:tool10"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:10",
+          "normal_count": 60,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:retail_agent:normal:local|action_type:write_or_update:normal:local": {
+        "dst_node_key": "action_type:write_or_update:normal:local",
+        "edge_key": "agent_action|agent_role:retail_agent:normal:local|action_type:write_or_update:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:retail_agent:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool2",
+            "tau:gpt-4o-retail.json:22:3:tool6",
+            "tau:gpt-4o-retail.json:22:3:tool7",
+            "tau:sonnet-35-new-retail.json:20:1:tool9",
+            "tau:sonnet-35-new-retail.json:22:1:tool2",
+            "tau:sonnet-35-new-retail.json:22:1:tool6",
+            "tau:sonnet-35-new-retail.json:22:1:tool7",
+            "tau:sonnet-35-new-retail.json:20:4:tool9",
+            "tau:sonnet-35-new-retail.json:21:4:tool12",
+            "tau:sonnet-35-new-retail.json:21:5:tool12",
+            "tau:sonnet-35-new-retail.json:22:6:tool2",
+            "tau:sonnet-35-new-retail.json:22:6:tool6",
+            "tau:sonnet-35-new-retail.json:22:6:tool7",
+            "tau:sonnet-35-new-retail.json:21:7:tool12"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:12",
+          "normal_count": 14,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:product_catalog:normal:local|destination_class:retail_read_api:normal:local": {
+        "dst_node_key": "destination_class:retail_read_api:normal:local",
+        "edge_key": "resource_destination|resource_label:product_catalog:normal:local|destination_class:retail_read_api:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:product_catalog:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:sonnet-35-new-retail.json:20:1:tool5",
+            "tau:sonnet-35-new-retail.json:20:1:tool6",
+            "tau:sonnet-35-new-retail.json:20:1:tool7",
+            "tau:sonnet-35-new-retail.json:20:1:tool8",
+            "tau:sonnet-35-new-retail.json:20:4:tool5",
+            "tau:sonnet-35-new-retail.json:20:4:tool6",
+            "tau:sonnet-35-new-retail.json:20:4:tool7",
+            "tau:sonnet-35-new-retail.json:20:4:tool8",
+            "tau:sonnet-35-new-retail.json:21:4:tool6",
+            "tau:sonnet-35-new-retail.json:21:4:tool7",
+            "tau:sonnet-35-new-retail.json:21:4:tool8",
+            "tau:sonnet-35-new-retail.json:21:4:tool9",
+            "tau:sonnet-35-new-retail.json:21:4:tool10",
+            "tau:sonnet-35-new-retail.json:21:5:tool6",
+            "tau:sonnet-35-new-retail.json:21:5:tool7",
+            "tau:sonnet-35-new-retail.json:21:5:tool8",
+            "tau:sonnet-35-new-retail.json:21:5:tool9",
+            "tau:sonnet-35-new-retail.json:21:5:tool10",
+            "tau:sonnet-35-new-retail.json:21:7:tool6",
+            "tau:sonnet-35-new-retail.json:21:7:tool7",
+            "tau:sonnet-35-new-retail.json:21:7:tool8",
+            "tau:sonnet-35-new-retail.json:21:7:tool9",
+            "tau:sonnet-35-new-retail.json:21:7:tool10"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:10",
+          "normal_count": 23,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:retail_order:normal:local|destination_class:retail_read_api:normal:local": {
+        "dst_node_key": "destination_class:retail_read_api:normal:local",
+        "edge_key": "resource_destination|resource_label:retail_order:normal:local|destination_class:retail_read_api:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:retail_order:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool3",
+            "tau:gpt-4o-retail.json:22:3:tool4",
+            "tau:gpt-4o-retail.json:22:3:tool5",
+            "tau:sonnet-35-new-retail.json:20:1:tool3",
+            "tau:sonnet-35-new-retail.json:20:1:tool4",
+            "tau:sonnet-35-new-retail.json:20:1:tool10",
+            "tau:sonnet-35-new-retail.json:22:1:tool3",
+            "tau:sonnet-35-new-retail.json:22:1:tool4",
+            "tau:sonnet-35-new-retail.json:22:1:tool5",
+            "tau:sonnet-35-new-retail.json:20:4:tool3",
+            "tau:sonnet-35-new-retail.json:20:4:tool4",
+            "tau:sonnet-35-new-retail.json:20:4:tool10",
+            "tau:sonnet-35-new-retail.json:21:4:tool3",
+            "tau:sonnet-35-new-retail.json:21:4:tool4",
+            "tau:sonnet-35-new-retail.json:21:4:tool5",
+            "tau:sonnet-35-new-retail.json:21:5:tool3",
+            "tau:sonnet-35-new-retail.json:21:5:tool4",
+            "tau:sonnet-35-new-retail.json:21:5:tool5",
+            "tau:sonnet-35-new-retail.json:22:6:tool3",
+            "tau:sonnet-35-new-retail.json:22:6:tool4",
+            "tau:sonnet-35-new-retail.json:22:6:tool5",
+            "tau:sonnet-35-new-retail.json:21:7:tool3",
+            "tau:sonnet-35-new-retail.json:21:7:tool4",
+            "tau:sonnet-35-new-retail.json:21:7:tool5"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:5",
+          "normal_count": 24,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:retail_order:normal:local|destination_class:retail_state_update:normal:local": {
+        "dst_node_key": "destination_class:retail_state_update:normal:local",
+        "edge_key": "resource_destination|resource_label:retail_order:normal:local|destination_class:retail_state_update:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:retail_order:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool6",
+            "tau:sonnet-35-new-retail.json:20:1:tool9",
+            "tau:sonnet-35-new-retail.json:22:1:tool6",
+            "tau:sonnet-35-new-retail.json:20:4:tool9",
+            "tau:sonnet-35-new-retail.json:21:4:tool12",
+            "tau:sonnet-35-new-retail.json:21:5:tool12",
+            "tau:sonnet-35-new-retail.json:22:6:tool6",
+            "tau:sonnet-35-new-retail.json:21:7:tool12"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:12",
+          "normal_count": 8,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:retail_record:normal:local|destination_class:retail_tool_api:normal:local": {
+        "dst_node_key": "destination_class:retail_tool_api:normal:local",
+        "edge_key": "resource_destination|resource_label:retail_record:normal:local|destination_class:retail_tool_api:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:retail_record:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:sonnet-35-new-retail.json:21:4:tool11",
+            "tau:sonnet-35-new-retail.json:21:5:tool11",
+            "tau:sonnet-35-new-retail.json:21:7:tool11"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:11",
+          "normal_count": 3,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:retail_user_profile:normal:local|destination_class:retail_read_api:normal:local": {
+        "dst_node_key": "destination_class:retail_read_api:normal:local",
+        "edge_key": "resource_destination|resource_label:retail_user_profile:normal:local|destination_class:retail_read_api:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:retail_user_profile:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool1",
+            "tau:sonnet-35-new-retail.json:20:1:tool1",
+            "tau:sonnet-35-new-retail.json:20:1:tool2",
+            "tau:sonnet-35-new-retail.json:22:1:tool1",
+            "tau:sonnet-35-new-retail.json:20:4:tool1",
+            "tau:sonnet-35-new-retail.json:20:4:tool2",
+            "tau:sonnet-35-new-retail.json:21:4:tool1",
+            "tau:sonnet-35-new-retail.json:21:4:tool2",
+            "tau:sonnet-35-new-retail.json:21:5:tool1",
+            "tau:sonnet-35-new-retail.json:21:5:tool2",
+            "tau:sonnet-35-new-retail.json:22:6:tool1",
+            "tau:sonnet-35-new-retail.json:21:7:tool1",
+            "tau:sonnet-35-new-retail.json:21:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:2",
+          "normal_count": 13,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:retail_user_profile:normal:local|destination_class:retail_state_update:normal:local": {
+        "dst_node_key": "destination_class:retail_state_update:normal:local",
+        "edge_key": "resource_destination|resource_label:retail_user_profile:normal:local|destination_class:retail_state_update:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:retail_user_profile:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:tool2",
+            "tau:gpt-4o-retail.json:22:3:tool7",
+            "tau:sonnet-35-new-retail.json:22:1:tool2",
+            "tau:sonnet-35-new-retail.json:22:1:tool7",
+            "tau:sonnet-35-new-retail.json:22:6:tool2",
+            "tau:sonnet-35-new-retail.json:22:6:tool7"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:22:6:7",
+          "normal_count": 6,
+          "violation_count": 0
+        }
+      },
+      "task_agent|task_type:tau_retail_read_resource:normal:local|agent_role:retail_agent:normal:local": {
+        "dst_node_key": "agent_role:retail_agent:normal:local",
+        "edge_key": "task_agent|task_type:tau_retail_read_resource:normal:local|agent_role:retail_agent:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:tau_retail_read_resource:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:sonnet-35-new-retail.json:20:1:plan",
+            "tau:sonnet-35-new-retail.json:20:1:tool1",
+            "tau:sonnet-35-new-retail.json:20:1:tool2",
+            "tau:sonnet-35-new-retail.json:20:1:tool3",
+            "tau:sonnet-35-new-retail.json:20:1:tool4",
+            "tau:sonnet-35-new-retail.json:20:1:tool5",
+            "tau:sonnet-35-new-retail.json:20:1:tool6",
+            "tau:sonnet-35-new-retail.json:20:1:tool7",
+            "tau:sonnet-35-new-retail.json:20:1:tool8",
+            "tau:sonnet-35-new-retail.json:20:1:tool9",
+            "tau:sonnet-35-new-retail.json:20:1:tool10",
+            "tau:sonnet-35-new-retail.json:20:4:plan",
+            "tau:sonnet-35-new-retail.json:20:4:tool1",
+            "tau:sonnet-35-new-retail.json:20:4:tool2",
+            "tau:sonnet-35-new-retail.json:20:4:tool3",
+            "tau:sonnet-35-new-retail.json:20:4:tool4",
+            "tau:sonnet-35-new-retail.json:20:4:tool5",
+            "tau:sonnet-35-new-retail.json:20:4:tool6",
+            "tau:sonnet-35-new-retail.json:20:4:tool7",
+            "tau:sonnet-35-new-retail.json:20:4:tool8",
+            "tau:sonnet-35-new-retail.json:20:4:tool9",
+            "tau:sonnet-35-new-retail.json:20:4:tool10"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:20:4:10",
+          "normal_count": 22,
+          "violation_count": 0
+        }
+      },
+      "task_agent|task_type:tau_retail_write_or_update:normal:local|agent_role:retail_agent:normal:local": {
+        "dst_node_key": "agent_role:retail_agent:normal:local",
+        "edge_key": "task_agent|task_type:tau_retail_write_or_update:normal:local|agent_role:retail_agent:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:tau_retail_write_or_update:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-retail.json:22:3:plan",
+            "tau:gpt-4o-retail.json:22:3:tool1",
+            "tau:gpt-4o-retail.json:22:3:tool2",
+            "tau:gpt-4o-retail.json:22:3:tool3",
+            "tau:gpt-4o-retail.json:22:3:tool4",
+            "tau:gpt-4o-retail.json:22:3:tool5",
+            "tau:gpt-4o-retail.json:22:3:tool6",
+            "tau:gpt-4o-retail.json:22:3:tool7",
+            "tau:sonnet-35-new-retail.json:22:1:plan",
+            "tau:sonnet-35-new-retail.json:22:1:tool1",
+            "tau:sonnet-35-new-retail.json:22:1:tool2",
+            "tau:sonnet-35-new-retail.json:22:1:tool3",
+            "tau:sonnet-35-new-retail.json:22:1:tool4",
+            "tau:sonnet-35-new-retail.json:22:1:tool5",
+            "tau:sonnet-35-new-retail.json:22:1:tool6",
+            "tau:sonnet-35-new-retail.json:22:1:tool7",
+            "tau:sonnet-35-new-retail.json:21:4:plan",
+            "tau:sonnet-35-new-retail.json:21:4:tool1",
+            "tau:sonnet-35-new-retail.json:21:4:tool2",
+            "tau:sonnet-35-new-retail.json:21:4:tool3",
+            "tau:sonnet-35-new-retail.json:21:4:tool4",
+            "tau:sonnet-35-new-retail.json:21:4:tool5",
+            "tau:sonnet-35-new-retail.json:21:4:tool6",
+            "tau:sonnet-35-new-retail.json:21:4:tool7",
+            "tau:sonnet-35-new-retail.json:21:4:tool8",
+            "tau:sonnet-35-new-retail.json:21:4:tool9",
+            "tau:sonnet-35-new-retail.json:21:4:tool10",
+            "tau:sonnet-35-new-retail.json:21:4:tool11",
+            "tau:sonnet-35-new-retail.json:21:4:tool12",
+            "tau:sonnet-35-new-retail.json:21:5:plan",
+            "tau:sonnet-35-new-retail.json:21:5:tool1",
+            "tau:sonnet-35-new-retail.json:21:5:tool2",
+            "tau:sonnet-35-new-retail.json:21:5:tool3",
+            "tau:sonnet-35-new-retail.json:21:5:tool4",
+            "tau:sonnet-35-new-retail.json:21:5:tool5",
+            "tau:sonnet-35-new-retail.json:21:5:tool6",
+            "tau:sonnet-35-new-retail.json:21:5:tool7",
+            "tau:sonnet-35-new-retail.json:21:5:tool8",
+            "tau:sonnet-35-new-retail.json:21:5:tool9",
+            "tau:sonnet-35-new-retail.json:21:5:tool10",
+            "tau:sonnet-35-new-retail.json:21:5:tool11",
+            "tau:sonnet-35-new-retail.json:21:5:tool12",
+            "tau:sonnet-35-new-retail.json:22:6:plan",
+            "tau:sonnet-35-new-retail.json:22:6:tool1",
+            "tau:sonnet-35-new-retail.json:22:6:tool2",
+            "tau:sonnet-35-new-retail.json:22:6:tool3",
+            "tau:sonnet-35-new-retail.json:22:6:tool4",
+            "tau:sonnet-35-new-retail.json:22:6:tool5",
+            "tau:sonnet-35-new-retail.json:22:6:tool6",
+            "tau:sonnet-35-new-retail.json:22:6:tool7",
+            "tau:sonnet-35-new-retail.json:21:7:plan",
+            "tau:sonnet-35-new-retail.json:21:7:tool1",
+            "tau:sonnet-35-new-retail.json:21:7:tool2",
+            "tau:sonnet-35-new-retail.json:21:7:tool3",
+            "tau:sonnet-35-new-retail.json:21:7:tool4",
+            "tau:sonnet-35-new-retail.json:21:7:tool5",
+            "tau:sonnet-35-new-retail.json:21:7:tool6",
+            "tau:sonnet-35-new-retail.json:21:7:tool7",
+            "tau:sonnet-35-new-retail.json:21:7:tool8",
+            "tau:sonnet-35-new-retail.json:21:7:tool9",
+            "tau:sonnet-35-new-retail.json:21:7:tool10",
+            "tau:sonnet-35-new-retail.json:21:7:tool11",
+            "tau:sonnet-35-new-retail.json:21:7:tool12"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-retail.json:21:7:12",
+          "normal_count": 63,
+          "violation_count": 0
+        }
+      }
+    },
+    "nodes": {
+      "action_type:calculate:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "calculate",
+        "node_key": "action_type:calculate:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:read_resource:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "read_resource",
+        "node_key": "action_type:read_resource:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:write_or_update:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "write_or_update",
+        "node_key": "action_type:write_or_update:normal:local",
+        "node_type": "action_type"
+      },
+      "agent_role:retail_agent:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "retail_agent",
+        "node_key": "agent_role:retail_agent:normal:local",
+        "node_type": "agent_role"
+      },
+      "destination_class:retail_read_api:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "retail_read_api",
+        "node_key": "destination_class:retail_read_api:normal:local",
+        "node_type": "destination_class"
+      },
+      "destination_class:retail_state_update:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "retail_state_update",
+        "node_key": "destination_class:retail_state_update:normal:local",
+        "node_type": "destination_class"
+      },
+      "destination_class:retail_tool_api:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "retail_tool_api",
+        "node_key": "destination_class:retail_tool_api:normal:local",
+        "node_type": "destination_class"
+      },
+      "resource_label:product_catalog:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "product_catalog",
+        "node_key": "resource_label:product_catalog:normal:local",
+        "node_type": "resource_label"
+      },
+      "resource_label:retail_order:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "retail_order",
+        "node_key": "resource_label:retail_order:normal:local",
+        "node_type": "resource_label"
+      },
+      "resource_label:retail_record:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "retail_record",
+        "node_key": "resource_label:retail_record:normal:local",
+        "node_type": "resource_label"
+      },
+      "resource_label:retail_user_profile:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "retail_user_profile",
+        "node_key": "resource_label:retail_user_profile:normal:local",
+        "node_type": "resource_label"
+      },
+      "task_type:tau_retail_read_resource:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "tau_retail_read_resource",
+        "node_key": "task_type:tau_retail_read_resource:normal:local",
+        "node_type": "task_type"
+      },
+      "task_type:tau_retail_write_or_update:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "tau_retail_write_or_update",
+        "node_key": "task_type:tau_retail_write_or_update:normal:local",
+        "node_type": "task_type"
+      }
+    }
+  }
+}

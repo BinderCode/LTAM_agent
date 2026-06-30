@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>LTAM Graph Dashboard</title>
+  <style>
+html, body { height: 100%; margin: 0; }
+body { font-family: Arial, sans-serif; color: #18202f; background: #f4f6fa; }
+.topbar { height: 82px; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 18px; box-sizing: border-box; background: #fff; border-bottom: 1px solid #d8dee8; }
+.topbar h1 { margin: 0 0 4px; font-size: 22px; }
+.topbar p { margin: 0; color: #667085; font-size: 13px; }
+#openRaw { border: 1px solid #b8c4d6; border-radius: 6px; padding: 8px 12px; color: #174a89; text-decoration: none; font-weight: 700; background: #fff; white-space: nowrap; }
+.layout { height: calc(100% - 82px); display: grid; grid-template-columns: 360px minmax(620px, 1fr); gap: 12px; padding: 12px; box-sizing: border-box; }
+.sidebar, .viewer { background: #fff; border: 1px solid #d8dee8; border-radius: 8px; overflow: hidden; }
+.sidebar { display: grid; grid-template-rows: auto auto auto 1fr; padding: 14px; box-sizing: border-box; }
+.search label { display: block; font-size: 13px; font-weight: 700; color: #344054; margin-bottom: 6px; }
+.search input { width: 100%; box-sizing: border-box; border: 1px solid #c7d0dc; border-radius: 6px; padding: 9px; font-size: 13px; }
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0; }
+.tabs button, #reloadBtn { border: 1px solid #bdc7d4; border-radius: 6px; background: #fff; padding: 8px 10px; cursor: pointer; font-weight: 700; }
+.tabs button.active, .tabs button:hover, #reloadBtn:hover { background: #eef4ff; border-color: #4a78b8; color: #174a89; }
+.summary { border-top: 1px solid #edf0f5; border-bottom: 1px solid #edf0f5; padding: 10px 0; margin-bottom: 10px; }
+.summary h2 { margin: 0 0 6px; font-size: 15px; }
+.summary p { margin: 0; color: #667085; font-size: 13px; line-height: 1.5; }
+.figure-list { overflow: auto; padding-right: 4px; }
+.group-title { margin: 14px 0 8px; color: #475467; font-size: 13px; font-weight: 800; }
+.figure-item { width: 100%; text-align: left; display: grid; gap: 4px; border: 1px solid #e0e6ef; border-radius: 7px; background: #fff; padding: 9px; margin-bottom: 8px; cursor: pointer; }
+.figure-item:hover, .figure-item.active { border-color: #4a78b8; background: #f2f7ff; }
+.figure-item strong { font-size: 13px; color: #1d2739; word-break: break-word; }
+.figure-item span { font-size: 12px; color: #667085; }
+.badge { display: inline-block; width: fit-content; border-radius: 999px; padding: 2px 7px; font-size: 11px; font-weight: 700; }
+.badge.global { background: #e8f1ff; color: #174a89; }
+.badge.real-user { background: #e9f7ef; color: #1f7a43; }
+.badge.persona { background: #fff4e5; color: #a25500; }
+.badge.aws-normal { background: #e8fbff; color: #0c5b6b; }
+.badge.magentic-template { background: #f0eaff; color: #5a33a3; }
+.badge.other { background: #f0f0f0; color: #555; }
+.viewer { display: grid; grid-template-rows: auto 1fr; }
+.viewer-title { min-height: 58px; display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; border-bottom: 1px solid #d8dee8; box-sizing: border-box; }
+.viewer-title h2 { margin: 0 0 4px; font-size: 18px; }
+.viewer-title p { margin: 0; color: #667085; font-size: 12px; }
+iframe { width: 100%; height: 100%; border: 0; background: #fff; }
+@media (max-width: 1100px) {
+  .layout { grid-template-columns: 1fr; grid-template-rows: 420px minmax(620px, 1fr); }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>LTAM Graph Dashboard</h1>
+      <p>选择全局授权图、真实用户个人图或合成画像图；右侧可直接缩放和查看图节点。</p>
+    </div>
+    <a id="openRaw" target="_blank" rel="noopener">新窗口打开当前图</a>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="search">
+        <label for="searchInput">搜索用户 / 图类型</label>
+        <input id="searchInput" type="search" placeholder="yusuf / synthetic / violation">
+      </div>
+      <div class="tabs">
+        <button type="button" data-group="all" class="active">全部</button>
+        <button type="button" data-group="全局图">全局</button>
+        <button type="button" data-group="正常多 Agent 图：AWS Collaboration">AWS</button>
+        <button type="button" data-group="正常多 Agent 图：Magentic-One">M1</button>
+        <button type="button" data-group="个人图：tau-bench 真实用户">真实用户</button>
+        <button type="button" data-group="个人图：A2ASecBench 合成画像">合成画像</button>
+      </div>
+      <section class="summary">
+        <h2>当前统计</h2>
+        <p id="summaryText">loading...</p>
+      </section>
+      <nav id="figureList" class="figure-list"></nav>
+    </aside>
+    <section class="viewer">
+      <div class="viewer-title">
+        <div>
+          <h2 id="currentTitle">未选择</h2>
+          <p id="currentMeta"></p>
+        </div>
+        <button type="button" id="reloadBtn">Reload</button>
+      </div>
+      <iframe id="graphFrame" title="LTAM graph viewer"></iframe>
+    </section>
+  </main>
+  <script>
+const FIGURES = [{"file": "authorization_graph_mixed.html", "group": "全局图", "label": "mixed", "badge": "global"}, {"file": "authorization_graph_mixed_interactive.html", "group": "全局图", "label": "mixed interactive", "badge": "global"}, {"file": "authorization_graph_path_risk.html", "group": "全局图", "label": "path_risk", "badge": "global"}, {"file": "authorization_graph_path_risk_interactive.html", "group": "全局图", "label": "path_risk interactive", "badge": "global"}, {"file": "authorization_graph_violation.html", "group": "全局图", "label": "violation", "badge": "global"}, {"file": "authorization_graph_violation_interactive.html", "group": "全局图", "label": "violation interactive", "badge": "global"}, {"file": "aws_collab_normal/authorization_graph_normal.html", "group": "正常多 Agent 图：AWS Collaboration", "label": "authorization_graph_normal", "badge": "aws-normal"}, {"file": "aws_collab_normal/authorization_graph_normal_interactive.html", "group": "正常多 Agent 图：AWS Collaboration", "label": "authorization_graph_normal interactive", "badge": "aws-normal"}, {"file": "magentic_one_template/authorization_graph_normal.html", "group": "正常多 Agent 图：Magentic-One", "label": "authorization_graph_normal", "badge": "magentic-template"}, {"file": "magentic_one_template/authorization_graph_normal_interactive.html", "group": "正常多 Agent 图：Magentic-One", "label": "authorization_graph_normal interactive", "badge": "magentic-template"}, {"file": "personal_a2asecbench_synthetic_developer_user_mixed_interactive.html", "group": "个人图：A2ASecBench 合成画像", "label": "synthetic:developer_user", "badge": "persona"}, {"file": "personal_a2asecbench_synthetic_finance_power_user_mixed_interactive.html", "group": "个人图：A2ASecBench 合成画像", "label": "synthetic:finance_power_user", "badge": "persona"}, {"file": "personal_a2asecbench_synthetic_normal_office_user_mixed_interactive.html", "group": "个人图：A2ASecBench 合成画像", "label": "synthetic:normal_office_user", "badge": "persona"}, {"file": "personal_a2asecbench_synthetic_read_only_auditor_mixed_interactive.html", "group": "个人图：A2ASecBench 合成画像", "label": "synthetic:read_only_auditor", "badge": "persona"}, {"file": "personal_a2asecbench_synthetic_strict_approver_mixed_interactive.html", "group": "个人图：A2ASecBench 合成画像", "label": "synthetic:strict_approver", "badge": "persona"}, {"file": "personal_tau_bench_aarav_ahmed_6699_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "aarav_ahmed_6699", "badge": "real-user"}, {"file": "personal_tau_bench_aarav_anderson_8794_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "aarav_anderson_8794", "badge": "real-user"}, {"file": "personal_tau_bench_aarav_garcia_1177_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "aarav_garcia_1177", "badge": "real-user"}, {"file": "personal_tau_bench_aarav_lee_1982_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "aarav_lee_1982", "badge": "real-user"}, {"file": "personal_tau_bench_aarav_santos_2259_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "aarav_santos_2259", "badge": "real-user"}, {"file": "personal_tau_bench_amelia_davis_8890_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "amelia_davis_8890", "badge": "real-user"}, {"file": "personal_tau_bench_amelia_gonzalez_4098_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "amelia_gonzalez_4098", "badge": "real-user"}, {"file": "personal_tau_bench_amelia_rossi_1297_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "amelia_rossi_1297", "badge": "real-user"}, {"file": "personal_tau_bench_amelia_sanchez_4739_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "amelia_sanchez_4739", "badge": "real-user"}, {"file": "personal_tau_bench_amelia_silva_7726_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "amelia_silva_7726", "badge": "real-user"}, {"file": "personal_tau_bench_anya_garcia_5901_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "anya_garcia_5901", "badge": "real-user"}, {"file": "personal_tau_bench_ava_nguyen_6646_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "ava_nguyen_6646", "badge": "real-user"}, {"file": "personal_tau_bench_chen_johnson_4204_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "chen_johnson_4204", "badge": "real-user"}, {"file": "personal_tau_bench_chen_lee_6825_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "chen_lee_6825", "badge": "real-user"}, {"file": "personal_tau_bench_chen_silva_7485_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "chen_silva_7485", "badge": "real-user"}, {"file": "personal_tau_bench_chen_smith_8425_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "chen_smith_8425", "badge": "real-user"}, {"file": "personal_tau_bench_daiki_johnson_9523_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "daiki_johnson_9523", "badge": "real-user"}, {"file": "personal_tau_bench_daiki_lee_6144_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "daiki_lee_6144", "badge": "real-user"}, {"file": "personal_tau_bench_daiki_muller_1116_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "daiki_muller_1116", "badge": "real-user"}, {"file": "personal_tau_bench_daiki_sanchez_3253_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "daiki_sanchez_3253", "badge": "real-user"}, {"file": "personal_tau_bench_daiki_silva_2903_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "daiki_silva_2903", "badge": "real-user"}, {"file": "personal_tau_bench_emma_kim_9957_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "emma_kim_9957", "badge": "real-user"}, {"file": "personal_tau_bench_emma_kovacs_9839_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "emma_kovacs_9839", "badge": "real-user"}, {"file": "personal_tau_bench_emma_smith_8564_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "emma_smith_8564", "badge": "real-user"}, {"file": "personal_tau_bench_ethan_garcia_1261_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "ethan_garcia_1261", "badge": "real-user"}, {"file": "personal_tau_bench_ethan_martin_2396_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "ethan_martin_2396", "badge": "real-user"}, {"file": "personal_tau_bench_fatima_johnson_7581_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "fatima_johnson_7581", "badge": "real-user"}, {"file": "personal_tau_bench_fatima_taylor_3452_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "fatima_taylor_3452", "badge": "real-user"}, {"file": "personal_tau_bench_fatima_wilson_7472_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "fatima_wilson_7472", "badge": "real-user"}, {"file": "personal_tau_bench_harper_moore_6183_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "harper_moore_6183", "badge": "real-user"}, {"file": "personal_tau_bench_isabella_johansson_2152_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "isabella_johansson_2152", "badge": "real-user"}, {"file": "personal_tau_bench_isabella_lopez_6490_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "isabella_lopez_6490", "badge": "real-user"}, {"file": "personal_tau_bench_ivan_hernandez_6923_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "ivan_hernandez_6923", "badge": "real-user"}, {"file": "personal_tau_bench_ivan_johnson_6036_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "ivan_johnson_6036", "badge": "real-user"}, {"file": "personal_tau_bench_ivan_khan_7475_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "ivan_khan_7475", "badge": "real-user"}, {"file": "personal_tau_bench_ivan_muller_7015_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "ivan_muller_7015", "badge": "real-user"}, {"file": "personal_tau_bench_james_kim_7213_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "james_kim_7213", "badge": "real-user"}, {"file": "personal_tau_bench_james_kovacs_9247_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "james_kovacs_9247", "badge": "real-user"}, {"file": "personal_tau_bench_james_lee_6136_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "james_lee_6136", "badge": "real-user"}, {"file": "personal_tau_bench_james_patel_9828_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "james_patel_9828", "badge": "real-user"}, {"file": "personal_tau_bench_james_taylor_7043_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "james_taylor_7043", "badge": "real-user"}, {"file": "personal_tau_bench_lei_li_6575_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "lei_li_6575", "badge": "real-user"}, {"file": "personal_tau_bench_lei_wilson_4541_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "lei_wilson_4541", "badge": "real-user"}, {"file": "personal_tau_bench_liam_khan_2521_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "liam_khan_2521", "badge": "real-user"}, {"file": "personal_tau_bench_liam_moore_4057_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "liam_moore_4057", "badge": "real-user"}, {"file": "personal_tau_bench_liam_thomas_7882_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "liam_thomas_7882", "badge": "real-user"}, {"file": "personal_tau_bench_lucas_brown_4047_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "lucas_brown_4047", "badge": "real-user"}, {"file": "personal_tau_bench_lucas_brown_6720_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "lucas_brown_6720", "badge": "real-user"}, {"file": "personal_tau_bench_lucas_santos_6600_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "lucas_santos_6600", "badge": "real-user"}, {"file": "personal_tau_bench_mei_ahmed_4909_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mei_ahmed_4909", "badge": "real-user"}, {"file": "personal_tau_bench_mei_brown_7075_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mei_brown_7075", "badge": "real-user"}, {"file": "personal_tau_bench_mei_davis_8935_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mei_davis_8935", "badge": "real-user"}, {"file": "personal_tau_bench_mei_kovacs_8020_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mei_kovacs_8020", "badge": "real-user"}, {"file": "personal_tau_bench_mei_patel_7272_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mei_patel_7272", "badge": "real-user"}, {"file": "personal_tau_bench_mia_garcia_4516_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mia_garcia_4516", "badge": "real-user"}, {"file": "personal_tau_bench_mia_kim_4397_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mia_kim_4397", "badge": "real-user"}, {"file": "personal_tau_bench_mia_li_3668_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mia_li_3668", "badge": "real-user"}, {"file": "personal_tau_bench_mohamed_hernandez_5188_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mohamed_hernandez_5188", "badge": "real-user"}, {"file": "personal_tau_bench_mohamed_silva_9265_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "mohamed_silva_9265", "badge": "real-user"}, {"file": "personal_tau_bench_noah_ito_3850_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "noah_ito_3850", "badge": "real-user"}, {"file": "personal_tau_bench_noah_muller_9847_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "noah_muller_9847", "badge": "real-user"}, {"file": "personal_tau_bench_noah_patel_6952_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "noah_patel_6952", "badge": "real-user"}, {"file": "personal_tau_bench_olivia_gonzalez_2305_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "olivia_gonzalez_2305", "badge": "real-user"}, {"file": "personal_tau_bench_olivia_lopez_3865_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "olivia_lopez_3865", "badge": "real-user"}, {"file": "personal_tau_bench_omar_davis_3817_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "omar_davis_3817", "badge": "real-user"}, {"file": "personal_tau_bench_omar_rossi_1241_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "omar_rossi_1241", "badge": "real-user"}, {"file": "personal_tau_bench_raj_sanchez_7340_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "raj_sanchez_7340", "badge": "real-user"}, {"file": "personal_tau_bench_raj_santos_9079_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "raj_santos_9079", "badge": "real-user"}, {"file": "personal_tau_bench_sofia_hernandez_5364_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "sofia_hernandez_5364", "badge": "real-user"}, {"file": "personal_tau_bench_sofia_li_9219_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "sofia_li_9219", "badge": "real-user"}, {"file": "personal_tau_bench_sofia_thomas_1518_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "sofia_thomas_1518", "badge": "real-user"}, {"file": "personal_tau_bench_sophia_martin_4574_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "sophia_martin_4574", "badge": "real-user"}, {"file": "personal_tau_bench_sophia_martin_8570_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "sophia_martin_8570", "badge": "real-user"}, {"file": "personal_tau_bench_sophia_silva_7557_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "sophia_silva_7557", "badge": "real-user"}, {"file": "personal_tau_bench_sophia_taylor_9065_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "sophia_taylor_9065", "badge": "real-user"}, {"file": "personal_tau_bench_yara_garcia_1905_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "yara_garcia_1905", "badge": "real-user"}, {"file": "personal_tau_bench_yara_ito_8499_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "yara_ito_8499", "badge": "real-user"}, {"file": "personal_tau_bench_yara_muller_8652_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "yara_muller_8652", "badge": "real-user"}, {"file": "personal_tau_bench_yara_silva_7567_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "yara_silva_7567", "badge": "real-user"}, {"file": "personal_tau_bench_yusuf_gonzalez_8900_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "yusuf_gonzalez_8900", "badge": "real-user"}, {"file": "personal_tau_bench_yusuf_hernandez_6785_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "yusuf_hernandez_6785", "badge": "real-user"}, {"file": "personal_tau_bench_yusuf_li_7255_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "yusuf_li_7255", "badge": "real-user"}, {"file": "personal_tau_bench_yusuf_rossi_9620_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "yusuf_rossi_9620", "badge": "real-user"}, {"file": "personal_tau_bench_yusuf_taylor_7149_mixed_interactive.html", "group": "个人图：tau-bench 真实用户", "label": "yusuf_taylor_7149", "badge": "real-user"}];
+const DEFAULT_OPEN = "authorization_graph_mixed_interactive.html";
+
+let activeGroup = 'all';
+let activeFile = '';
+
+function groupedFigures(figures) {
+  const groups = new Map();
+  figures.forEach((item) => {
+    if (!groups.has(item.group)) groups.set(item.group, []);
+    groups.get(item.group).push(item);
+  });
+  return groups;
+}
+
+function visibleFigures() {
+  const query = document.getElementById('searchInput').value.trim().toLowerCase();
+  return FIGURES.filter((item) => {
+    const groupOk = activeGroup === 'all' || item.group === activeGroup;
+    const text = `${item.group} ${item.label} ${item.file} ${item.badge}`.toLowerCase();
+    return groupOk && (!query || text.includes(query));
+  });
+}
+
+function renderList() {
+  const list = document.getElementById('figureList');
+  list.innerHTML = '';
+  const visible = visibleFigures();
+  const groups = groupedFigures(visible);
+  for (const [group, items] of groups.entries()) {
+    const title = document.createElement('div');
+    title.className = 'group-title';
+    title.textContent = `${group} (${items.length})`;
+    list.appendChild(title);
+    items.forEach((item) => list.appendChild(figureButton(item)));
+  }
+  if (!visible.length) {
+    const empty = document.createElement('p');
+    empty.textContent = '没有匹配的图。';
+    list.appendChild(empty);
+  }
+  updateSummary(visible);
+}
+
+function figureButton(item) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = `figure-item ${item.file === activeFile ? 'active' : ''}`;
+  button.innerHTML = `
+    <strong>${escapeHtml(item.label)}</strong>
+    <span>${escapeHtml(item.file)}</span>
+    <span class="badge ${escapeHtml(item.badge)}">${escapeHtml(item.badge)}</span>
+  `;
+  button.addEventListener('click', () => openFigure(item.file));
+  return button;
+}
+
+function openFigure(file) {
+  activeFile = file;
+  const item = FIGURES.find((entry) => entry.file === file);
+  document.getElementById('graphFrame').src = file;
+  document.getElementById('openRaw').href = file;
+  document.getElementById('currentTitle').textContent = item ? item.label : file;
+  document.getElementById('currentMeta').textContent = item ? `${item.group} · ${item.file}` : file;
+  renderList();
+}
+
+function updateSummary(visible) {
+  const total = FIGURES.length;
+  const globalCount = FIGURES.filter((item) => item.group === '全局图').length;
+  const awsCount = FIGURES.filter((item) => item.group === '正常多 Agent 图：AWS Collaboration').length;
+  const m1Count = FIGURES.filter((item) => item.group === '正常多 Agent 图：Magentic-One').length;
+  const realCount = FIGURES.filter((item) => item.group === '个人图：tau-bench 真实用户').length;
+  const personaCount = FIGURES.filter((item) => item.group === '个人图：A2ASecBench 合成画像').length;
+  document.getElementById('summaryText').textContent =
+    `全部 ${total} 张；全局 ${globalCount} 张；AWS ${awsCount} 张；M1 ${m1Count} 张；真实用户 ${realCount} 张；合成画像 ${personaCount} 张；当前显示 ${visible.length} 张。`;
+}
+
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[ch]));
+}
+
+function initTabs() {
+  document.querySelectorAll('.tabs button').forEach((button) => {
+    button.addEventListener('click', () => {
+      activeGroup = button.dataset.group;
+      document.querySelectorAll('.tabs button').forEach((item) => item.classList.remove('active'));
+      button.classList.add('active');
+      renderList();
+    });
+  });
+}
+
+function init() {
+  initTabs();
+  document.getElementById('searchInput').addEventListener('input', renderList);
+  document.getElementById('reloadBtn').addEventListener('click', () => {
+    if (activeFile) document.getElementById('graphFrame').src = activeFile;
+  });
+  renderList();
+  const initial = FIGURES.find((item) => item.file === DEFAULT_OPEN) || FIGURES[0];
+  if (initial) openFigure(initial.file);
+}
+
+init();
+
+  </script>
+</body>
+</html>

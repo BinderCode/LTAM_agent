@@ -1,0 +1,523 @@
+{
+  "run_status": "slides_recorded",
+  "deck_name": "multi_agent_privilege_escalation_defense_ppt",
+  "selected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "prompt_source": "inline regenerated Slide 8 architecture prompt in this Codex conversation, with explicit Tool Agent label and bottom two core message lines",
+    "size": "16:9 landscape; built-in image tool output 1672x941",
+    "quality": "built-in default",
+    "approved_sample_path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+    "source_generated_path": "/home/bz/.codex/generated_images/019ed3d8-1404-7f20-b42a-f7508dbc76b4/ig_0327913c474af879016a322e12fae88198837dad2df95cbf5e.png",
+    "input_context_preparation": "No strict source images. The regenerated sample slide was copied into origin_image/slide_08.png and inspected with view_image.",
+    "handoff_rule": "Subagents must use the same built-in image_gen generate path. Return a blocker if that backend is unavailable; do not switch to local rendering or CLI fallback."
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_01",
+      "number": 1,
+      "title": "多 Agent 越权攻击防御技术路线",
+      "job": "prompts/slide_01.json",
+      "out": "origin_image/slide_01.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed409-cc76-76e1-9a75-049343e1d707",
+        "agent_nickname": "Popper",
+        "prompt": "prompts/slide_01.json",
+        "prompt_sha256": "64aef3d276d860c0b9c4a06554a2127a2ec147c1049a5cd9c6937e140cb7eace",
+        "dispatched_at": "2026-06-17T05:24:39Z"
+      },
+      "result": {
+        "agent_id": "019ed409-cc76-76e1-9a75-049343e1d707",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed409-cc76-76e1-9a75-049343e1d707/ig_0950d036a14eea22016a322fafd750819a8ae424a9865412e6.png",
+        "selected_source_sha256": "60160eae600e2d864ad980398488649f2dbed662a1ad015944924c6c6cc09602",
+        "final_image": "origin_image/slide_01.png",
+        "final_image_sha256": "60160eae600e2d864ad980398488649f2dbed662a1ad015944924c6c6cc09602",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Chinese text is readable, style matches the approved dark security whitepaper sample, and no important content appears truncated or overlapping.",
+        "recorded_at": "2026-06-17T05:27:40Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_02",
+      "number": 2,
+      "title": "研究背景：多 Agent 协作带来新攻击面",
+      "job": "prompts/slide_02.json",
+      "out": "origin_image/slide_02.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40a-1954-7b92-8e73-249dcf72a1c4",
+        "agent_nickname": "Gibbs",
+        "prompt": "prompts/slide_02.json",
+        "prompt_sha256": "b8c424dce60275f90d1b853a2956ad77a8a51418a332231761083bb37d6f57f4",
+        "dispatched_at": "2026-06-17T05:24:57Z"
+      },
+      "result": {
+        "agent_id": "019ed40a-1954-7b92-8e73-249dcf72a1c4",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40a-1954-7b92-8e73-249dcf72a1c4/ig_0815f710fa2e07a9016a322ffe45688199a19088809bf64549.png",
+        "selected_source_sha256": "17995e44d5ce2b05d64c813ff9fb59aa76ddee9347e9c2a79ad272f594b7d58d",
+        "final_image": "origin_image/slide_02.png",
+        "final_image_sha256": "17995e44d5ce2b05d64c813ff9fb59aa76ddee9347e9c2a79ad272f594b7d58d",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "中文标题与要点可读，右侧多 Agent 网络清晰，整体深色安全白皮书风格与已批准样张一致且无明显截断或重叠。",
+        "recorded_at": "2026-06-17T05:28:30Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_03",
+      "number": 3,
+      "title": "核心问题：单步合法，全链越权",
+      "job": "prompts/slide_03.json",
+      "out": "origin_image/slide_03.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40a-60c7-7670-b4b2-b3c36d21cfa4",
+        "agent_nickname": "Nietzsche",
+        "prompt": "prompts/slide_03.json",
+        "prompt_sha256": "15575ae1b2efb83784fb30a8973cbc308c61523f7d41e0576ca08cb9a1c76097",
+        "dispatched_at": "2026-06-17T05:25:16Z"
+      },
+      "result": {
+        "agent_id": "019ed40a-60c7-7670-b4b2-b3c36d21cfa4",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40a-60c7-7670-b4b2-b3c36d21cfa4/ig_0ad74e003b720994016a322fdc28e481998aed373d8045eb10.png",
+        "selected_source_sha256": "2d94086ffaeffaeeb7df72361d1848a026b2996b23c0406bd8df280425795c2b",
+        "final_image": "origin_image/slide_03.png",
+        "final_image_sha256": "2d94086ffaeffaeeb7df72361d1848a026b2996b23c0406bd8df280425795c2b",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Chinese text is readable, the dark security whitepaper style matches the approved sample, and the three-step allowed-chain versus red escalation framing has no visible truncation or overlap.",
+        "recorded_at": "2026-06-17T05:28:12Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_04",
+      "number": 4,
+      "title": "威胁模型与攻击类型",
+      "job": "prompts/slide_04.json",
+      "out": "origin_image/slide_04.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40a-b06b-7283-b03e-63b89a75b3cc",
+        "agent_nickname": "Aristotle",
+        "prompt": "prompts/slide_04.json",
+        "prompt_sha256": "c51d96e81bcdd6bd82cb271ffb73e59ca2ce255abf859810e585cd3fbb236f95",
+        "dispatched_at": "2026-06-17T05:25:35Z"
+      },
+      "result": {
+        "agent_id": "019ed40a-b06b-7283-b03e-63b89a75b3cc",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40a-b06b-7283-b03e-63b89a75b3cc/ig_075bda54eb02ac72016a323002c8b0819bbcafe39b3cf8722c.png",
+        "selected_source_sha256": "689559798df8b03bb70faaa45e4ece653c02eaf7a169361305f8e12027897de1",
+        "final_image": "origin_image/slide_04.png",
+        "final_image_sha256": "689559798df8b03bb70faaa45e4ece653c02eaf7a169361305f8e12027897de1",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Chinese text is readable, the dark technical security style matches the approved sample, and no important content appears truncated or overlapping.",
+        "recorded_at": "2026-06-17T05:28:56Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_05",
+      "number": 5,
+      "title": "现有防御为什么不够",
+      "job": "prompts/slide_05.json",
+      "out": "origin_image/slide_05.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40a-fb34-79c3-8201-75e518f7ef19",
+        "agent_nickname": "Plato",
+        "prompt": "prompts/slide_05.json",
+        "prompt_sha256": "9b3847165bebd618ceaf2c95b0f17b96b909afe0c1d1962000582e0644306104",
+        "dispatched_at": "2026-06-17T05:25:55Z"
+      },
+      "result": {
+        "agent_id": "019ed40a-fb34-79c3-8201-75e518f7ef19",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40a-fb34-79c3-8201-75e518f7ef19/ig_0f7f881d821178f5016a3230063f3481998d05c1b372b2958e.png",
+        "selected_source_sha256": "d1c64186430fb3aa722611defa2f9e51463d6889023a1f30aea193e43cf8f11c",
+        "final_image": "origin_image/slide_05.png",
+        "final_image_sha256": "d1c64186430fb3aa722611defa2f9e51463d6889023a1f30aea193e43cf8f11c",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Chinese text is readable, the comparison/gap layout matches the approved dark security-whitepaper style, and I found no truncation or major overlap.",
+        "recorded_at": "2026-06-17T05:28:46Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_06",
+      "number": 6,
+      "title": "两个关键澄清：为什么必须是外部可信 Runtime",
+      "job": "prompts/slide_06.json",
+      "out": "origin_image/slide_06.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40b-4a30-7383-86e2-c3614f584839",
+        "agent_nickname": "Peirce",
+        "prompt": "prompts/slide_06.json",
+        "prompt_sha256": "0dd864c3488ba4d22c6306485a01cd37ddeeef17c393ea0292e3e59191ad754d",
+        "dispatched_at": "2026-06-17T05:26:19Z"
+      },
+      "result": {
+        "agent_id": "019ed40b-4a30-7383-86e2-c3614f584839",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40b-4a30-7383-86e2-c3614f584839/ig_0d8b9c9c764fdcc6016a3230229de4819a9334bfb7eb278015.png",
+        "selected_source_sha256": "eb4c9879c8f917f8b87c1330ba2cc04d58e295792ece8d175f3bba3ebef60782",
+        "final_image": "origin_image/slide_06.png",
+        "final_image_sha256": "eb4c9879c8f917f8b87c1330ba2cc04d58e295792ece8d175f3bba3ebef60782",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Chinese text is readable, the two-column trust-boundary layout matches the approved dark security-whitepaper style, and no important content appears truncated or overlapped.",
+        "recorded_at": "2026-06-17T05:29:32Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_07",
+      "number": 7,
+      "title": "总体目标：端侧可信防御闭环",
+      "job": "prompts/slide_07.json",
+      "out": "origin_image/slide_07.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40e-344d-7033-97d4-c78fba6a1a87",
+        "agent_nickname": "Volta",
+        "prompt": "prompts/slide_07.json",
+        "prompt_sha256": "00c10f95ccfe7be744eb907b2ba1d0f4d03a16b2930c8ecd814ef6ab42607f51",
+        "dispatched_at": "2026-06-17T05:29:32Z"
+      },
+      "result": {
+        "agent_id": "019ed40e-344d-7033-97d4-c78fba6a1a87",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40e-344d-7033-97d4-c78fba6a1a87/ig_02fd9f7483a4bc7f016a3230d531ac819b815f298c4642eaed.png",
+        "selected_source_sha256": "e72488695a76f2cf16a8ca3fb67cba569a71e6dfc0f13c3656cf49b8883eee6f",
+        "final_image": "origin_image/slide_07.png",
+        "final_image_sha256": "e72488695a76f2cf16a8ca3fb67cba569a71e6dfc0f13c3656cf49b8883eee6f",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "中文文本清晰可读，风格与 slide_08 深色技术白皮书样式一致，未见截断或重叠。",
+        "recorded_at": "2026-06-17T05:32:04Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_08",
+      "number": 8,
+      "title": "系统架构：Restricted Runtime + Tool Broker + LTAM",
+      "job": "prompts/slide_08.json",
+      "out": "origin_image/slide_08.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "accepted",
+      "dispatch": null,
+      "result": {
+        "final_image": "origin_image/slide_08.png",
+        "accepted_sample": true
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_09",
+      "number": 9,
+      "title": "核心数据结构：Personal Authorization Graph",
+      "job": "prompts/slide_09.json",
+      "out": "origin_image/slide_09.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40e-974f-7013-8581-5ac98427e929",
+        "agent_nickname": "Mill",
+        "prompt": "prompts/slide_09.json",
+        "prompt_sha256": "c596308fb6a0b00edffd1adb40c21433700e12ce7ffcf86efa6e5f7def3b08bd",
+        "dispatched_at": "2026-06-17T05:29:53Z"
+      },
+      "result": {
+        "agent_id": "019ed40e-974f-7013-8581-5ac98427e929",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40e-974f-7013-8581-5ac98427e929/ig_013de64f6020997e016a3230f1591c8199855b6c87caf74db2.png",
+        "selected_source_sha256": "593dd2528d60d4653ca72473cd9b7afe91c8d31678427230a6ab390dd06a6cf1",
+        "final_image": "origin_image/slide_09.png",
+        "final_image_sha256": "593dd2528d60d4653ca72473cd9b7afe91c8d31678427230a6ab390dd06a6cf1",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Chinese text is readable; style matches approved Slide 8; no visible truncation or overlap.",
+        "recorded_at": "2026-06-17T05:33:01Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_10",
+      "number": 10,
+      "title": "执行链路：从用户授权到可验证回执",
+      "job": "prompts/slide_10.json",
+      "out": "origin_image/slide_10.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40e-e2cc-7783-82bc-f6cce7b60479",
+        "agent_nickname": "Avicenna",
+        "prompt": "prompts/slide_10.json",
+        "prompt_sha256": "a2ab6becf48760c9c7e789e28a9af6a4d37e25091a50230ff0c4bbd8cc621f48",
+        "dispatched_at": "2026-06-17T05:30:11Z"
+      },
+      "result": {
+        "agent_id": "019ed40e-e2cc-7783-82bc-f6cce7b60479",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40e-e2cc-7783-82bc-f6cce7b60479/ig_02a63f9552bd6862016a3231184518819b9c54ddbe651a83d6.png",
+        "selected_source_sha256": "e7ec5ee8fdec8f5178eddb163b683d66c633ee58ed460bee4355faa18a0c63ff",
+        "final_image": "origin_image/slide_10.png",
+        "final_image_sha256": "e7ec5ee8fdec8f5178eddb163b683d66c633ee58ed460bee4355faa18a0c63ff",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "已检查生成图，中文标题与关键标签清晰可读，整体风格与 Slide 8 一致，未见明显截断或重叠。",
+        "recorded_at": "2026-06-17T05:33:57Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_11",
+      "number": 11,
+      "title": "创新点一与二：可信授权图 + Hybrid Enforcement",
+      "job": "prompts/slide_11.json",
+      "out": "origin_image/slide_11.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40f-2dc3-7760-b3aa-df3ede568f70",
+        "agent_nickname": "Lorentz",
+        "prompt": "prompts/slide_11.json",
+        "prompt_sha256": "2bfb2f5321753591ffcbef4c0016389d2f33aca317dc609b61b4c1033a8bf72e",
+        "dispatched_at": "2026-06-17T05:30:31Z"
+      },
+      "result": {
+        "agent_id": "019ed40f-2dc3-7760-b3aa-df3ede568f70",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40f-2dc3-7760-b3aa-df3ede568f70/ig_0c3ed904b0e6fcfb016a32312830bc819a97fb684ad47ba726.png",
+        "selected_source_sha256": "0fa71a895686f93573df2a9493cb82aa43e9349ba0e34e1c8fed3b71eb2d84e0",
+        "final_image": "origin_image/slide_11.png",
+        "final_image_sha256": "0fa71a895686f93573df2a9493cb82aa43e9349ba0e34e1c8fed3b71eb2d84e0",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Chinese text is readable, the dark security-whitepaper style matches the approved Slide 8 sample, and the four output actions have no truncation or overlap.",
+        "recorded_at": "2026-06-17T05:33:58Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_12",
+      "number": 12,
+      "title": "创新点三：越权子图抽象与联邦复用",
+      "job": "prompts/slide_12.json",
+      "out": "origin_image/slide_12.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40f-7c9e-7cc0-bbd5-c4755b7291ec",
+        "agent_nickname": "Kant",
+        "prompt": "prompts/slide_12.json",
+        "prompt_sha256": "db5b76be8cd860f162125526f71cc2f8ea1ccaf2afba02f09f19f3d639699717",
+        "dispatched_at": "2026-06-17T05:30:50Z"
+      },
+      "result": {
+        "agent_id": "019ed40f-7c9e-7cc0-bbd5-c4755b7291ec",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40f-7c9e-7cc0-bbd5-c4755b7291ec/ig_0e3c17ffcbe9946a016a323125016c8198b2715548e318c193.png",
+        "selected_source_sha256": "c74a3ad1d77aed5850bbe02fa5cb30f05a7f58f1d35931c95dc771e1d0048490",
+        "final_image": "origin_image/slide_12.png",
+        "final_image_sha256": "c74a3ad1d77aed5850bbe02fa5cb30f05a7f58f1d35931c95dc771e1d0048490",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "已检查候选图，中文整体清晰可读，深色安全白皮书风格与 Slide 8 一致，四段流程、隐私保护说明和 lineage pattern hash 字段均已呈现且无明显截断重叠。",
+        "recorded_at": "2026-06-17T05:33:58Z"
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_13",
+      "number": 13,
+      "title": "实验设计与预期贡献",
+      "job": "prompts/slide_13.json",
+      "out": "origin_image/slide_13.png",
+      "input_images": [
+        {
+          "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+        }
+      ],
+      "requires_context_images": true,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "019ed40f-c49c-7631-9059-3ae7695c1c89",
+        "agent_nickname": "Dalton",
+        "prompt": "prompts/slide_13.json",
+        "prompt_sha256": "5dc2fda83e147c13188cb466f2b9b3b5b26f7845d0827076e60aafd4838edcc8",
+        "dispatched_at": "2026-06-17T05:31:11Z"
+      },
+      "result": {
+        "agent_id": "019ed40f-c49c-7631-9059-3ae7695c1c89",
+        "backend_used": "built-in image tool",
+        "selected_source": "/home/bz/.codex/generated_images/019ed40f-c49c-7631-9059-3ae7695c1c89/ig_0bc8443a667c54b5016a3231456438819ba040341cab6b8ab3.png",
+        "selected_source_sha256": "87b81b48b343ffc3deed657a3591ee018d52bca435c8bf91b179ba25ea63a495",
+        "final_image": "origin_image/slide_13.png",
+        "final_image_sha256": "87b81b48b343ffc3deed657a3591ee018d52bca435c8bf91b179ba25ea63a495",
+        "expected_backend": "built-in image tool",
+        "expected_backend_labels": [
+          "built-in image tool",
+          "image_gen"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Chinese text is readable, style matches Slide 8, and no important content appears truncated or overlapping.",
+        "recorded_at": "2026-06-17T05:34:35Z"
+      },
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-06-17T05:34:35Z"
+}

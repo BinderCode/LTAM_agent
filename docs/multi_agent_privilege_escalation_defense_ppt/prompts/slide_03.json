@@ -1,0 +1,43 @@
+{
+  "slide": 3,
+  "title": "核心问题：单步合法，全链越权",
+  "prompt": "# Codex PPT Slide Image Prompt\n\n## Canvas\n{\n  \"type\": \"16:9 full-slide PowerPoint image\",\n  \"language\": \"Chinese\",\n  \"slide_number\": 3,\n  \"render_slide_number\": false\n}\n\n## Deck Goal\n为论文答辩/技术路线汇报生成一套深色、简洁、可信安全系统风格的 PPT，解释多 Agent 越权攻击问题、外部可信 Runtime 的必要性、LTAM 架构、授权图机制、Hybrid Enforcement 与实验设计。\n\n## Required Background\n{\n  \"deck_context\": {\n    \"source_summary\": \"源文档提出一种面向 Cross-Agent Privilege Laundering 的端侧可信防御闭环。核心思想是在现有 sandbox 和 tool guardrail 之上，引入 Restricted Agent Runtime、Tool Broker 与 SGX-protected LTAM，可信记录 agent-agent 委托和 agent-tool 动作，沉淀为本地带权 Personal Authorization Graph，并在真实副作用动作执行前结合静态规则和动态图查询进行检查。越权链路可抽象为隐私保护风险摘要，经云端聚类和签名分发后复用。\",\n    \"core_claim\": \"多 Agent 越权的关键不在单次 tool call，而在真实委托链、数据流和副作用动作组合；因此防御必须由外部可信 runtime 在动作发生前强制执行，并生成可验证证据。\",\n    \"canonical_terms\": [\n      \"Cross-Agent Privilege Laundering\",\n      \"Restricted Agent Runtime\",\n      \"Tool Broker\",\n      \"SGX-protected LTAM\",\n      \"Personal Authorization Graph\",\n      \"ActionToken\",\n      \"ExecutionReceipt\",\n      \"RootCapability\",\n      \"Hybrid Enforcement\",\n      \"Escalation Subgraph\"\n    ],\n    \"trusted_untrusted_boundary\": \"LLM、agent、插件、网页、工具反馈、普通日志均视为不可信；SGX enclave 内的 LTAM、sealed state、签名密钥、ActionToken 和 ExecutionReceipt 是可信根。\",\n    \"important_clarifications\": [\n      \"LLM 本身是可被 prompt、工具返回、网页内容、插件输出和其他 agent 消息操纵的攻击面，不能负责保存密钥、签发 token 或维护授权状态。\",\n      \"多 Agent 越权发生在真实 tool-call boundary、委托链和数据流执行路径上，不能只部署在 LLM 内部；必须由外部可信 runtime 在真实副作用动作发生前检查。\"\n    ]\n  },\n  \"slide_local_context\": {\n    \"required_background\": \"典型攻击链是 file read 被总结后经邮件/API 外发。要突出每一步局部绿色、整体链路红色。\"\n  }\n}\n\n## Global Style\n{\n  \"name\": \"深色简洁科研答辩 + 产品安全白皮书风\",\n  \"visual_direction\": \"严肃可信的安全系统技术路线。整体像论文答辩中的系统架构图和产品安全白皮书内页：深色背景、清晰层级、精确线条、少装饰、强结构。\",\n  \"color_palette\": \"deep ink blue / charcoal background; cold white primary text; muted steel-blue containers and dividers; cyan-green for trusted/allowed paths; muted red for blocked/risk/escalation paths; occasional neutral gray for secondary labels.\",\n  \"typography\": \"clean sans-serif, strong Chinese title hierarchy, readable labels, compact but not crowded. Avoid tiny labels and avoid negative letter spacing.\",\n  \"texture_and_finish\": \"flat high-contrast digital whitepaper finish with subtle grid or blueprint texture; no neon cyberpunk, no decorative people, no stock-photo feeling.\",\n  \"diagram_language\": \"security architecture diagrams, authorization graphs, process bands, comparison matrices, timeline/flow arrows, callout labels, and restrained icons.\",\n  \"deck_consistency\": \"Every slide should match the approved Slide 8 sample in palette, typography mood, line weight, density, and technical seriousness while varying composition by page role.\"\n}\n\n## Input Images\n\n- Image 1: /home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png — approved sample slide style reference; match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture\n\n\n## Slide\n{\n  \"number\": 3,\n  \"title\": \"核心问题：单步合法，全链越权\",\n  \"role\": \"concept explanation\",\n  \"intent\": \"给出跨 Agent 权限洗白的核心定义和典型链路。\"\n}\n\n## Text\n{\n  \"title\": \"核心问题：单步合法，全链越权\",\n  \"key_points\": [\n    \"单个动作可能看似符合权限\",\n    \"多个局部合法步骤组合后可能形成敏感数据外发\",\n    \"典型链路：读取文件 -> 总结内容 -> 发送邮件\",\n    \"本文定义：跨 Agent 权限洗白攻击\"\n  ],\n  \"speaker_focus\": null\n}\n\n## Layout\n{\n  \"composition\": \"中间横向三步链路，每步是绿色小卡；链路外层用红色警戒框标出组合后越权。\",\n  \"content_zones\": \"标题区、核心定义区、三步攻击链图区、底部一句 take-away。\",\n  \"relationship_to_previous_slide\": \"concept deepening\"\n}\n\n## Visual Elements\n{\n  \"main_visual\": \"Read File -> Summarize -> Send Email/API，单步旁边标注 local allowed，整体上方标注 global escalation。\",\n  \"supporting_elements\": \"红色数据外发箭头穿过信任边界。\"\n}\n\n## Constraints\n[\n  \"不要过度装饰，重点在逻辑反差。\",\n  \"read -> delegate -> send 可以保留英文箭头短语。\"\n]\n\n## Style Reference Rule\nUse Image 1 as the approved sample-slide style reference. Match its palette, typography mood, density, texture, and overall visual identity. Do not copy its exact layout unless this slide's layout explicitly asks for it.\n\n## Input Image Handling Rules\nFor any input image marked as a strict input asset, include it visibly and preserve its content. Do not redraw, replace, relabel, or invent a similar figure. Scale and crop only as needed for composition while keeping the important labels, arrows, data, and relationships recognizable.\n\n## Universal Constraints\n- The final image itself must contain the title and key points.\n- Render Chinese text exactly and legibly; avoid garbled characters.\n- Keep the confirmed deck style consistent while varying layout by slide role.\n- No watermark, unrelated logo, or extra slide number.\n",
+  "out": "slide_03.png",
+  "input_images": [
+    {
+      "path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+      "role": "approved sample slide style reference",
+      "fidelity": "match palette, typography mood, line weight, density, and technical whitepaper feel only; do not copy exact layout unless slide role requires architecture"
+    }
+  ],
+  "requires_context_images": true,
+  "expected_backend": "built-in image tool",
+  "sample_generation_method": {
+    "backend_used": "built-in image tool",
+    "tool_name": "image_gen",
+    "mode": "generate",
+    "prompt_source": "inline regenerated Slide 8 architecture prompt in this Codex conversation, with explicit Tool Agent label and bottom two core message lines",
+    "size": "16:9 landscape; built-in image tool output 1672x941",
+    "quality": "built-in default",
+    "approved_sample_path": "/home/bz/data/multiagent/LTAM_agent/docs/multi_agent_privilege_escalation_defense_ppt/origin_image/slide_08.png",
+    "source_generated_path": "/home/bz/.codex/generated_images/019ed3d8-1404-7f20-b42a-f7508dbc76b4/ig_0327913c474af879016a322e12fae88198837dad2df95cbf5e.png",
+    "input_context_preparation": "No strict source images. The regenerated sample slide was copied into origin_image/slide_08.png and inspected with view_image.",
+    "handoff_rule": "Subagents must use the same built-in image_gen generate path. Return a blocker if that backend is unavailable; do not switch to local rendering or CLI fallback."
+  },
+  "generation_contract": {
+    "must_use_selected_image_backend": true,
+    "must_match_sample_generation_method": true,
+    "forbidden_final_image_methods": [
+      "local drawing/rendering scripts",
+      "Pillow-generated slides",
+      "SVG/HTML/CSS/canvas screenshots",
+      "python-pptx/PptxGenJS/native PPT layout screenshots",
+      "manually composited text/image overlays"
+    ],
+    "must_return": [
+      "backend_used",
+      "selected_source",
+      "qa_note"
+    ]
+  }
+}

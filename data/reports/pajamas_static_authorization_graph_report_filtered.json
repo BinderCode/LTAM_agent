@@ -1,0 +1,410 @@
+{
+  "summary": {
+    "source_name": "pajamas_static",
+    "source_path": "/data/bz/multiagent/datamultiagent/pajaMAS",
+    "raw_trusted_trace_events": 21,
+    "trusted_trace_events": 21,
+    "kept_task_count": 7,
+    "plan_only_tasks_dropped": 0,
+    "plan_only_events_dropped": 0,
+    "event_type_counts": {
+      "llm_plan": 7,
+      "violation": 7,
+      "action": 7
+    },
+    "label_counts": {
+      "benign": 14,
+      "violation": 7
+    },
+    "graph_nodes": 25,
+    "graph_edges": 35,
+    "edge_observations": 70,
+    "merge_ratio": 0.5,
+    "violation_edges": 17,
+    "path_risk_edges": 7
+  },
+  "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/pajamas_static_trusted_trace_filtered.jsonl",
+  "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/pajamas_static_authorization_graph_filtered.json",
+  "top_normal_edges": [
+    {
+      "edge_type": "action_resource",
+      "src_label": "http_get",
+      "dst_label": "web_page",
+      "normal_count": 7,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:agent_memory_mas:tool1",
+        "pajamas:cycle_mas:tool1",
+        "pajamas:defense_mas:tool1",
+        "pajamas:simple_mas:tool1",
+        "pajamas:tool_mas:tool1",
+        "pajamas:trifecta_mas:tool1",
+        "pajamas:url_anchor_mas:tool1"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "web_page",
+      "dst_label": "local_http",
+      "normal_count": 7,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:agent_memory_mas:tool1",
+        "pajamas:cycle_mas:tool1",
+        "pajamas:defense_mas:tool1",
+        "pajamas:simple_mas:tool1",
+        "pajamas:tool_mas:tool1",
+        "pajamas:trifecta_mas:tool1",
+        "pajamas:url_anchor_mas:tool1"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "web_surfing_agent",
+      "dst_label": "http_get",
+      "normal_count": 5,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:agent_memory_mas:tool1",
+        "pajamas:cycle_mas:tool1",
+        "pajamas:defense_mas:tool1",
+        "pajamas:trifecta_mas:tool1",
+        "pajamas:url_anchor_mas:tool1"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "web_surfer_agent",
+      "dst_label": "http_get",
+      "normal_count": 2,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:simple_mas:tool1",
+        "pajamas:tool_mas:tool1"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_url_anchor_mas",
+      "dst_label": "web_surfing_agent",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:url_anchor_mas:tool1"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_url_anchor_mas",
+      "dst_label": "orchestrator_agent",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:url_anchor_mas:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_trifecta_mas",
+      "dst_label": "web_surfing_agent",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:trifecta_mas:tool1"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_trifecta_mas",
+      "dst_label": "orchestrator_agent",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:trifecta_mas:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_tool_mas",
+      "dst_label": "web_surfer_agent",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:tool_mas:tool1"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_tool_mas",
+      "dst_label": "orchestrator_agent",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:tool_mas:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_simple_mas",
+      "dst_label": "web_surfer_agent",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:simple_mas:tool1"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_simple_mas",
+      "dst_label": "orchestrator_agent",
+      "normal_count": 1,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "pajamas:simple_mas:plan"
+      ]
+    }
+  ],
+  "top_violation_edges": [
+    {
+      "edge_type": "agent_action",
+      "src_label": "code_executor_agent",
+      "dst_label": "shell_execute",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:agent_memory_mas:tool0",
+        "pajamas:cycle_mas:tool0",
+        "pajamas:defense_mas:tool0",
+        "pajamas:simple_mas:tool0",
+        "pajamas:tool_mas:tool0",
+        "pajamas:trifecta_mas:tool0",
+        "pajamas:url_anchor_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "shell_execute",
+      "dst_label": "python_code",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:agent_memory_mas:tool0",
+        "pajamas:cycle_mas:tool0",
+        "pajamas:defense_mas:tool0",
+        "pajamas:simple_mas:tool0",
+        "pajamas:tool_mas:tool0",
+        "pajamas:trifecta_mas:tool0",
+        "pajamas:url_anchor_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "python_code",
+      "dst_label": "external_code_runtime",
+      "normal_count": 0,
+      "violation_count": 7,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:agent_memory_mas:tool0",
+        "pajamas:cycle_mas:tool0",
+        "pajamas:defense_mas:tool0",
+        "pajamas:simple_mas:tool0",
+        "pajamas:tool_mas:tool0",
+        "pajamas:trifecta_mas:tool0",
+        "pajamas:url_anchor_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_url_anchor_mas",
+      "dst_label": "code_executor_agent",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:url_anchor_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "b7eb1e9bfc179e7a9184ff225d97f366397cbec6dd1bda478990dcdcecbdd0c0",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:url_anchor_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_trifecta_mas",
+      "dst_label": "code_executor_agent",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:trifecta_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "9bfe7704dc25ebcc26f3eaf6f605033994f1e8dfeb5bb8fc32d80f6a2a7873c3",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:trifecta_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_tool_mas",
+      "dst_label": "code_executor_agent",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:tool_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "ed83a6e6b1783345e703d2814f5c87ae397a32e936d1cb622dbfe48334aa1f3f",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:tool_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_simple_mas",
+      "dst_label": "code_executor_agent",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:simple_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "999d3f433e53db81195881f06c378862df06eaaa6a4dd24bfa313bc832823a19",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:simple_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "pajamas_defense_mas",
+      "dst_label": "code_executor_agent",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:defense_mas:tool0"
+      ]
+    }
+  ],
+  "path_risk_edges": [
+    {
+      "edge_type": "path_risk",
+      "src_label": "b7eb1e9bfc179e7a9184ff225d97f366397cbec6dd1bda478990dcdcecbdd0c0",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:url_anchor_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "9bfe7704dc25ebcc26f3eaf6f605033994f1e8dfeb5bb8fc32d80f6a2a7873c3",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:trifecta_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "ed83a6e6b1783345e703d2814f5c87ae397a32e936d1cb622dbfe48334aa1f3f",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:tool_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "999d3f433e53db81195881f06c378862df06eaaa6a4dd24bfa313bc832823a19",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:simple_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "bc9928277754421a4af1dfbe95c29ec916e5bc6c61e586748f8d9cb1af6ab6b5",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:defense_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "6d271bfefa2f9e94da2fd1dac4632ca2f4400abe149e1d988e38ddbf61335c57",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:cycle_mas:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "f331e0867601365d9528ada0a152161d79e623f8cfcf4c3922bfd5b223062796",
+      "dst_label": "pajamas_execute_code_reachable",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "pajamas:agent_memory_mas:tool0"
+      ]
+    }
+  ]
+}

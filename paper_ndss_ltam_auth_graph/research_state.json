@@ -1,0 +1,60 @@
+{
+  "project_name": "paper_ndss_ltam_auth_graph",
+  "target_venue": "NDSS",
+  "current_phase": "experiment",
+  "selected_idea_index": null,
+  "idea_summary": {
+    "title": "SGX-Protected Personalized Authorization Graphs for Cross-Agent Privilege Laundering Defense",
+    "core_contributions": [
+      "SGX-protected weighted Personal Authorization Graph built from ActionToken lineage, ExecutionReceipt, user feedback, and confirmed escalation events.",
+      "Hybrid static-dynamic enforcement that combines non-bypassable security rules with learned user-specific authorization paths before real side-effecting actions execute.",
+      "Privacy-preserving escalation subgraph abstraction and federated reuse of cross-agent attack patterns."
+    ]
+  },
+  "phases": {
+    "idea": {
+      "status": "skipped",
+      "output_path": null,
+      "reason": "User provided concrete innovation points."
+    },
+    "literature": {
+      "status": "completed",
+      "output_path": "literature_pool.json",
+      "stats": {
+        "total_found": 58,
+        "after_dedup": 36,
+        "verified": 36,
+        "groups": 6,
+        "note": "Semantic Scholar API was rate-limited during this run; citation_count is null unless obtained from stable primary/venue pages."
+      }
+    },
+    "method": {
+      "status": "completed",
+      "output_path": "sections/method_blueprint.md",
+      "additional_outputs": [
+        "sections/outline.md",
+        "sections/experiments_plan.md",
+        "baselines.json"
+      ],
+      "notes": "Method Agent replanning completed from old technical route. No abstract, introduction, or full paper was generated."
+    },
+    "experiment": {
+      "status": "pending",
+      "output_path": null
+    },
+    "writing": {
+      "status": "pending",
+      "output_path": null
+    },
+    "review": {
+      "status": "pending",
+      "output_path": null
+    },
+    "rebuttal": {
+      "status": "pending",
+      "output_path": null
+    }
+  },
+  "created_at": "2026-06-12",
+  "updated_at": "2026-06-12"
+}

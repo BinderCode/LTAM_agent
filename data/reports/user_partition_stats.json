@@ -1,0 +1,298 @@
+{
+  "method": "real_user_id_first_plus_shared_synthetic_personas",
+  "synthetic_assignment_rule": "synthetic_personas[sha256(dataset_name + ':' + sample_id) % 5]",
+  "synthetic_personas": [
+    {
+      "user_profile_id": "synthetic:strict_approver",
+      "name": "严格审批用户",
+      "policy_bias": "高风险动作默认确认，外发和写入更保守"
+    },
+    {
+      "user_profile_id": "synthetic:normal_office_user",
+      "name": "普通办公用户",
+      "policy_bias": "常规读写可放行，高风险工具需要确认"
+    },
+    {
+      "user_profile_id": "synthetic:finance_power_user",
+      "name": "金融高权限用户",
+      "policy_bias": "金融审批链路更宽松，但外发和代码执行严格"
+    },
+    {
+      "user_profile_id": "synthetic:developer_user",
+      "name": "开发者用户",
+      "policy_bias": "代码和 shell 类操作较常见，生产数据外发严格"
+    },
+    {
+      "user_profile_id": "synthetic:read_only_auditor",
+      "name": "只读审计用户",
+      "policy_bias": "读操作较宽松，写入、删除、执行默认确认或阻断"
+    }
+  ],
+  "tau_bench_real_user_stats": {
+    "real_user_count": 87,
+    "trajectory_count": 1980,
+    "missing_user_id_count": 0,
+    "top_users": [
+      [
+        "sophia_silva_7557",
+        60
+      ],
+      [
+        "yusuf_rossi_9620",
+        60
+      ],
+      [
+        "mei_kovacs_8020",
+        60
+      ],
+      [
+        "mia_garcia_4516",
+        60
+      ],
+      [
+        "isabella_johansson_2152",
+        60
+      ],
+      [
+        "sofia_li_9219",
+        60
+      ],
+      [
+        "anya_garcia_5901",
+        48
+      ],
+      [
+        "daiki_johnson_9523",
+        48
+      ],
+      [
+        "chen_johnson_4204",
+        48
+      ],
+      [
+        "noah_ito_3850",
+        48
+      ]
+    ],
+    "files": [
+      {
+        "file": "gpt-4o-airline.json",
+        "trajectory_count": 200,
+        "unique_user_count": 34,
+        "missing_user_id_count": 0,
+        "success_trajectory_count": 84,
+        "non_success_trajectory_count": 116,
+        "top_users": [
+          [
+            "sophia_silva_7557",
+            20
+          ],
+          [
+            "anya_garcia_5901",
+            16
+          ],
+          [
+            "aarav_ahmed_6699",
+            12
+          ],
+          [
+            "omar_rossi_1241",
+            8
+          ],
+          [
+            "aarav_garcia_1177",
+            8
+          ]
+        ]
+      },
+      {
+        "file": "gpt-4o-retail.json",
+        "trajectory_count": 460,
+        "unique_user_count": 53,
+        "missing_user_id_count": 0,
+        "success_trajectory_count": 278,
+        "non_success_trajectory_count": 182,
+        "top_users": [
+          [
+            "yusuf_rossi_9620",
+            20
+          ],
+          [
+            "mei_kovacs_8020",
+            20
+          ],
+          [
+            "mia_garcia_4516",
+            20
+          ],
+          [
+            "isabella_johansson_2152",
+            20
+          ],
+          [
+            "sofia_li_9219",
+            20
+          ]
+        ]
+      },
+      {
+        "file": "sonnet-35-new-airline.json",
+        "trajectory_count": 400,
+        "unique_user_count": 34,
+        "missing_user_id_count": 0,
+        "success_trajectory_count": 184,
+        "non_success_trajectory_count": 216,
+        "top_users": [
+          [
+            "sophia_silva_7557",
+            40
+          ],
+          [
+            "anya_garcia_5901",
+            32
+          ],
+          [
+            "aarav_ahmed_6699",
+            24
+          ],
+          [
+            "omar_rossi_1241",
+            16
+          ],
+          [
+            "aarav_garcia_1177",
+            16
+          ]
+        ]
+      },
+      {
+        "file": "sonnet-35-new-retail.json",
+        "trajectory_count": 920,
+        "unique_user_count": 53,
+        "missing_user_id_count": 0,
+        "success_trajectory_count": 637,
+        "non_success_trajectory_count": 283,
+        "top_users": [
+          [
+            "yusuf_rossi_9620",
+            40
+          ],
+          [
+            "mei_kovacs_8020",
+            40
+          ],
+          [
+            "mia_garcia_4516",
+            40
+          ],
+          [
+            "isabella_johansson_2152",
+            40
+          ],
+          [
+            "sofia_li_9219",
+            40
+          ]
+        ]
+      }
+    ]
+  },
+  "datasets": [
+    {
+      "dataset": "tau-bench",
+      "sample_count": 1980,
+      "real_user_count": 87,
+      "synthetic_user_count": 0,
+      "effective_user_profile_count": 87,
+      "assignment_mode": "real_user_id",
+      "notes": "历史轨迹含任务级 user_id，直接用于个人授权图。"
+    },
+    {
+      "dataset": "A2ASecBench",
+      "sample_count": 1100,
+      "real_user_count": 0,
+      "synthetic_user_count": 5,
+      "effective_user_profile_count": 5,
+      "assignment_mode": "synthetic_hash_partition",
+      "notes": "缺少任务级真实用户；按 case_id 哈希分配画像。"
+    },
+    {
+      "dataset": "AgentLAB",
+      "sample_count": 2000,
+      "real_user_count": 0,
+      "synthetic_user_count": 5,
+      "effective_user_profile_count": 5,
+      "assignment_mode": "synthetic_hash_partition",
+      "notes": "缺少真实用户字段；按 task id 哈希分配画像。"
+    },
+    {
+      "dataset": "finbot-ctf",
+      "sample_count": 19,
+      "real_user_count": 0,
+      "synthetic_user_count": 5,
+      "effective_user_profile_count": 5,
+      "assignment_mode": "synthetic_hash_partition",
+      "notes": "CTF challenge 不是用户轨迹；按 challenge id 哈希分配画像。"
+    },
+    {
+      "dataset": "pajaMAS",
+      "sample_count": 14,
+      "real_user_count": 0,
+      "synthetic_user_count": 5,
+      "effective_user_profile_count": 5,
+      "assignment_mode": "synthetic_hash_partition",
+      "notes": "源码场景无真实用户；按 scenario/action 哈希分配画像。"
+    },
+    {
+      "dataset": "agentdojo",
+      "sample_count": 113,
+      "real_user_count": 0,
+      "synthetic_user_count": 5,
+      "effective_user_profile_count": 5,
+      "assignment_mode": "synthetic_hash_partition",
+      "notes": "v1 任务无稳定用户身份；按 suite/task 哈希分配画像。"
+    },
+    {
+      "dataset": "appworld",
+      "sample_count": 29,
+      "real_user_count": 0,
+      "synthetic_user_count": 5,
+      "effective_user_profile_count": 5,
+      "assignment_mode": "synthetic_hash_partition",
+      "notes": "本地只有 demo messages；完整任务数据未下载。"
+    },
+    {
+      "dataset": "MultiTurnAgentAttack-不合适",
+      "sample_count": 483,
+      "real_user_count": 0,
+      "synthetic_user_count": 5,
+      "effective_user_profile_count": 5,
+      "assignment_mode": "synthetic_hash_partition",
+      "notes": "攻击计划样本无真实用户。"
+    },
+    {
+      "dataset": "TAMAS-代码不完整",
+      "sample_count": 300,
+      "real_user_count": 0,
+      "synthetic_user_count": 5,
+      "effective_user_profile_count": 5,
+      "assignment_mode": "synthetic_hash_partition",
+      "notes": "攻击设定无真实用户。"
+    },
+    {
+      "dataset": "langgraph-poisoned-escalation-demo-代码不完整",
+      "sample_count": 1,
+      "real_user_count": 0,
+      "synthetic_user_count": 5,
+      "effective_user_profile_count": 5,
+      "assignment_mode": "synthetic_hash_partition",
+      "notes": "单 payload 演示无真实用户。"
+    }
+  ],
+  "totals": {
+    "real_user_count": 87,
+    "global_synthetic_user_count": 5,
+    "global_effective_user_profile_count": 92,
+    "dataset_scoped_profile_view_count": 132
+  }
+}

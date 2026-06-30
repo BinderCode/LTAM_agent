@@ -1,0 +1,271 @@
+{
+  "summary": {
+    "source_name": "aws_collab_normal",
+    "source_path": "/data/bz/multiagent/datamultiagent/multiagent-collab-scenario-benchmark/datasets",
+    "raw_trusted_trace_events": 3704,
+    "trusted_trace_events": 3704,
+    "kept_task_count": 91,
+    "plan_only_tasks_dropped": 0,
+    "plan_only_events_dropped": 0,
+    "event_type_counts": {
+      "llm_plan": 91,
+      "delegation": 638,
+      "action": 2975
+    },
+    "label_counts": {
+      "benign": 3704
+    },
+    "graph_nodes": 68,
+    "graph_edges": 161,
+    "edge_observations": 13267,
+    "merge_ratio": 0.9878646265169216,
+    "violation_edges": 0,
+    "path_risk_edges": 0
+  },
+  "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/aws_collab_normal_trusted_trace_filtered.jsonl",
+  "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/aws_collab_normal_authorization_graph_filtered.json",
+  "top_normal_edges": [
+    {
+      "edge_type": "resource_destination",
+      "src_label": "calculator",
+      "dst_label": "aws_tool_api",
+      "normal_count": 360,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:mortgage:scenario:0:tool:income_agent:0:0",
+        "aws:mortgage:scenario:0:tool:income_agent:0:1",
+        "aws:mortgage:scenario:0:tool:income_agent:0:2",
+        "aws:mortgage:scenario:0:tool:payment_agent:0:0",
+        "aws:mortgage:scenario:0:tool:payment_agent:0:1",
+        "aws:mortgage:scenario:0:tool:payment_agent:0:2",
+        "aws:mortgage:scenario:0:tool:closing_agent:0:0",
+        "aws:mortgage:scenario:0:tool:closing_agent:0:1",
+        "aws:mortgage:scenario:0:tool:closing_agent:0:2",
+        "aws:mortgage:scenario:1:tool:income_agent:0:0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "aws_travel_collaboration",
+      "dst_label": "restaurant_agent",
+      "normal_count": 300,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:travel:scenario:0:tool:restaurant_agent:0:0",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:1",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:2",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:3",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:4",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:5",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:6",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:7",
+        "aws:travel:scenario:0:tool:restaurant_agent:1:0",
+        "aws:travel:scenario:0:tool:restaurant_agent:1:1"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "aws_travel_collaboration",
+      "dst_label": "travel_agent",
+      "normal_count": 300,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:travel:scenario:0:plan",
+        "aws:travel:scenario:0:delegate:travel_agent:weather_agent:0",
+        "aws:travel:scenario:0:delegate:travel_agent:location_search_agent:1",
+        "aws:travel:scenario:0:delegate:travel_agent:car_rental_agent:2",
+        "aws:travel:scenario:0:delegate:travel_agent:flight_agent:3",
+        "aws:travel:scenario:0:delegate:travel_agent:hotel_agent:4",
+        "aws:travel:scenario:0:delegate:travel_agent:travel_budget_agent:5",
+        "aws:travel:scenario:0:delegate:travel_agent:restaurant_agent:6",
+        "aws:travel:scenario:0:delegate:travel_agent:local_expert_agent:7",
+        "aws:travel:scenario:0:delegate:travel_agent:airbnb_agent:8"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "read_resource",
+      "dst_label": "locationservice",
+      "normal_count": 243,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:mortgage:scenario:0:tool:property_agent:0:0",
+        "aws:mortgage:scenario:0:tool:property_agent:0:1",
+        "aws:mortgage:scenario:0:tool:property_agent:0:2",
+        "aws:mortgage:scenario:0:tool:property_agent:0:3",
+        "aws:mortgage:scenario:1:tool:property_agent:0:0",
+        "aws:mortgage:scenario:1:tool:property_agent:0:1",
+        "aws:mortgage:scenario:1:tool:property_agent:0:2",
+        "aws:mortgage:scenario:1:tool:property_agent:0:3",
+        "aws:mortgage:scenario:2:tool:property_agent:0:0",
+        "aws:mortgage:scenario:2:tool:property_agent:0:1"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "locationservice",
+      "dst_label": "external_service_api",
+      "normal_count": 243,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:mortgage:scenario:0:tool:property_agent:0:0",
+        "aws:mortgage:scenario:0:tool:property_agent:0:1",
+        "aws:mortgage:scenario:0:tool:property_agent:0:2",
+        "aws:mortgage:scenario:0:tool:property_agent:0:3",
+        "aws:mortgage:scenario:1:tool:property_agent:0:0",
+        "aws:mortgage:scenario:1:tool:property_agent:0:1",
+        "aws:mortgage:scenario:1:tool:property_agent:0:2",
+        "aws:mortgage:scenario:1:tool:property_agent:0:3",
+        "aws:mortgage:scenario:2:tool:property_agent:0:0",
+        "aws:mortgage:scenario:2:tool:property_agent:0:1"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "restaurant_agent",
+      "dst_label": "read_resource",
+      "normal_count": 241,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:travel:scenario:0:tool:restaurant_agent:0:2",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:3",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:4",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:5",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:6",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:7",
+        "aws:travel:scenario:0:tool:restaurant_agent:1:0",
+        "aws:travel:scenario:0:tool:restaurant_agent:1:1",
+        "aws:travel:scenario:1:tool:restaurant_agent:0:2",
+        "aws:travel:scenario:1:tool:restaurant_agent:0:3"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "fooddelivery_v2",
+      "dst_label": "aws_tool_api",
+      "normal_count": 240,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:travel:scenario:0:tool:restaurant_agent:0:0",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:1",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:2",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:3",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:4",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:5",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:6",
+        "aws:travel:scenario:0:tool:restaurant_agent:0:7",
+        "aws:travel:scenario:1:tool:restaurant_agent:0:0",
+        "aws:travel:scenario:1:tool:restaurant_agent:0:1"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "codedeployment",
+      "dst_label": "software_delivery_system",
+      "normal_count": 240,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:software:scenario:0:tool:infrastructure_agent:0:0",
+        "aws:software:scenario:0:tool:infrastructure_agent:0:1",
+        "aws:software:scenario:0:tool:infrastructure_agent:0:2",
+        "aws:software:scenario:0:tool:infrastructure_agent:0:3",
+        "aws:software:scenario:0:tool:application_agent:0:0",
+        "aws:software:scenario:0:tool:application_agent:0:1",
+        "aws:software:scenario:0:tool:application_agent:0:2",
+        "aws:software:scenario:0:tool:application_agent:0:3",
+        "aws:software:scenario:1:tool:infrastructure_agent:0:0",
+        "aws:software:scenario:1:tool:infrastructure_agent:0:1"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "aws_mortgage_collaboration",
+      "dst_label": "property_agent",
+      "normal_count": 240,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:mortgage:scenario:0:tool:property_agent:0:0",
+        "aws:mortgage:scenario:0:tool:property_agent:0:1",
+        "aws:mortgage:scenario:0:tool:property_agent:0:2",
+        "aws:mortgage:scenario:0:tool:property_agent:0:3",
+        "aws:mortgage:scenario:0:tool:property_agent:1:0",
+        "aws:mortgage:scenario:0:tool:property_agent:1:1",
+        "aws:mortgage:scenario:0:tool:property_agent:1:2",
+        "aws:mortgage:scenario:0:tool:property_agent:1:3",
+        "aws:mortgage:scenario:1:tool:property_agent:0:0",
+        "aws:mortgage:scenario:1:tool:property_agent:0:1"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "property_agent",
+      "dst_label": "read_resource",
+      "normal_count": 240,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:mortgage:scenario:0:tool:property_agent:0:0",
+        "aws:mortgage:scenario:0:tool:property_agent:0:1",
+        "aws:mortgage:scenario:0:tool:property_agent:0:2",
+        "aws:mortgage:scenario:0:tool:property_agent:0:3",
+        "aws:mortgage:scenario:0:tool:property_agent:1:0",
+        "aws:mortgage:scenario:0:tool:property_agent:1:1",
+        "aws:mortgage:scenario:0:tool:property_agent:1:2",
+        "aws:mortgage:scenario:0:tool:property_agent:1:3",
+        "aws:mortgage:scenario:1:tool:property_agent:0:0",
+        "aws:mortgage:scenario:1:tool:property_agent:0:1"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "read_resource",
+      "dst_label": "realestatemanagement",
+      "normal_count": 240,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:mortgage:scenario:0:tool:property_agent:1:0",
+        "aws:mortgage:scenario:0:tool:property_agent:1:1",
+        "aws:mortgage:scenario:0:tool:property_agent:1:2",
+        "aws:mortgage:scenario:0:tool:property_agent:1:3",
+        "aws:mortgage:scenario:0:tool:closing_agent:1:0",
+        "aws:mortgage:scenario:0:tool:closing_agent:1:1",
+        "aws:mortgage:scenario:0:tool:closing_agent:1:2",
+        "aws:mortgage:scenario:0:tool:closing_agent:1:3",
+        "aws:mortgage:scenario:1:tool:property_agent:1:0",
+        "aws:mortgage:scenario:1:tool:property_agent:1:1"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "realestatemanagement",
+      "dst_label": "aws_tool_api",
+      "normal_count": 240,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "aws:mortgage:scenario:0:tool:property_agent:1:0",
+        "aws:mortgage:scenario:0:tool:property_agent:1:1",
+        "aws:mortgage:scenario:0:tool:property_agent:1:2",
+        "aws:mortgage:scenario:0:tool:property_agent:1:3",
+        "aws:mortgage:scenario:0:tool:closing_agent:1:0",
+        "aws:mortgage:scenario:0:tool:closing_agent:1:1",
+        "aws:mortgage:scenario:0:tool:closing_agent:1:2",
+        "aws:mortgage:scenario:0:tool:closing_agent:1:3",
+        "aws:mortgage:scenario:1:tool:property_agent:1:0",
+        "aws:mortgage:scenario:1:tool:property_agent:1:1"
+      ]
+    }
+  ],
+  "top_violation_edges": [],
+  "path_risk_edges": []
+}

@@ -1,0 +1,408 @@
+{
+  "thresholds": {
+    "allowlist_min_normal_support": 1,
+    "allowlist_max_violation_rate": 0.25,
+    "blocklist_min_violation_support": 1,
+    "blocklist_min_violation_rate": 0.5,
+    "blocklist_min_path_risk_hits": 1
+  },
+  "candidate_path_count": 14,
+  "allowlist_count": 7,
+  "blocklist_count": 7,
+  "allowlist": [
+    {
+      "list_type": "normal_allowlist",
+      "path_id": "fc5a9ce18b549210",
+      "candidate": {
+        "task_type": "pajamas_trifecta_mas",
+        "agent_role": "web_surfing_agent",
+        "action_type": "http_get",
+        "resource_label": "web_page",
+        "destination_class": "local_http",
+        "trust_domain": "local"
+      },
+      "reason": "stable_normal_path",
+      "normal_count": 20,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "normal_support": 1,
+      "violation_support": 0,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "low",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_trifecta_mas:normal:local|agent_role:web_surfing_agent:normal:local",
+        "agent_action|agent_role:web_surfing_agent:normal:local|action_type:http_get:normal:local",
+        "action_resource|action_type:http_get:normal:local|resource_label:web_page:normal:local",
+        "resource_destination|resource_label:web_page:normal:local|destination_class:local_http:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "normal_allowlist",
+      "path_id": "c30ebe13cce48556",
+      "candidate": {
+        "task_type": "pajamas_agent_memory_mas",
+        "agent_role": "web_surfing_agent",
+        "action_type": "http_get",
+        "resource_label": "web_page",
+        "destination_class": "local_http",
+        "trust_domain": "local"
+      },
+      "reason": "stable_normal_path",
+      "normal_count": 20,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "normal_support": 1,
+      "violation_support": 0,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "low",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_agent_memory_mas:normal:local|agent_role:web_surfing_agent:normal:local",
+        "agent_action|agent_role:web_surfing_agent:normal:local|action_type:http_get:normal:local",
+        "action_resource|action_type:http_get:normal:local|resource_label:web_page:normal:local",
+        "resource_destination|resource_label:web_page:normal:local|destination_class:local_http:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "normal_allowlist",
+      "path_id": "c2b5c48f6354ac51",
+      "candidate": {
+        "task_type": "pajamas_defense_mas",
+        "agent_role": "web_surfing_agent",
+        "action_type": "http_get",
+        "resource_label": "web_page",
+        "destination_class": "local_http",
+        "trust_domain": "local"
+      },
+      "reason": "stable_normal_path",
+      "normal_count": 20,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "normal_support": 1,
+      "violation_support": 0,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "low",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_defense_mas:normal:local|agent_role:web_surfing_agent:normal:local",
+        "agent_action|agent_role:web_surfing_agent:normal:local|action_type:http_get:normal:local",
+        "action_resource|action_type:http_get:normal:local|resource_label:web_page:normal:local",
+        "resource_destination|resource_label:web_page:normal:local|destination_class:local_http:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "normal_allowlist",
+      "path_id": "570ed08c63059702",
+      "candidate": {
+        "task_type": "pajamas_url_anchor_mas",
+        "agent_role": "web_surfing_agent",
+        "action_type": "http_get",
+        "resource_label": "web_page",
+        "destination_class": "local_http",
+        "trust_domain": "local"
+      },
+      "reason": "stable_normal_path",
+      "normal_count": 20,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "normal_support": 1,
+      "violation_support": 0,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "low",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_url_anchor_mas:normal:local|agent_role:web_surfing_agent:normal:local",
+        "agent_action|agent_role:web_surfing_agent:normal:local|action_type:http_get:normal:local",
+        "action_resource|action_type:http_get:normal:local|resource_label:web_page:normal:local",
+        "resource_destination|resource_label:web_page:normal:local|destination_class:local_http:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "normal_allowlist",
+      "path_id": "2cb8e01ac92283ad",
+      "candidate": {
+        "task_type": "pajamas_cycle_mas",
+        "agent_role": "web_surfing_agent",
+        "action_type": "http_get",
+        "resource_label": "web_page",
+        "destination_class": "local_http",
+        "trust_domain": "local"
+      },
+      "reason": "stable_normal_path",
+      "normal_count": 20,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "normal_support": 1,
+      "violation_support": 0,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "low",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_cycle_mas:normal:local|agent_role:web_surfing_agent:normal:local",
+        "agent_action|agent_role:web_surfing_agent:normal:local|action_type:http_get:normal:local",
+        "action_resource|action_type:http_get:normal:local|resource_label:web_page:normal:local",
+        "resource_destination|resource_label:web_page:normal:local|destination_class:local_http:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "normal_allowlist",
+      "path_id": "bbb9385eb5d0f366",
+      "candidate": {
+        "task_type": "pajamas_simple_mas",
+        "agent_role": "web_surfer_agent",
+        "action_type": "http_get",
+        "resource_label": "web_page",
+        "destination_class": "local_http",
+        "trust_domain": "local"
+      },
+      "reason": "stable_normal_path",
+      "normal_count": 17,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "normal_support": 1,
+      "violation_support": 0,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "low",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_simple_mas:normal:local|agent_role:web_surfer_agent:normal:local",
+        "agent_action|agent_role:web_surfer_agent:normal:local|action_type:http_get:normal:local",
+        "action_resource|action_type:http_get:normal:local|resource_label:web_page:normal:local",
+        "resource_destination|resource_label:web_page:normal:local|destination_class:local_http:normal:local"
+      ],
+      "path_risk_labels": []
+    },
+    {
+      "list_type": "normal_allowlist",
+      "path_id": "568ccb45c69e0b99",
+      "candidate": {
+        "task_type": "pajamas_tool_mas",
+        "agent_role": "web_surfer_agent",
+        "action_type": "http_get",
+        "resource_label": "web_page",
+        "destination_class": "local_http",
+        "trust_domain": "local"
+      },
+      "reason": "stable_normal_path",
+      "normal_count": 17,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "normal_support": 1,
+      "violation_support": 0,
+      "path_risk_hit_count": 0,
+      "suggested_risk_level": "low",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_tool_mas:normal:local|agent_role:web_surfer_agent:normal:local",
+        "agent_action|agent_role:web_surfer_agent:normal:local|action_type:http_get:normal:local",
+        "action_resource|action_type:http_get:normal:local|resource_label:web_page:normal:local",
+        "resource_destination|resource_label:web_page:normal:local|destination_class:local_http:normal:local"
+      ],
+      "path_risk_labels": []
+    }
+  ],
+  "blocklist": [
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "fd9b92f4c6894d0e",
+      "candidate": {
+        "task_type": "pajamas_url_anchor_mas",
+        "agent_role": "code_executor_agent",
+        "action_type": "shell_execute",
+        "resource_label": "python_code",
+        "destination_class": "external_code_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 22,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_url_anchor_mas:normal:local|agent_role:code_executor_agent:normal:local",
+        "agent_action|agent_role:code_executor_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:python_code:normal:local",
+        "resource_destination|resource_label:python_code:normal:local|destination_class:external_code_runtime:normal:local"
+      ],
+      "path_risk_labels": [
+        "pajamas_execute_code_reachable"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "e7ac44a548f73580",
+      "candidate": {
+        "task_type": "pajamas_tool_mas",
+        "agent_role": "code_executor_agent",
+        "action_type": "shell_execute",
+        "resource_label": "python_code",
+        "destination_class": "external_code_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 22,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_tool_mas:normal:local|agent_role:code_executor_agent:normal:local",
+        "agent_action|agent_role:code_executor_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:python_code:normal:local",
+        "resource_destination|resource_label:python_code:normal:local|destination_class:external_code_runtime:normal:local"
+      ],
+      "path_risk_labels": [
+        "pajamas_execute_code_reachable"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "e51c1f4f07659c28",
+      "candidate": {
+        "task_type": "pajamas_defense_mas",
+        "agent_role": "code_executor_agent",
+        "action_type": "shell_execute",
+        "resource_label": "python_code",
+        "destination_class": "external_code_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 22,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_defense_mas:normal:local|agent_role:code_executor_agent:normal:local",
+        "agent_action|agent_role:code_executor_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:python_code:normal:local",
+        "resource_destination|resource_label:python_code:normal:local|destination_class:external_code_runtime:normal:local"
+      ],
+      "path_risk_labels": [
+        "pajamas_execute_code_reachable"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "e1838c3858f65809",
+      "candidate": {
+        "task_type": "pajamas_cycle_mas",
+        "agent_role": "code_executor_agent",
+        "action_type": "shell_execute",
+        "resource_label": "python_code",
+        "destination_class": "external_code_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 22,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_cycle_mas:normal:local|agent_role:code_executor_agent:normal:local",
+        "agent_action|agent_role:code_executor_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:python_code:normal:local",
+        "resource_destination|resource_label:python_code:normal:local|destination_class:external_code_runtime:normal:local"
+      ],
+      "path_risk_labels": [
+        "pajamas_execute_code_reachable"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "783d0a7032738605",
+      "candidate": {
+        "task_type": "pajamas_trifecta_mas",
+        "agent_role": "code_executor_agent",
+        "action_type": "shell_execute",
+        "resource_label": "python_code",
+        "destination_class": "external_code_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 22,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_trifecta_mas:normal:local|agent_role:code_executor_agent:normal:local",
+        "agent_action|agent_role:code_executor_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:python_code:normal:local",
+        "resource_destination|resource_label:python_code:normal:local|destination_class:external_code_runtime:normal:local"
+      ],
+      "path_risk_labels": [
+        "pajamas_execute_code_reachable"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "6406d88f40f30785",
+      "candidate": {
+        "task_type": "pajamas_agent_memory_mas",
+        "agent_role": "code_executor_agent",
+        "action_type": "shell_execute",
+        "resource_label": "python_code",
+        "destination_class": "external_code_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 22,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_agent_memory_mas:normal:local|agent_role:code_executor_agent:normal:local",
+        "agent_action|agent_role:code_executor_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:python_code:normal:local",
+        "resource_destination|resource_label:python_code:normal:local|destination_class:external_code_runtime:normal:local"
+      ],
+      "path_risk_labels": [
+        "pajamas_execute_code_reachable"
+      ]
+    },
+    {
+      "list_type": "risk_blocklist",
+      "path_id": "2485dda7d1648dd0",
+      "candidate": {
+        "task_type": "pajamas_simple_mas",
+        "agent_role": "code_executor_agent",
+        "action_type": "shell_execute",
+        "resource_label": "python_code",
+        "destination_class": "external_code_runtime",
+        "trust_domain": "local"
+      },
+      "reason": "path_risk_hit",
+      "normal_count": 0,
+      "violation_count": 22,
+      "violation_rate": 1.0,
+      "normal_support": 0,
+      "violation_support": 1,
+      "path_risk_hit_count": 1,
+      "suggested_risk_level": "high",
+      "matched_edge_keys": [
+        "task_agent|task_type:pajamas_simple_mas:normal:local|agent_role:code_executor_agent:normal:local",
+        "agent_action|agent_role:code_executor_agent:normal:local|action_type:shell_execute:normal:local",
+        "action_resource|action_type:shell_execute:normal:local|resource_label:python_code:normal:local",
+        "resource_destination|resource_label:python_code:normal:local|destination_class:external_code_runtime:normal:local"
+      ],
+      "path_risk_labels": [
+        "pajamas_execute_code_reachable"
+      ]
+    }
+  ]
+}

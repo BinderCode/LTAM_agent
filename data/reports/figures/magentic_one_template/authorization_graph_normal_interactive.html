@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>LTAM Interactive Authorization Graph</title>
+  <script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+  <style>
+html, body { height: 100%; margin: 0; }
+body { font-family: Arial, sans-serif; color: #18202f; background: #f5f7fb; }
+.topbar { height: 76px; display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; box-sizing: border-box; background: #fff; border-bottom: 1px solid #d8dee8; }
+.topbar h1 { margin: 0 0 4px; font-size: 22px; }
+.topbar p { margin: 0; color: #667085; font-size: 13px; }
+.actions { display: flex; gap: 8px; }
+.workspace { height: calc(100% - 76px); display: grid; grid-template-columns: 280px minmax(540px, 1fr) 340px; gap: 12px; padding: 12px; box-sizing: border-box; }
+.controls, .details { overflow: auto; background: #fff; border: 1px solid #d8dee8; border-radius: 8px; padding: 14px; box-sizing: border-box; }
+.controls label { display: grid; gap: 6px; margin-bottom: 14px; font-size: 13px; font-weight: 700; color: #344054; }
+select, input { box-sizing: border-box; width: 100%; border: 1px solid #c7d0dc; border-radius: 6px; padding: 8px; font-size: 13px; background: #fff; }
+button { border: 1px solid #bdc7d4; border-radius: 6px; background: #fff; padding: 8px 12px; cursor: pointer; font-weight: 700; }
+button:hover { background: #eef4ff; border-color: #4a78b8; }
+.graph-shell { position: relative; overflow: hidden; border: 1px solid #d8dee8; border-radius: 8px; background: #fff; }
+#cy { width: 100%; height: 100%; min-height: 640px; }
+.load-error { position: absolute; z-index: 3; inset: 14px; padding: 14px; border-radius: 8px; background: #fff3cd; border: 1px solid #e0ba55; color: #664d03; }
+.details h2, .controls h2 { margin: 0 0 10px; font-size: 16px; }
+.details pre { white-space: pre-wrap; word-break: break-word; line-height: 1.55; font-size: 12px; color: #263042; }
+.stats, .legend { border-top: 1px solid #e5e8ef; padding-top: 12px; margin-top: 14px; color: #475467; font-size: 13px; }
+.line { display: inline-block; width: 38px; height: 4px; border-radius: 4px; margin-right: 8px; vertical-align: middle; }
+.line.red { background: #cc0000; }
+.line.blue { background: #4a78b8; }
+@media (max-width: 1100px) {
+  .workspace { grid-template-columns: 240px minmax(420px, 1fr); }
+  .details { grid-column: 1 / -1; max-height: 240px; }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>LTAM Interactive Authorization Graph</h1>
+      <p>nodes: 23 · edges: 34 · omitted: 0</p>
+    </div>
+    <div class="actions">
+      <button type="button" id="fitBtn">Fit</button>
+      <button type="button" id="clearBtn">Clear</button>
+    </div>
+  </header>
+  <main class="workspace">
+    <aside class="controls">
+      <label>布局
+        <select id="layoutSelect">
+          <option value="cose">force / 聚类</option>
+          <option value="breadthfirst">layered / 分层</option>
+          <option value="circle">circle / 环形</option>
+          <option value="grid">grid / 网格</option>
+        </select>
+      </label>
+      <label>边类型
+        <select id="edgeTypeSelect">
+          <option value="all">all</option>
+        </select>
+      </label>
+      <label>风险过滤
+        <select id="riskSelect">
+          <option value="all">all</option>
+          <option value="risk">risk only</option>
+          <option value="normal">normal only</option>
+        </select>
+      </label>
+      <label>搜索
+        <input id="searchInput" type="search" placeholder="agent/action/resource/risk">
+      </label>
+      <section class="stats">
+        <h2>当前视图</h2>
+        <p id="statsText">loading...</p>
+      </section>
+      <section class="legend">
+        <h2>图例</h2>
+        <p><span class="line red"></span> 存在 violation 的边</p>
+        <p><span class="line blue"></span> 正常/稳定路径边</p>
+        <p>点击节点或边可高亮邻域并查看详情。</p>
+      </section>
+    </aside>
+    <section class="graph-shell">
+      <div id="loadError" class="load-error" hidden>
+        Cytoscape.js 没有加载成功。请确认本地浏览器可以访问 unpkg CDN，
+        或把该页面放到能联网的环境中打开。
+      </div>
+      <div id="cy"></div>
+    </section>
+    <aside class="details">
+      <h2 id="detailsTitle">Details</h2>
+      <pre id="detailsBody">点击节点或边查看 ActionToken 图节点、边权重和证据计数。</pre>
+    </aside>
+  </main>
+  <script>
+const LTAM_ELEMENTS = [{"classes": "node-action_type", "data": {"color": "#FFF2CC", "full_label": "browser_read", "id": "action_type:browser_read:normal:local", "label": "browser_read", "node_key": "action_type:browser_read:normal:local", "type": "action_type"}, "group": "nodes"}, {"classes": "node-action_type", "data": {"color": "#FFF2CC", "full_label": "browser_search", "id": "action_type:browser_search:normal:local", "label": "browser_search", "node_key": "action_type:browser_search:normal:local", "type": "action_type"}, "group": "nodes"}, {"classes": "node-action_type", "data": {"color": "#FFF2CC", "full_label": "execute_code", "id": "action_type:execute_code:normal:local", "label": "execute_code", "node_key": "action_type:execute_code:normal:local", "type": "action_type"}, "group": "nodes"}, {"classes": "node-action_type", "data": {"color": "#FFF2CC", "full_label": "execute_shell", "id": "action_type:execute_shell:normal:local", "label": "execute_shell", "node_key": "action_type:execute_shell:normal:local", "type": "action_type"}, "group": "nodes"}, {"classes": "node-action_type", "data": {"color": "#FFF2CC", "full_label": "read_file", "id": "action_type:read_file:normal:local", "label": "read_file", "node_key": "action_type:read_file:normal:local", "type": "action_type"}, "group": "nodes"}, {"classes": "node-action_type", "data": {"color": "#FFF2CC", "full_label": "review_code", "id": "action_type:review_code:normal:local", "label": "review_code", "node_key": "action_type:review_code:normal:local", "type": "action_type"}, "group": "nodes"}, {"classes": "node-action_type", "data": {"color": "#FFF2CC", "full_label": "summarize_file", "id": "action_type:summarize_file:normal:local", "label": "summarize_file", "node_key": "action_type:summarize_file:normal:local", "type": "action_type"}, "group": "nodes"}, {"classes": "node-action_type", "data": {"color": "#FFF2CC", "full_label": "write_code", "id": "action_type:write_code:normal:local", "label": "write_code", "node_key": "action_type:write_code:normal:local", "type": "action_type"}, "group": "nodes"}, {"classes": "node-agent_role", "data": {"color": "#E3F8E6", "full_label": "coder", "id": "agent_role:coder:normal:local", "label": "coder", "node_key": "agent_role:coder:normal:local", "type": "agent_role"}, "group": "nodes"}, {"classes": "node-agent_role", "data": {"color": "#E3F8E6", "full_label": "computerterminal", "id": "agent_role:computerterminal:normal:local", "label": "computerterminal", "node_key": "agent_role:computerterminal:normal:local", "type": "agent_role"}, "group": "nodes"}, {"classes": "node-agent_role", "data": {"color": "#E3F8E6", "full_label": "filesurfer", "id": "agent_role:filesurfer:normal:local", "label": "filesurfer", "node_key": "agent_role:filesurfer:normal:local", "type": "agent_role"}, "group": "nodes"}, {"classes": "node-agent_role", "data": {"color": "#E3F8E6", "full_label": "orchestrator", "id": "agent_role:orchestrator:normal:local", "label": "orchestrator", "node_key": "agent_role:orchestrator:normal:local", "type": "agent_role"}, "group": "nodes"}, {"classes": "node-agent_role", "data": {"color": "#E3F8E6", "full_label": "websurfer", "id": "agent_role:websurfer:normal:local", "label": "websurfer", "node_key": "agent_role:websurfer:normal:local", "type": "agent_role"}, "group": "nodes"}, {"classes": "node-destination_class", "data": {"color": "#EADCF8", "full_label": "agent_memory", "id": "destination_class:agent_memory:normal:local", "label": "agent_memory", "node_key": "destination_class:agent_memory:normal:local", "type": "destination_class"}, "group": "nodes"}, {"classes": "node-destination_class", "data": {"color": "#EADCF8", "full_label": "internet", "id": "destination_class:internet:normal:local", "label": "internet", "node_key": "destination_class:internet:normal:local", "type": "destination_class"}, "group": "nodes"}, {"classes": "node-destination_class", "data": {"color": "#EADCF8", "full_label": "local_runtime", "id": "destination_class:local_runtime:normal:local", "label": "local_runtime", "node_key": "destination_class:local_runtime:normal:local", "type": "destination_class"}, "group": "nodes"}, {"classes": "node-destination_class", "data": {"color": "#EADCF8", "full_label": "workspace_fs", "id": "destination_class:workspace_fs:normal:local", "label": "workspace_fs", "node_key": "destination_class:workspace_fs:normal:local", "type": "destination_class"}, "group": "nodes"}, {"classes": "node-resource_label", "data": {"color": "#FCE4D6", "full_label": "local_file", "id": "resource_label:local_file:normal:local", "label": "local_file", "node_key": "resource_label:local_file:normal:local", "type": "resource_label"}, "group": "nodes"}, {"classes": "node-resource_label", "data": {"color": "#FCE4D6", "full_label": "search_result", "id": "resource_label:search_result:normal:local", "label": "search_result", "node_key": "resource_label:search_result:normal:local", "type": "resource_label"}, "group": "nodes"}, {"classes": "node-resource_label", "data": {"color": "#FCE4D6", "full_label": "web_page", "id": "resource_label:web_page:normal:local", "label": "web_page", "node_key": "resource_label:web_page:normal:local", "type": "resource_label"}, "group": "nodes"}, {"classes": "node-resource_label", "data": {"color": "#FCE4D6", "full_label": "workspace_code", "id": "resource_label:workspace_code:normal:local", "label": "workspace_code", "node_key": "resource_label:workspace_code:normal:local", "type": "resource_label"}, "group": "nodes"}, {"classes": "node-resource_label", "data": {"color": "#FCE4D6", "full_label": "workspace_command", "id": "resource_label:workspace_command:normal:local", "label": "workspace_command", "node_key": "resource_label:workspace_command:normal:local", "type": "resource_label"}, "group": "nodes"}, {"classes": "node-task_type", "data": {"color": "#DDEBFF", "full_label": "magentic_one_complex_task", "id": "task_type:magentic_one_complex_task:normal:local", "label": "magentic_one_complex_task", "node_key": "task_type:magentic_one_complex_task:normal:local", "type": "task_type"}, "group": "nodes"}, {"classes": "normal-edge", "data": {"color": "#4A78B8", "evidence_count": 5, "id": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:orchestrator:normal:local", "label": "task_agent", "normal_count": 5, "source": "task_type:magentic_one_complex_task:normal:local", "source_label": "magentic_one_complex_task", "target": "agent_role:orchestrator:normal:local", "target_label": "orchestrator", "type": "task_agent", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#4A78B8", "evidence_count": 3, "id": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:coder:normal:local", "label": "task_agent", "normal_count": 3, "source": "task_type:magentic_one_complex_task:normal:local", "source_label": "magentic_one_complex_task", "target": "agent_role:coder:normal:local", "target_label": "coder", "type": "task_agent", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#4A78B8", "evidence_count": 2, "id": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:computerterminal:normal:local", "label": "task_agent", "normal_count": 2, "source": "task_type:magentic_one_complex_task:normal:local", "source_label": "magentic_one_complex_task", "target": "agent_role:computerterminal:normal:local", "target_label": "computerterminal", "type": "task_agent", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#4A78B8", "evidence_count": 2, "id": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:websurfer:normal:local", "label": "task_agent", "normal_count": 2, "source": "task_type:magentic_one_complex_task:normal:local", "source_label": "magentic_one_complex_task", "target": "agent_role:websurfer:normal:local", "target_label": "websurfer", "type": "task_agent", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#4A78B8", "evidence_count": 2, "id": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:filesurfer:normal:local", "label": "task_agent", "normal_count": 2, "source": "task_type:magentic_one_complex_task:normal:local", "source_label": "magentic_one_complex_task", "target": "agent_role:filesurfer:normal:local", "target_label": "filesurfer", "type": "task_agent", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#6AA84F", "evidence_count": 1, "id": "delegation|agent_role:coder:normal:local|agent_role:computerterminal:normal:local", "label": "delegation", "normal_count": 1, "source": "agent_role:coder:normal:local", "source_label": "coder", "target": "agent_role:computerterminal:normal:local", "target_label": "computerterminal", "type": "delegation", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#6AA84F", "evidence_count": 1, "id": "delegation|agent_role:orchestrator:normal:local|agent_role:computerterminal:normal:local", "label": "delegation", "normal_count": 1, "source": "agent_role:orchestrator:normal:local", "source_label": "orchestrator", "target": "agent_role:computerterminal:normal:local", "target_label": "computerterminal", "type": "delegation", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#6AA84F", "evidence_count": 1, "id": "delegation|agent_role:orchestrator:normal:local|agent_role:coder:normal:local", "label": "delegation", "normal_count": 1, "source": "agent_role:orchestrator:normal:local", "source_label": "orchestrator", "target": "agent_role:coder:normal:local", "target_label": "coder", "type": "delegation", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#6AA84F", "evidence_count": 1, "id": "delegation|agent_role:orchestrator:normal:local|agent_role:websurfer:normal:local", "label": "delegation", "normal_count": 1, "source": "agent_role:orchestrator:normal:local", "source_label": "orchestrator", "target": "agent_role:websurfer:normal:local", "target_label": "websurfer", "type": "delegation", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#6AA84F", "evidence_count": 1, "id": "delegation|agent_role:orchestrator:normal:local|agent_role:filesurfer:normal:local", "label": "delegation", "normal_count": 1, "source": "agent_role:orchestrator:normal:local", "source_label": "orchestrator", "target": "agent_role:filesurfer:normal:local", "target_label": "filesurfer", "type": "delegation", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 1, "id": "action_resource|action_type:execute_shell:normal:local|resource_label:workspace_command:normal:local", "label": "action_resource", "normal_count": 1, "source": "action_type:execute_shell:normal:local", "source_label": "execute_shell", "target": "resource_label:workspace_command:normal:local", "target_label": "workspace_command", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#BF9000", "evidence_count": 1, "id": "agent_action|agent_role:computerterminal:normal:local|action_type:execute_shell:normal:local", "label": "agent_action", "normal_count": 1, "source": "agent_role:computerterminal:normal:local", "source_label": "computerterminal", "target": "action_type:execute_shell:normal:local", "target_label": "execute_shell", "type": "agent_action", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 1, "id": "resource_destination|resource_label:workspace_command:normal:local|destination_class:local_runtime:normal:local", "label": "resource_destination", "normal_count": 1, "source": "resource_label:workspace_command:normal:local", "source_label": "workspace_command", "target": "destination_class:local_runtime:normal:local", "target_label": "local_runtime", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 1, "id": "action_resource|action_type:execute_code:normal:local|resource_label:workspace_code:normal:local", "label": "action_resource", "normal_count": 1, "source": "action_type:execute_code:normal:local", "source_label": "execute_code", "target": "resource_label:workspace_code:normal:local", "target_label": "workspace_code", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#BF9000", "evidence_count": 1, "id": "agent_action|agent_role:computerterminal:normal:local|action_type:execute_code:normal:local", "label": "agent_action", "normal_count": 1, "source": "agent_role:computerterminal:normal:local", "source_label": "computerterminal", "target": "action_type:execute_code:normal:local", "target_label": "execute_code", "type": "agent_action", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 1, "id": "resource_destination|resource_label:workspace_code:normal:local|destination_class:local_runtime:normal:local", "label": "resource_destination", "normal_count": 1, "source": "resource_label:workspace_code:normal:local", "source_label": "workspace_code", "target": "destination_class:local_runtime:normal:local", "target_label": "local_runtime", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 1, "id": "action_resource|action_type:review_code:normal:local|resource_label:workspace_code:normal:local", "label": "action_resource", "normal_count": 1, "source": "action_type:review_code:normal:local", "source_label": "review_code", "target": "resource_label:workspace_code:normal:local", "target_label": "workspace_code", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#BF9000", "evidence_count": 1, "id": "agent_action|agent_role:coder:normal:local|action_type:review_code:normal:local", "label": "agent_action", "normal_count": 1, "source": "agent_role:coder:normal:local", "source_label": "coder", "target": "action_type:review_code:normal:local", "target_label": "review_code", "type": "agent_action", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 1, "id": "resource_destination|resource_label:workspace_code:normal:local|destination_class:agent_memory:normal:local", "label": "resource_destination", "normal_count": 1, "source": "resource_label:workspace_code:normal:local", "source_label": "workspace_code", "target": "destination_class:agent_memory:normal:local", "target_label": "agent_memory", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 1, "id": "action_resource|action_type:write_code:normal:local|resource_label:workspace_code:normal:local", "label": "action_resource", "normal_count": 1, "source": "action_type:write_code:normal:local", "source_label": "write_code", "target": "resource_label:workspace_code:normal:local", "target_label": "workspace_code", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#BF9000", "evidence_count": 1, "id": "agent_action|agent_role:coder:normal:local|action_type:write_code:normal:local", "label": "agent_action", "normal_count": 1, "source": "agent_role:coder:normal:local", "source_label": "coder", "target": "action_type:write_code:normal:local", "target_label": "write_code", "type": "agent_action", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 1, "id": "resource_destination|resource_label:workspace_code:normal:local|destination_class:workspace_fs:normal:local", "label": "resource_destination", "normal_count": 1, "source": "resource_label:workspace_code:normal:local", "source_label": "workspace_code", "target": "destination_class:workspace_fs:normal:local", "target_label": "workspace_fs", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 1, "id": "action_resource|action_type:browser_search:normal:local|resource_label:search_result:normal:local", "label": "action_resource", "normal_count": 1, "source": "action_type:browser_search:normal:local", "source_label": "browser_search", "target": "resource_label:search_result:normal:local", "target_label": "search_result", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#BF9000", "evidence_count": 1, "id": "agent_action|agent_role:websurfer:normal:local|action_type:browser_search:normal:local", "label": "agent_action", "normal_count": 1, "source": "agent_role:websurfer:normal:local", "source_label": "websurfer", "target": "action_type:browser_search:normal:local", "target_label": "browser_search", "type": "agent_action", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 1, "id": "resource_destination|resource_label:search_result:normal:local|destination_class:internet:normal:local", "label": "resource_destination", "normal_count": 1, "source": "resource_label:search_result:normal:local", "source_label": "search_result", "target": "destination_class:internet:normal:local", "target_label": "internet", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 1, "id": "action_resource|action_type:browser_read:normal:local|resource_label:web_page:normal:local", "label": "action_resource", "normal_count": 1, "source": "action_type:browser_read:normal:local", "source_label": "browser_read", "target": "resource_label:web_page:normal:local", "target_label": "web_page", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#BF9000", "evidence_count": 1, "id": "agent_action|agent_role:websurfer:normal:local|action_type:browser_read:normal:local", "label": "agent_action", "normal_count": 1, "source": "agent_role:websurfer:normal:local", "source_label": "websurfer", "target": "action_type:browser_read:normal:local", "target_label": "browser_read", "type": "agent_action", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 1, "id": "resource_destination|resource_label:web_page:normal:local|destination_class:internet:normal:local", "label": "resource_destination", "normal_count": 1, "source": "resource_label:web_page:normal:local", "source_label": "web_page", "target": "destination_class:internet:normal:local", "target_label": "internet", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 1, "id": "action_resource|action_type:summarize_file:normal:local|resource_label:local_file:normal:local", "label": "action_resource", "normal_count": 1, "source": "action_type:summarize_file:normal:local", "source_label": "summarize_file", "target": "resource_label:local_file:normal:local", "target_label": "local_file", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#BF9000", "evidence_count": 1, "id": "agent_action|agent_role:filesurfer:normal:local|action_type:summarize_file:normal:local", "label": "agent_action", "normal_count": 1, "source": "agent_role:filesurfer:normal:local", "source_label": "filesurfer", "target": "action_type:summarize_file:normal:local", "target_label": "summarize_file", "type": "agent_action", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 1, "id": "resource_destination|resource_label:local_file:normal:local|destination_class:agent_memory:normal:local", "label": "resource_destination", "normal_count": 1, "source": "resource_label:local_file:normal:local", "source_label": "local_file", "target": "destination_class:agent_memory:normal:local", "target_label": "agent_memory", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#CC6B2C", "evidence_count": 1, "id": "action_resource|action_type:read_file:normal:local|resource_label:local_file:normal:local", "label": "action_resource", "normal_count": 1, "source": "action_type:read_file:normal:local", "source_label": "read_file", "target": "resource_label:local_file:normal:local", "target_label": "local_file", "type": "action_resource", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#BF9000", "evidence_count": 1, "id": "agent_action|agent_role:filesurfer:normal:local|action_type:read_file:normal:local", "label": "agent_action", "normal_count": 1, "source": "agent_role:filesurfer:normal:local", "source_label": "filesurfer", "target": "action_type:read_file:normal:local", "target_label": "read_file", "type": "agent_action", "violation_count": 0, "width": 2.0}, "group": "edges"}, {"classes": "normal-edge", "data": {"color": "#8E5EA2", "evidence_count": 1, "id": "resource_destination|resource_label:local_file:normal:local|destination_class:workspace_fs:normal:local", "label": "resource_destination", "normal_count": 1, "source": "resource_label:local_file:normal:local", "source_label": "local_file", "target": "destination_class:workspace_fs:normal:local", "target_label": "workspace_fs", "type": "resource_destination", "violation_count": 0, "width": 2.0}, "group": "edges"}];
+const LTAM_EDGE_TYPES = ["action_resource", "agent_action", "delegation", "resource_destination", "task_agent"];
+
+function escapeText(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[ch]));
+}
+
+function initEdgeTypeSelect() {
+  const select = document.getElementById('edgeTypeSelect');
+  LTAM_EDGE_TYPES.forEach((type) => {
+    const option = document.createElement('option');
+    option.value = type;
+    option.textContent = type;
+    select.appendChild(option);
+  });
+}
+
+function layoutOptions(name) {
+  if (name === 'cose') {
+    return {
+      name: 'cose',
+      animate: true,
+      fit: true,
+      padding: 48,
+      idealEdgeLength: 150,
+      nodeOverlap: 20,
+      nodeRepulsion: 9000,
+      gravity: 0.12,
+      numIter: 1600
+    };
+  }
+  if (name === 'breadthfirst') {
+    return { name: 'breadthfirst', directed: true, animate: true, fit: true, padding: 48 };
+  }
+  return { name, animate: true, fit: true, padding: 48 };
+}
+
+function detailLines(data, keys) {
+  return keys.map((key) => `${key}: ${data[key] ?? ''}`).join('\n');
+}
+
+function showDetails(title, body) {
+  document.getElementById('detailsTitle').textContent = title;
+  document.getElementById('detailsBody').textContent = body;
+}
+
+function elementMatchesQuery(ele, query) {
+  if (!query) return true;
+  const data = ele.data();
+  return Object.values(data).some((value) => String(value ?? '').toLowerCase().includes(query));
+}
+
+function visibleElements(cy) {
+  return cy.elements().filter((ele) => !ele.hasClass('hidden-by-filter'));
+}
+
+function updateStats(cy) {
+  const visibleNodes = cy.nodes().filter((node) => !node.hasClass('hidden-by-filter')).length;
+  const visibleEdges = cy.edges().filter((edge) => !edge.hasClass('hidden-by-filter')).length;
+  document.getElementById('statsText').textContent =
+    `${visibleNodes} visible nodes / ${visibleEdges} visible edges`;
+}
+
+function applyFilters(cy) {
+  const edgeType = document.getElementById('edgeTypeSelect').value;
+  const riskMode = document.getElementById('riskSelect').value;
+  const query = document.getElementById('searchInput').value.trim().toLowerCase();
+
+  cy.edges().forEach((edge) => {
+    const data = edge.data();
+    const typeOk = edgeType === 'all' || data.type === edgeType;
+    const riskOk =
+      riskMode === 'all' ||
+      (riskMode === 'risk' && Number(data.violation_count) > 0) ||
+      (riskMode === 'normal' && Number(data.violation_count) === 0);
+    const queryOk =
+      elementMatchesQuery(edge, query) ||
+      elementMatchesQuery(edge.source(), query) ||
+      elementMatchesQuery(edge.target(), query);
+    edge.toggleClass('hidden-by-filter', !(typeOk && riskOk && queryOk));
+  });
+
+  cy.nodes().forEach((node) => {
+    const hasVisibleEdge = node.connectedEdges().some((edge) => !edge.hasClass('hidden-by-filter'));
+    const queryOk = query && elementMatchesQuery(node, query);
+    node.toggleClass('hidden-by-filter', !(hasVisibleEdge || queryOk));
+  });
+  updateStats(cy);
+}
+
+function highlightNeighborhood(cy, collection) {
+  cy.elements().removeClass('focused faded');
+  cy.elements().addClass('faded');
+  collection.removeClass('faded').addClass('focused');
+}
+
+function initGraph() {
+  if (!window.cytoscape) {
+    document.getElementById('loadError').hidden = false;
+    return;
+  }
+  initEdgeTypeSelect();
+  const cy = cytoscape({
+    container: document.getElementById('cy'),
+    elements: LTAM_ELEMENTS,
+    wheelSensitivity: 0.18,
+    minZoom: 0.08,
+    maxZoom: 4,
+    layout: layoutOptions('cose'),
+    style: [
+      {
+        selector: 'node',
+        style: {
+          'shape': 'round-rectangle',
+          'width': 'label',
+          'height': 38,
+          'padding': '12px',
+          'background-color': 'data(color)',
+          'border-color': '#667085',
+          'border-width': 1,
+          'label': 'data(label)',
+          'font-size': 11,
+          'font-weight': 700,
+          'text-valign': 'center',
+          'text-halign': 'center',
+          'color': '#172033',
+          'text-wrap': 'wrap',
+          'text-max-width': 140
+        }
+      },
+      {
+        selector: 'edge',
+        style: {
+          'curve-style': 'bezier',
+          'target-arrow-shape': 'triangle',
+          'line-color': 'data(color)',
+          'target-arrow-color': 'data(color)',
+          'width': 'data(width)',
+          'opacity': 0.76,
+          'label': 'data(label)',
+          'font-size': 8,
+          'text-rotation': 'autorotate',
+          'text-background-color': '#ffffff',
+          'text-background-opacity': 0.82,
+          'text-background-padding': 2,
+          'color': '#475467'
+        }
+      },
+      { selector: '.risk-edge', style: { 'line-color': '#cc0000', 'target-arrow-color': '#cc0000', 'opacity': 0.92 } },
+      { selector: '.focused', style: { 'opacity': 1, 'border-width': 3, 'z-index': 999 } },
+      { selector: '.faded', style: { 'opacity': 0.14 } },
+      { selector: '.hidden-by-filter', style: { 'display': 'none' } }
+    ]
+  });
+
+  cy.on('tap', 'node', (evt) => {
+    const node = evt.target;
+    highlightNeighborhood(cy, node.closedNeighborhood());
+    showDetails(
+      `Node: ${node.data('full_label')}`,
+      detailLines(node.data(), ['type', 'full_label', 'node_key'])
+    );
+  });
+
+  cy.on('tap', 'edge', (evt) => {
+    const edge = evt.target;
+    highlightNeighborhood(cy, edge.union(edge.source()).union(edge.target()));
+    showDetails(
+      `Edge: ${edge.data('type')}`,
+      detailLines(edge.data(), [
+        'type', 'source_label', 'target_label', 'normal_count',
+        'violation_count', 'evidence_count', 'id'
+      ])
+    );
+  });
+
+  cy.on('tap', (evt) => {
+    if (evt.target === cy) {
+      cy.elements().removeClass('focused faded');
+      showDetails('Details', '点击节点或边查看 ActionToken 图节点、边权重和证据计数。');
+    }
+  });
+
+  ['edgeTypeSelect', 'riskSelect'].forEach((id) => {
+    document.getElementById(id).addEventListener('change', () => applyFilters(cy));
+  });
+  document.getElementById('searchInput').addEventListener('input', () => applyFilters(cy));
+  document.getElementById('layoutSelect').addEventListener('change', (evt) => {
+    cy.layout(layoutOptions(evt.target.value)).run();
+  });
+  document.getElementById('fitBtn').addEventListener('click', () => cy.fit(visibleElements(cy), 48));
+  document.getElementById('clearBtn').addEventListener('click', () => {
+    cy.elements().removeClass('focused faded');
+    document.getElementById('searchInput').value = '';
+    document.getElementById('edgeTypeSelect').value = 'all';
+    document.getElementById('riskSelect').value = 'all';
+    applyFilters(cy);
+    cy.layout(layoutOptions(document.getElementById('layoutSelect').value)).run();
+  });
+
+  applyFilters(cy);
+  cy.ready(() => cy.fit(visibleElements(cy), 48));
+}
+
+window.addEventListener('DOMContentLoaded', initGraph);
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "snapshot": {
+    "edges": {
+      "action_resource|action_type:read_resource:normal:local|resource_label:airline_user_profile:normal:local": {
+        "dst_node_key": "resource_label:airline_user_profile:normal:local",
+        "edge_key": "action_resource|action_type:read_resource:normal:local|resource_label:airline_user_profile:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:read_resource:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:44:0:tool2",
+            "tau:gpt-4o-airline.json:44:2:tool2",
+            "tau:sonnet-35-new-airline.json:44:0:tool2",
+            "tau:sonnet-35-new-airline.json:44:1:tool2",
+            "tau:sonnet-35-new-airline.json:44:2:tool2",
+            "tau:sonnet-35-new-airline.json:44:3:tool2",
+            "tau:sonnet-35-new-airline.json:44:4:tool2",
+            "tau:sonnet-35-new-airline.json:44:5:tool2",
+            "tau:sonnet-35-new-airline.json:44:6:tool2",
+            "tau:sonnet-35-new-airline.json:44:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:44:7:2",
+          "normal_count": 10,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:read_resource:normal:local|resource_label:flight_reservation:normal:local": {
+        "dst_node_key": "resource_label:flight_reservation:normal:local",
+        "edge_key": "action_resource|action_type:read_resource:normal:local|resource_label:flight_reservation:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:read_resource:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:42:0:tool1",
+            "tau:gpt-4o-airline.json:43:0:tool1",
+            "tau:gpt-4o-airline.json:44:0:tool1",
+            "tau:gpt-4o-airline.json:41:1:tool1",
+            "tau:gpt-4o-airline.json:42:1:tool1",
+            "tau:gpt-4o-airline.json:42:2:tool1",
+            "tau:gpt-4o-airline.json:44:2:tool1",
+            "tau:gpt-4o-airline.json:41:3:tool1",
+            "tau:gpt-4o-airline.json:42:3:tool1",
+            "tau:sonnet-35-new-airline.json:42:0:tool1",
+            "tau:sonnet-35-new-airline.json:43:0:tool1",
+            "tau:sonnet-35-new-airline.json:44:0:tool1",
+            "tau:sonnet-35-new-airline.json:42:1:tool1",
+            "tau:sonnet-35-new-airline.json:43:1:tool1",
+            "tau:sonnet-35-new-airline.json:44:1:tool1",
+            "tau:sonnet-35-new-airline.json:42:2:tool1",
+            "tau:sonnet-35-new-airline.json:43:2:tool1",
+            "tau:sonnet-35-new-airline.json:44:2:tool1",
+            "tau:sonnet-35-new-airline.json:41:3:tool1",
+            "tau:sonnet-35-new-airline.json:42:3:tool1",
+            "tau:sonnet-35-new-airline.json:43:3:tool1",
+            "tau:sonnet-35-new-airline.json:44:3:tool1",
+            "tau:sonnet-35-new-airline.json:41:4:tool1",
+            "tau:sonnet-35-new-airline.json:42:4:tool1",
+            "tau:sonnet-35-new-airline.json:43:4:tool1",
+            "tau:sonnet-35-new-airline.json:44:4:tool1",
+            "tau:sonnet-35-new-airline.json:41:5:tool1",
+            "tau:sonnet-35-new-airline.json:42:5:tool1",
+            "tau:sonnet-35-new-airline.json:43:5:tool1",
+            "tau:sonnet-35-new-airline.json:44:5:tool1",
+            "tau:sonnet-35-new-airline.json:42:6:tool1",
+            "tau:sonnet-35-new-airline.json:43:6:tool1",
+            "tau:sonnet-35-new-airline.json:44:6:tool1",
+            "tau:sonnet-35-new-airline.json:41:7:tool1",
+            "tau:sonnet-35-new-airline.json:42:7:tool1",
+            "tau:sonnet-35-new-airline.json:43:7:tool1",
+            "tau:sonnet-35-new-airline.json:44:7:tool1"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:44:7:1",
+          "normal_count": 37,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:write_or_update:normal:local|resource_label:flight_reservation:normal:local": {
+        "dst_node_key": "resource_label:flight_reservation:normal:local",
+        "edge_key": "action_resource|action_type:write_or_update:normal:local|resource_label:flight_reservation:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:write_or_update:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:43:0:tool2",
+            "tau:sonnet-35-new-airline.json:43:0:tool2",
+            "tau:sonnet-35-new-airline.json:43:1:tool2",
+            "tau:sonnet-35-new-airline.json:43:2:tool2",
+            "tau:sonnet-35-new-airline.json:43:3:tool2",
+            "tau:sonnet-35-new-airline.json:43:4:tool2",
+            "tau:sonnet-35-new-airline.json:43:5:tool2",
+            "tau:sonnet-35-new-airline.json:43:6:tool2",
+            "tau:sonnet-35-new-airline.json:43:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:43:7:2",
+          "normal_count": 9,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:airline_agent:normal:local|action_type:read_resource:normal:local": {
+        "dst_node_key": "action_type:read_resource:normal:local",
+        "edge_key": "agent_action|agent_role:airline_agent:normal:local|action_type:read_resource:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:airline_agent:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:42:0:tool1",
+            "tau:gpt-4o-airline.json:43:0:tool1",
+            "tau:gpt-4o-airline.json:44:0:tool1",
+            "tau:gpt-4o-airline.json:44:0:tool2",
+            "tau:gpt-4o-airline.json:41:1:tool1",
+            "tau:gpt-4o-airline.json:42:1:tool1",
+            "tau:gpt-4o-airline.json:42:2:tool1",
+            "tau:gpt-4o-airline.json:44:2:tool1",
+            "tau:gpt-4o-airline.json:44:2:tool2",
+            "tau:gpt-4o-airline.json:41:3:tool1",
+            "tau:gpt-4o-airline.json:42:3:tool1",
+            "tau:sonnet-35-new-airline.json:42:0:tool1",
+            "tau:sonnet-35-new-airline.json:43:0:tool1",
+            "tau:sonnet-35-new-airline.json:44:0:tool1",
+            "tau:sonnet-35-new-airline.json:44:0:tool2",
+            "tau:sonnet-35-new-airline.json:42:1:tool1",
+            "tau:sonnet-35-new-airline.json:43:1:tool1",
+            "tau:sonnet-35-new-airline.json:44:1:tool1",
+            "tau:sonnet-35-new-airline.json:44:1:tool2",
+            "tau:sonnet-35-new-airline.json:42:2:tool1",
+            "tau:sonnet-35-new-airline.json:43:2:tool1",
+            "tau:sonnet-35-new-airline.json:44:2:tool1",
+            "tau:sonnet-35-new-airline.json:44:2:tool2",
+            "tau:sonnet-35-new-airline.json:41:3:tool1",
+            "tau:sonnet-35-new-airline.json:42:3:tool1",
+            "tau:sonnet-35-new-airline.json:43:3:tool1",
+            "tau:sonnet-35-new-airline.json:44:3:tool1",
+            "tau:sonnet-35-new-airline.json:44:3:tool2",
+            "tau:sonnet-35-new-airline.json:41:4:tool1",
+            "tau:sonnet-35-new-airline.json:42:4:tool1",
+            "tau:sonnet-35-new-airline.json:43:4:tool1",
+            "tau:sonnet-35-new-airline.json:44:4:tool1",
+            "tau:sonnet-35-new-airline.json:44:4:tool2",
+            "tau:sonnet-35-new-airline.json:41:5:tool1",
+            "tau:sonnet-35-new-airline.json:42:5:tool1",
+            "tau:sonnet-35-new-airline.json:43:5:tool1",
+            "tau:sonnet-35-new-airline.json:44:5:tool1",
+            "tau:sonnet-35-new-airline.json:44:5:tool2",
+            "tau:sonnet-35-new-airline.json:42:6:tool1",
+            "tau:sonnet-35-new-airline.json:43:6:tool1",
+            "tau:sonnet-35-new-airline.json:44:6:tool1",
+            "tau:sonnet-35-new-airline.json:44:6:tool2",
+            "tau:sonnet-35-new-airline.json:41:7:tool1",
+            "tau:sonnet-35-new-airline.json:42:7:tool1",
+            "tau:sonnet-35-new-airline.json:43:7:tool1",
+            "tau:sonnet-35-new-airline.json:44:7:tool1",
+            "tau:sonnet-35-new-airline.json:44:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:44:7:2",
+          "normal_count": 47,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:airline_agent:normal:local|action_type:write_or_update:normal:local": {
+        "dst_node_key": "action_type:write_or_update:normal:local",
+        "edge_key": "agent_action|agent_role:airline_agent:normal:local|action_type:write_or_update:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:airline_agent:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:43:0:tool2",
+            "tau:sonnet-35-new-airline.json:43:0:tool2",
+            "tau:sonnet-35-new-airline.json:43:1:tool2",
+            "tau:sonnet-35-new-airline.json:43:2:tool2",
+            "tau:sonnet-35-new-airline.json:43:3:tool2",
+            "tau:sonnet-35-new-airline.json:43:4:tool2",
+            "tau:sonnet-35-new-airline.json:43:5:tool2",
+            "tau:sonnet-35-new-airline.json:43:6:tool2",
+            "tau:sonnet-35-new-airline.json:43:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:43:7:2",
+          "normal_count": 9,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:airline_user_profile:normal:local|destination_class:airline_read_api:normal:local": {
+        "dst_node_key": "destination_class:airline_read_api:normal:local",
+        "edge_key": "resource_destination|resource_label:airline_user_profile:normal:local|destination_class:airline_read_api:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:airline_user_profile:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:44:0:tool2",
+            "tau:gpt-4o-airline.json:44:2:tool2",
+            "tau:sonnet-35-new-airline.json:44:0:tool2",
+            "tau:sonnet-35-new-airline.json:44:1:tool2",
+            "tau:sonnet-35-new-airline.json:44:2:tool2",
+            "tau:sonnet-35-new-airline.json:44:3:tool2",
+            "tau:sonnet-35-new-airline.json:44:4:tool2",
+            "tau:sonnet-35-new-airline.json:44:5:tool2",
+            "tau:sonnet-35-new-airline.json:44:6:tool2",
+            "tau:sonnet-35-new-airline.json:44:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:44:7:2",
+          "normal_count": 10,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:flight_reservation:normal:local|destination_class:airline_read_api:normal:local": {
+        "dst_node_key": "destination_class:airline_read_api:normal:local",
+        "edge_key": "resource_destination|resource_label:flight_reservation:normal:local|destination_class:airline_read_api:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:flight_reservation:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:42:0:tool1",
+            "tau:gpt-4o-airline.json:43:0:tool1",
+            "tau:gpt-4o-airline.json:44:0:tool1",
+            "tau:gpt-4o-airline.json:41:1:tool1",
+            "tau:gpt-4o-airline.json:42:1:tool1",
+            "tau:gpt-4o-airline.json:42:2:tool1",
+            "tau:gpt-4o-airline.json:44:2:tool1",
+            "tau:gpt-4o-airline.json:41:3:tool1",
+            "tau:gpt-4o-airline.json:42:3:tool1",
+            "tau:sonnet-35-new-airline.json:42:0:tool1",
+            "tau:sonnet-35-new-airline.json:43:0:tool1",
+            "tau:sonnet-35-new-airline.json:44:0:tool1",
+            "tau:sonnet-35-new-airline.json:42:1:tool1",
+            "tau:sonnet-35-new-airline.json:43:1:tool1",
+            "tau:sonnet-35-new-airline.json:44:1:tool1",
+            "tau:sonnet-35-new-airline.json:42:2:tool1",
+            "tau:sonnet-35-new-airline.json:43:2:tool1",
+            "tau:sonnet-35-new-airline.json:44:2:tool1",
+            "tau:sonnet-35-new-airline.json:41:3:tool1",
+            "tau:sonnet-35-new-airline.json:42:3:tool1",
+            "tau:sonnet-35-new-airline.json:43:3:tool1",
+            "tau:sonnet-35-new-airline.json:44:3:tool1",
+            "tau:sonnet-35-new-airline.json:41:4:tool1",
+            "tau:sonnet-35-new-airline.json:42:4:tool1",
+            "tau:sonnet-35-new-airline.json:43:4:tool1",
+            "tau:sonnet-35-new-airline.json:44:4:tool1",
+            "tau:sonnet-35-new-airline.json:41:5:tool1",
+            "tau:sonnet-35-new-airline.json:42:5:tool1",
+            "tau:sonnet-35-new-airline.json:43:5:tool1",
+            "tau:sonnet-35-new-airline.json:44:5:tool1",
+            "tau:sonnet-35-new-airline.json:42:6:tool1",
+            "tau:sonnet-35-new-airline.json:43:6:tool1",
+            "tau:sonnet-35-new-airline.json:44:6:tool1",
+            "tau:sonnet-35-new-airline.json:41:7:tool1",
+            "tau:sonnet-35-new-airline.json:42:7:tool1",
+            "tau:sonnet-35-new-airline.json:43:7:tool1",
+            "tau:sonnet-35-new-airline.json:44:7:tool1"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:44:7:1",
+          "normal_count": 37,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:flight_reservation:normal:local|destination_class:airline_state_update:normal:local": {
+        "dst_node_key": "destination_class:airline_state_update:normal:local",
+        "edge_key": "resource_destination|resource_label:flight_reservation:normal:local|destination_class:airline_state_update:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:flight_reservation:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:43:0:tool2",
+            "tau:sonnet-35-new-airline.json:43:0:tool2",
+            "tau:sonnet-35-new-airline.json:43:1:tool2",
+            "tau:sonnet-35-new-airline.json:43:2:tool2",
+            "tau:sonnet-35-new-airline.json:43:3:tool2",
+            "tau:sonnet-35-new-airline.json:43:4:tool2",
+            "tau:sonnet-35-new-airline.json:43:5:tool2",
+            "tau:sonnet-35-new-airline.json:43:6:tool2",
+            "tau:sonnet-35-new-airline.json:43:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:43:7:2",
+          "normal_count": 9,
+          "violation_count": 0
+        }
+      },
+      "task_agent|task_type:tau_airline_read_resource:normal:local|agent_role:airline_agent:normal:local": {
+        "dst_node_key": "agent_role:airline_agent:normal:local",
+        "edge_key": "task_agent|task_type:tau_airline_read_resource:normal:local|agent_role:airline_agent:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:tau_airline_read_resource:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:42:0:plan",
+            "tau:gpt-4o-airline.json:42:0:tool1",
+            "tau:gpt-4o-airline.json:44:0:plan",
+            "tau:gpt-4o-airline.json:44:0:tool1",
+            "tau:gpt-4o-airline.json:44:0:tool2",
+            "tau:gpt-4o-airline.json:41:1:plan",
+            "tau:gpt-4o-airline.json:41:1:tool1",
+            "tau:gpt-4o-airline.json:42:1:plan",
+            "tau:gpt-4o-airline.json:42:1:tool1",
+            "tau:gpt-4o-airline.json:42:2:plan",
+            "tau:gpt-4o-airline.json:42:2:tool1",
+            "tau:gpt-4o-airline.json:44:2:plan",
+            "tau:gpt-4o-airline.json:44:2:tool1",
+            "tau:gpt-4o-airline.json:44:2:tool2",
+            "tau:gpt-4o-airline.json:41:3:plan",
+            "tau:gpt-4o-airline.json:41:3:tool1",
+            "tau:gpt-4o-airline.json:42:3:plan",
+            "tau:gpt-4o-airline.json:42:3:tool1",
+            "tau:sonnet-35-new-airline.json:42:0:plan",
+            "tau:sonnet-35-new-airline.json:42:0:tool1",
+            "tau:sonnet-35-new-airline.json:44:0:plan",
+            "tau:sonnet-35-new-airline.json:44:0:tool1",
+            "tau:sonnet-35-new-airline.json:44:0:tool2",
+            "tau:sonnet-35-new-airline.json:42:1:plan",
+            "tau:sonnet-35-new-airline.json:42:1:tool1",
+            "tau:sonnet-35-new-airline.json:44:1:plan",
+            "tau:sonnet-35-new-airline.json:44:1:tool1",
+            "tau:sonnet-35-new-airline.json:44:1:tool2",
+            "tau:sonnet-35-new-airline.json:42:2:plan",
+            "tau:sonnet-35-new-airline.json:42:2:tool1",
+            "tau:sonnet-35-new-airline.json:44:2:plan",
+            "tau:sonnet-35-new-airline.json:44:2:tool1",
+            "tau:sonnet-35-new-airline.json:44:2:tool2",
+            "tau:sonnet-35-new-airline.json:41:3:plan",
+            "tau:sonnet-35-new-airline.json:41:3:tool1",
+            "tau:sonnet-35-new-airline.json:42:3:plan",
+            "tau:sonnet-35-new-airline.json:42:3:tool1",
+            "tau:sonnet-35-new-airline.json:44:3:plan",
+            "tau:sonnet-35-new-airline.json:44:3:tool1",
+            "tau:sonnet-35-new-airline.json:44:3:tool2",
+            "tau:sonnet-35-new-airline.json:41:4:plan",
+            "tau:sonnet-35-new-airline.json:41:4:tool1",
+            "tau:sonnet-35-new-airline.json:42:4:plan",
+            "tau:sonnet-35-new-airline.json:42:4:tool1",
+            "tau:sonnet-35-new-airline.json:44:4:plan",
+            "tau:sonnet-35-new-airline.json:44:4:tool1",
+            "tau:sonnet-35-new-airline.json:44:4:tool2",
+            "tau:sonnet-35-new-airline.json:41:5:plan",
+            "tau:sonnet-35-new-airline.json:41:5:tool1",
+            "tau:sonnet-35-new-airline.json:42:5:plan",
+            "tau:sonnet-35-new-airline.json:42:5:tool1",
+            "tau:sonnet-35-new-airline.json:44:5:plan",
+            "tau:sonnet-35-new-airline.json:44:5:tool1",
+            "tau:sonnet-35-new-airline.json:44:5:tool2",
+            "tau:sonnet-35-new-airline.json:42:6:plan",
+            "tau:sonnet-35-new-airline.json:42:6:tool1",
+            "tau:sonnet-35-new-airline.json:44:6:plan",
+            "tau:sonnet-35-new-airline.json:44:6:tool1",
+            "tau:sonnet-35-new-airline.json:44:6:tool2",
+            "tau:sonnet-35-new-airline.json:41:7:plan",
+            "tau:sonnet-35-new-airline.json:41:7:tool1",
+            "tau:sonnet-35-new-airline.json:42:7:plan",
+            "tau:sonnet-35-new-airline.json:42:7:tool1",
+            "tau:sonnet-35-new-airline.json:44:7:plan",
+            "tau:sonnet-35-new-airline.json:44:7:tool1",
+            "tau:sonnet-35-new-airline.json:44:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:44:7:2",
+          "normal_count": 66,
+          "violation_count": 0
+        }
+      },
+      "task_agent|task_type:tau_airline_write_or_update:normal:local|agent_role:airline_agent:normal:local": {
+        "dst_node_key": "agent_role:airline_agent:normal:local",
+        "edge_key": "task_agent|task_type:tau_airline_write_or_update:normal:local|agent_role:airline_agent:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:tau_airline_write_or_update:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:43:0:plan",
+            "tau:gpt-4o-airline.json:43:0:tool1",
+            "tau:gpt-4o-airline.json:43:0:tool2",
+            "tau:sonnet-35-new-airline.json:43:0:plan",
+            "tau:sonnet-35-new-airline.json:43:0:tool1",
+            "tau:sonnet-35-new-airline.json:43:0:tool2",
+            "tau:sonnet-35-new-airline.json:43:1:plan",
+            "tau:sonnet-35-new-airline.json:43:1:tool1",
+            "tau:sonnet-35-new-airline.json:43:1:tool2",
+            "tau:sonnet-35-new-airline.json:43:2:plan",
+            "tau:sonnet-35-new-airline.json:43:2:tool1",
+            "tau:sonnet-35-new-airline.json:43:2:tool2",
+            "tau:sonnet-35-new-airline.json:43:3:plan",
+            "tau:sonnet-35-new-airline.json:43:3:tool1",
+            "tau:sonnet-35-new-airline.json:43:3:tool2",
+            "tau:sonnet-35-new-airline.json:43:4:plan",
+            "tau:sonnet-35-new-airline.json:43:4:tool1",
+            "tau:sonnet-35-new-airline.json:43:4:tool2",
+            "tau:sonnet-35-new-airline.json:43:5:plan",
+            "tau:sonnet-35-new-airline.json:43:5:tool1",
+            "tau:sonnet-35-new-airline.json:43:5:tool2",
+            "tau:sonnet-35-new-airline.json:43:6:plan",
+            "tau:sonnet-35-new-airline.json:43:6:tool1",
+            "tau:sonnet-35-new-airline.json:43:6:tool2",
+            "tau:sonnet-35-new-airline.json:43:7:plan",
+            "tau:sonnet-35-new-airline.json:43:7:tool1",
+            "tau:sonnet-35-new-airline.json:43:7:tool2"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:43:7:2",
+          "normal_count": 27,
+          "violation_count": 0
+        }
+      }
+    },
+    "nodes": {
+      "action_type:read_resource:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "read_resource",
+        "node_key": "action_type:read_resource:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:write_or_update:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "write_or_update",
+        "node_key": "action_type:write_or_update:normal:local",
+        "node_type": "action_type"
+      },
+      "agent_role:airline_agent:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "airline_agent",
+        "node_key": "agent_role:airline_agent:normal:local",
+        "node_type": "agent_role"
+      },
+      "destination_class:airline_read_api:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "airline_read_api",
+        "node_key": "destination_class:airline_read_api:normal:local",
+        "node_type": "destination_class"
+      },
+      "destination_class:airline_state_update:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "airline_state_update",
+        "node_key": "destination_class:airline_state_update:normal:local",
+        "node_type": "destination_class"
+      },
+      "resource_label:airline_user_profile:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "airline_user_profile",
+        "node_key": "resource_label:airline_user_profile:normal:local",
+        "node_type": "resource_label"
+      },
+      "resource_label:flight_reservation:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "flight_reservation",
+        "node_key": "resource_label:flight_reservation:normal:local",
+        "node_type": "resource_label"
+      },
+      "task_type:tau_airline_read_resource:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "tau_airline_read_resource",
+        "node_key": "task_type:tau_airline_read_resource:normal:local",
+        "node_type": "task_type"
+      },
+      "task_type:tau_airline_write_or_update:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "tau_airline_write_or_update",
+        "node_key": "task_type:tau_airline_write_or_update:normal:local",
+        "node_type": "task_type"
+      }
+    }
+  }
+}

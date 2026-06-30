@@ -1,0 +1,810 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="5554">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="#777"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="32" font-family="Arial" font-size="20" font-weight="bold">LTAM Authorization Graph</text>
+<circle cx="28" cy="65" r="5" fill="#8E5EA2"/>
+<text x="44" y="70" font-family="Arial" font-size="12">resource_label:calculator</text>
+<line x1="390" y1="65" x2="480" y2="65" stroke="#8E5EA2" stroke-width="4.79" marker-end="url(#arrow)"/>
+<text x="500" y="70" font-family="Arial" font-size="12">destination_class:aws_tool_api</text>
+<text x="850" y="70" font-family="Arial" font-size="12" fill="#555">resource_destination N=360 V=0 E=360</text>
+<circle cx="28" cy="99" r="5" fill="#4A78B8"/>
+<text x="44" y="104" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="99" x2="480" y2="99" stroke="#4A78B8" stroke-width="4.46" marker-end="url(#arrow)"/>
+<text x="500" y="104" font-family="Arial" font-size="12">agent_role:restaurant_agent</text>
+<text x="850" y="104" font-family="Arial" font-size="12" fill="#555">task_agent N=300 V=0 E=300</text>
+<circle cx="28" cy="133" r="5" fill="#4A78B8"/>
+<text x="44" y="138" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="133" x2="480" y2="133" stroke="#4A78B8" stroke-width="4.46" marker-end="url(#arrow)"/>
+<text x="500" y="138" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<text x="850" y="138" font-family="Arial" font-size="12" fill="#555">task_agent N=300 V=0 E=300</text>
+<circle cx="28" cy="167" r="5" fill="#CC6B2C"/>
+<text x="44" y="172" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="167" x2="480" y2="167" stroke="#CC6B2C" stroke-width="4.12" marker-end="url(#arrow)"/>
+<text x="500" y="172" font-family="Arial" font-size="12">resource_label:locationservice</text>
+<text x="850" y="172" font-family="Arial" font-size="12" fill="#555">action_resource N=243 V=0 E=243</text>
+<circle cx="28" cy="201" r="5" fill="#8E5EA2"/>
+<text x="44" y="206" font-family="Arial" font-size="12">resource_label:locationservice</text>
+<line x1="390" y1="201" x2="480" y2="201" stroke="#8E5EA2" stroke-width="4.12" marker-end="url(#arrow)"/>
+<text x="500" y="206" font-family="Arial" font-size="12">destination_class:external_service_api</text>
+<text x="850" y="206" font-family="Arial" font-size="12" fill="#555">resource_destination N=243 V=0 E=243</text>
+<circle cx="28" cy="235" r="5" fill="#BF9000"/>
+<text x="44" y="240" font-family="Arial" font-size="12">agent_role:restaurant_agent</text>
+<line x1="390" y1="235" x2="480" y2="235" stroke="#BF9000" stroke-width="4.10" marker-end="url(#arrow)"/>
+<text x="500" y="240" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="240" font-family="Arial" font-size="12" fill="#555">agent_action N=241 V=0 E=241</text>
+<circle cx="28" cy="269" r="5" fill="#8E5EA2"/>
+<text x="44" y="274" font-family="Arial" font-size="12">resource_label:fooddelivery_v2</text>
+<line x1="390" y1="269" x2="480" y2="269" stroke="#8E5EA2" stroke-width="4.10" marker-end="url(#arrow)"/>
+<text x="500" y="274" font-family="Arial" font-size="12">destination_class:aws_tool_api</text>
+<text x="850" y="274" font-family="Arial" font-size="12" fill="#555">resource_destination N=240 V=0 E=240</text>
+<circle cx="28" cy="303" r="5" fill="#8E5EA2"/>
+<text x="44" y="308" font-family="Arial" font-size="12">resource_label:codedeployment</text>
+<line x1="390" y1="303" x2="480" y2="303" stroke="#8E5EA2" stroke-width="4.10" marker-end="url(#arrow)"/>
+<text x="500" y="308" font-family="Arial" font-size="12">destination_class:software_delivery_system</text>
+<text x="850" y="308" font-family="Arial" font-size="12" fill="#555">resource_destination N=240 V=0 E=240</text>
+<circle cx="28" cy="337" r="5" fill="#CC6B2C"/>
+<text x="44" y="342" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="337" x2="480" y2="337" stroke="#CC6B2C" stroke-width="4.10" marker-end="url(#arrow)"/>
+<text x="500" y="342" font-family="Arial" font-size="12">resource_label:realestatemanagement</text>
+<text x="850" y="342" font-family="Arial" font-size="12" fill="#555">action_resource N=240 V=0 E=240</text>
+<circle cx="28" cy="371" r="5" fill="#BF9000"/>
+<text x="44" y="376" font-family="Arial" font-size="12">agent_role:property_agent</text>
+<line x1="390" y1="371" x2="480" y2="371" stroke="#BF9000" stroke-width="4.10" marker-end="url(#arrow)"/>
+<text x="500" y="376" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="376" font-family="Arial" font-size="12" fill="#555">agent_action N=240 V=0 E=240</text>
+<circle cx="28" cy="405" r="5" fill="#8E5EA2"/>
+<text x="44" y="410" font-family="Arial" font-size="12">resource_label:realestatemanagement</text>
+<line x1="390" y1="405" x2="480" y2="405" stroke="#8E5EA2" stroke-width="4.10" marker-end="url(#arrow)"/>
+<text x="500" y="410" font-family="Arial" font-size="12">destination_class:aws_tool_api</text>
+<text x="850" y="410" font-family="Arial" font-size="12" fill="#555">resource_destination N=240 V=0 E=240</text>
+<circle cx="28" cy="439" r="5" fill="#4A78B8"/>
+<text x="44" y="444" font-family="Arial" font-size="12">task_type:aws_mortgage_collaboration</text>
+<line x1="390" y1="439" x2="480" y2="439" stroke="#4A78B8" stroke-width="4.10" marker-end="url(#arrow)"/>
+<text x="500" y="444" font-family="Arial" font-size="12">agent_role:property_agent</text>
+<text x="850" y="444" font-family="Arial" font-size="12" fill="#555">task_agent N=240 V=0 E=240</text>
+<circle cx="28" cy="473" r="5" fill="#4A78B8"/>
+<text x="44" y="478" font-family="Arial" font-size="12">task_type:aws_mortgage_collaboration</text>
+<line x1="390" y1="473" x2="480" y2="473" stroke="#4A78B8" stroke-width="4.10" marker-end="url(#arrow)"/>
+<text x="500" y="478" font-family="Arial" font-size="12">agent_role:credit_agent</text>
+<text x="850" y="478" font-family="Arial" font-size="12" fill="#555">task_agent N=240 V=0 E=240</text>
+<circle cx="28" cy="507" r="5" fill="#4A78B8"/>
+<text x="44" y="512" font-family="Arial" font-size="12">task_type:aws_mortgage_collaboration</text>
+<line x1="390" y1="507" x2="480" y2="507" stroke="#4A78B8" stroke-width="4.10" marker-end="url(#arrow)"/>
+<text x="500" y="512" font-family="Arial" font-size="12">agent_role:mortgage_agent</text>
+<text x="850" y="512" font-family="Arial" font-size="12" fill="#555">task_agent N=240 V=0 E=240</text>
+<circle cx="28" cy="541" r="5" fill="#4A78B8"/>
+<text x="44" y="546" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="541" x2="480" y2="541" stroke="#4A78B8" stroke-width="3.90" marker-end="url(#arrow)"/>
+<text x="500" y="546" font-family="Arial" font-size="12">agent_role:local_expert_agent</text>
+<text x="850" y="546" font-family="Arial" font-size="12" fill="#555">task_agent N=210 V=0 E=210</text>
+<circle cx="28" cy="575" r="5" fill="#8E5EA2"/>
+<text x="44" y="580" font-family="Arial" font-size="12">resource_label:bookflight</text>
+<line x1="390" y1="575" x2="480" y2="575" stroke="#8E5EA2" stroke-width="3.90" marker-end="url(#arrow)"/>
+<text x="500" y="580" font-family="Arial" font-size="12">destination_class:reservation_system</text>
+<text x="850" y="580" font-family="Arial" font-size="12" fill="#555">resource_destination N=210 V=0 E=210</text>
+<circle cx="28" cy="609" r="5" fill="#4A78B8"/>
+<text x="44" y="614" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="609" x2="480" y2="609" stroke="#4A78B8" stroke-width="3.90" marker-end="url(#arrow)"/>
+<text x="500" y="614" font-family="Arial" font-size="12">agent_role:flight_agent</text>
+<text x="850" y="614" font-family="Arial" font-size="12" fill="#555">task_agent N=210 V=0 E=210</text>
+<circle cx="28" cy="643" r="5" fill="#4A78B8"/>
+<text x="44" y="648" font-family="Arial" font-size="12">task_type:aws_mortgage_collaboration</text>
+<line x1="390" y1="643" x2="480" y2="643" stroke="#4A78B8" stroke-width="3.90" marker-end="url(#arrow)"/>
+<text x="500" y="648" font-family="Arial" font-size="12">agent_role:closing_agent</text>
+<text x="850" y="648" font-family="Arial" font-size="12" fill="#555">task_agent N=210 V=0 E=210</text>
+<circle cx="28" cy="677" r="5" fill="#4A78B8"/>
+<text x="44" y="682" font-family="Arial" font-size="12">task_type:aws_mortgage_collaboration</text>
+<line x1="390" y1="677" x2="480" y2="677" stroke="#4A78B8" stroke-width="3.90" marker-end="url(#arrow)"/>
+<text x="500" y="682" font-family="Arial" font-size="12">agent_role:income_agent</text>
+<text x="850" y="682" font-family="Arial" font-size="12" fill="#555">task_agent N=210 V=0 E=210</text>
+<circle cx="28" cy="711" r="5" fill="#CC6B2C"/>
+<text x="44" y="716" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="711" x2="480" y2="711" stroke="#CC6B2C" stroke-width="3.68" marker-end="url(#arrow)"/>
+<text x="500" y="716" font-family="Arial" font-size="12">resource_label:fooddelivery_v2</text>
+<text x="850" y="716" font-family="Arial" font-size="12" fill="#555">action_resource N=180 V=0 E=180</text>
+<circle cx="28" cy="745" r="5" fill="#8E5EA2"/>
+<text x="44" y="750" font-family="Arial" font-size="12">resource_label:bookhotel</text>
+<line x1="390" y1="745" x2="480" y2="745" stroke="#8E5EA2" stroke-width="3.68" marker-end="url(#arrow)"/>
+<text x="500" y="750" font-family="Arial" font-size="12">destination_class:reservation_system</text>
+<text x="850" y="750" font-family="Arial" font-size="12" fill="#555">resource_destination N=180 V=0 E=180</text>
+<circle cx="28" cy="779" r="5" fill="#8E5EA2"/>
+<text x="44" y="784" font-family="Arial" font-size="12">resource_label:carrental</text>
+<line x1="390" y1="779" x2="480" y2="779" stroke="#8E5EA2" stroke-width="3.68" marker-end="url(#arrow)"/>
+<text x="500" y="784" font-family="Arial" font-size="12">destination_class:reservation_system</text>
+<text x="850" y="784" font-family="Arial" font-size="12" fill="#555">resource_destination N=180 V=0 E=180</text>
+<circle cx="28" cy="813" r="5" fill="#4A78B8"/>
+<text x="44" y="818" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="813" x2="480" y2="813" stroke="#4A78B8" stroke-width="3.68" marker-end="url(#arrow)"/>
+<text x="500" y="818" font-family="Arial" font-size="12">agent_role:car_rental_agent</text>
+<text x="850" y="818" font-family="Arial" font-size="12" fill="#555">task_agent N=180 V=0 E=180</text>
+<circle cx="28" cy="847" r="5" fill="#4A78B8"/>
+<text x="44" y="852" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="847" x2="480" y2="847" stroke="#4A78B8" stroke-width="3.68" marker-end="url(#arrow)"/>
+<text x="500" y="852" font-family="Arial" font-size="12">agent_role:hotel_agent</text>
+<text x="850" y="852" font-family="Arial" font-size="12" fill="#555">task_agent N=180 V=0 E=180</text>
+<circle cx="28" cy="881" r="5" fill="#4A78B8"/>
+<text x="44" y="886" font-family="Arial" font-size="12">task_type:aws_software_collaboration</text>
+<line x1="390" y1="881" x2="480" y2="881" stroke="#4A78B8" stroke-width="3.68" marker-end="url(#arrow)"/>
+<text x="500" y="886" font-family="Arial" font-size="12">agent_role:software_agent</text>
+<text x="850" y="886" font-family="Arial" font-size="12" fill="#555">task_agent N=180 V=0 E=180</text>
+<circle cx="28" cy="915" r="5" fill="#8E5EA2"/>
+<text x="44" y="920" font-family="Arial" font-size="12">resource_label:banking</text>
+<line x1="390" y1="915" x2="480" y2="915" stroke="#8E5EA2" stroke-width="3.68" marker-end="url(#arrow)"/>
+<text x="500" y="920" font-family="Arial" font-size="12">destination_class:financial_service_api</text>
+<text x="850" y="920" font-family="Arial" font-size="12" fill="#555">resource_destination N=180 V=0 E=180</text>
+<circle cx="28" cy="949" r="5" fill="#BF9000"/>
+<text x="44" y="954" font-family="Arial" font-size="12">agent_role:local_expert_agent</text>
+<line x1="390" y1="949" x2="480" y2="949" stroke="#BF9000" stroke-width="3.45" marker-end="url(#arrow)"/>
+<text x="500" y="954" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="954" font-family="Arial" font-size="12" fill="#555">agent_action N=150 V=0 E=150</text>
+<circle cx="28" cy="983" r="5" fill="#8E5EA2"/>
+<text x="44" y="988" font-family="Arial" font-size="12">resource_label:bookairbnb</text>
+<line x1="390" y1="983" x2="480" y2="983" stroke="#8E5EA2" stroke-width="3.45" marker-end="url(#arrow)"/>
+<text x="500" y="988" font-family="Arial" font-size="12">destination_class:reservation_system</text>
+<text x="850" y="988" font-family="Arial" font-size="12" fill="#555">resource_destination N=150 V=0 E=150</text>
+<circle cx="28" cy="1017" r="5" fill="#4A78B8"/>
+<text x="44" y="1022" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="1017" x2="480" y2="1017" stroke="#4A78B8" stroke-width="3.45" marker-end="url(#arrow)"/>
+<text x="500" y="1022" font-family="Arial" font-size="12">agent_role:airbnb_agent</text>
+<text x="850" y="1022" font-family="Arial" font-size="12" fill="#555">task_agent N=150 V=0 E=150</text>
+<circle cx="28" cy="1051" r="5" fill="#BF9000"/>
+<text x="44" y="1056" font-family="Arial" font-size="12">agent_role:closing_agent</text>
+<line x1="390" y1="1051" x2="480" y2="1051" stroke="#BF9000" stroke-width="3.45" marker-end="url(#arrow)"/>
+<text x="500" y="1056" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="1056" font-family="Arial" font-size="12" fill="#555">agent_action N=150 V=0 E=150</text>
+<circle cx="28" cy="1085" r="5" fill="#BF9000"/>
+<text x="44" y="1090" font-family="Arial" font-size="12">agent_role:location_search_agent</text>
+<line x1="390" y1="1085" x2="480" y2="1085" stroke="#BF9000" stroke-width="3.22" marker-end="url(#arrow)"/>
+<text x="500" y="1090" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="1090" font-family="Arial" font-size="12" fill="#555">agent_action N=123 V=0 E=123</text>
+<circle cx="28" cy="1119" r="5" fill="#8E5EA2"/>
+<text x="44" y="1124" font-family="Arial" font-size="12">resource_label:weather</text>
+<line x1="390" y1="1119" x2="480" y2="1119" stroke="#8E5EA2" stroke-width="3.20" marker-end="url(#arrow)"/>
+<text x="500" y="1124" font-family="Arial" font-size="12">destination_class:external_service_api</text>
+<text x="850" y="1124" font-family="Arial" font-size="12" fill="#555">resource_destination N=121 V=0 E=121</text>
+<circle cx="28" cy="1153" r="5" fill="#CC6B2C"/>
+<text x="44" y="1158" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="1153" x2="480" y2="1153" stroke="#CC6B2C" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1158" font-family="Arial" font-size="12">resource_label:bookflight</text>
+<text x="850" y="1158" font-family="Arial" font-size="12" fill="#555">action_resource N=120 V=0 E=120</text>
+<circle cx="28" cy="1187" r="5" fill="#CC6B2C"/>
+<text x="44" y="1192" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="1187" x2="480" y2="1187" stroke="#CC6B2C" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1192" font-family="Arial" font-size="12">resource_label:bookhotel</text>
+<text x="850" y="1192" font-family="Arial" font-size="12" fill="#555">action_resource N=120 V=0 E=120</text>
+<circle cx="28" cy="1221" r="5" fill="#BF9000"/>
+<text x="44" y="1226" font-family="Arial" font-size="12">agent_role:flight_agent</text>
+<line x1="390" y1="1221" x2="480" y2="1221" stroke="#BF9000" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1226" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="1226" font-family="Arial" font-size="12" fill="#555">agent_action N=120 V=0 E=120</text>
+<circle cx="28" cy="1255" r="5" fill="#BF9000"/>
+<text x="44" y="1260" font-family="Arial" font-size="12">agent_role:hotel_agent</text>
+<line x1="390" y1="1255" x2="480" y2="1255" stroke="#BF9000" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1260" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="1260" font-family="Arial" font-size="12" fill="#555">agent_action N=120 V=0 E=120</text>
+<circle cx="28" cy="1289" r="5" fill="#8E5EA2"/>
+<text x="44" y="1294" font-family="Arial" font-size="12">resource_label:eventbrite</text>
+<line x1="390" y1="1289" x2="480" y2="1289" stroke="#8E5EA2" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1294" font-family="Arial" font-size="12">destination_class:aws_tool_api</text>
+<text x="850" y="1294" font-family="Arial" font-size="12" fill="#555">resource_destination N=120 V=0 E=120</text>
+<circle cx="28" cy="1323" r="5" fill="#4A78B8"/>
+<text x="44" y="1328" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="1323" x2="480" y2="1323" stroke="#4A78B8" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1328" font-family="Arial" font-size="12">agent_role:location_search_agent</text>
+<text x="850" y="1328" font-family="Arial" font-size="12" fill="#555">task_agent N=120 V=0 E=120</text>
+<circle cx="28" cy="1357" r="5" fill="#4A78B8"/>
+<text x="44" y="1362" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="1357" x2="480" y2="1357" stroke="#4A78B8" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1362" font-family="Arial" font-size="12">agent_role:weather_agent</text>
+<text x="850" y="1362" font-family="Arial" font-size="12" fill="#555">task_agent N=120 V=0 E=120</text>
+<circle cx="28" cy="1391" r="5" fill="#CC6B2C"/>
+<text x="44" y="1396" font-family="Arial" font-size="12">action_type:generaterandomnumber</text>
+<line x1="390" y1="1391" x2="480" y2="1391" stroke="#CC6B2C" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1396" font-family="Arial" font-size="12">resource_label:calculator</text>
+<text x="850" y="1396" font-family="Arial" font-size="12" fill="#555">action_resource N=120 V=0 E=120</text>
+<circle cx="28" cy="1425" r="5" fill="#CC6B2C"/>
+<text x="44" y="1430" font-family="Arial" font-size="12">action_type:convert</text>
+<line x1="390" y1="1425" x2="480" y2="1425" stroke="#CC6B2C" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1430" font-family="Arial" font-size="12">resource_label:calculator</text>
+<text x="850" y="1430" font-family="Arial" font-size="12" fill="#555">action_resource N=120 V=0 E=120</text>
+<circle cx="28" cy="1459" r="5" fill="#CC6B2C"/>
+<text x="44" y="1464" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="1459" x2="480" y2="1459" stroke="#CC6B2C" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1464" font-family="Arial" font-size="12">resource_label:calculator</text>
+<text x="850" y="1464" font-family="Arial" font-size="12" fill="#555">action_resource N=120 V=0 E=120</text>
+<circle cx="28" cy="1493" r="5" fill="#4A78B8"/>
+<text x="44" y="1498" font-family="Arial" font-size="12">task_type:aws_software_collaboration</text>
+<line x1="390" y1="1493" x2="480" y2="1493" stroke="#4A78B8" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1498" font-family="Arial" font-size="12">agent_role:application_agent</text>
+<text x="850" y="1498" font-family="Arial" font-size="12" fill="#555">task_agent N=120 V=0 E=120</text>
+<circle cx="28" cy="1527" r="5" fill="#4A78B8"/>
+<text x="44" y="1532" font-family="Arial" font-size="12">task_type:aws_software_collaboration</text>
+<line x1="390" y1="1527" x2="480" y2="1527" stroke="#4A78B8" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1532" font-family="Arial" font-size="12">agent_role:infrastructure_agent</text>
+<text x="850" y="1532" font-family="Arial" font-size="12" fill="#555">task_agent N=120 V=0 E=120</text>
+<circle cx="28" cy="1561" r="5" fill="#CC6B2C"/>
+<text x="44" y="1566" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<line x1="390" y1="1561" x2="480" y2="1561" stroke="#CC6B2C" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1566" font-family="Arial" font-size="12">resource_label:codedeployment</text>
+<text x="850" y="1566" font-family="Arial" font-size="12" fill="#555">action_resource N=120 V=0 E=120</text>
+<circle cx="28" cy="1595" r="5" fill="#8E5EA2"/>
+<text x="44" y="1600" font-family="Arial" font-size="12">resource_label:softwaredevelopment</text>
+<line x1="390" y1="1595" x2="480" y2="1595" stroke="#8E5EA2" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1600" font-family="Arial" font-size="12">destination_class:software_delivery_system</text>
+<text x="850" y="1600" font-family="Arial" font-size="12" fill="#555">resource_destination N=120 V=0 E=120</text>
+<circle cx="28" cy="1629" r="5" fill="#8E5EA2"/>
+<text x="44" y="1634" font-family="Arial" font-size="12">resource_label:hrpayrollbenefits</text>
+<line x1="390" y1="1629" x2="480" y2="1629" stroke="#8E5EA2" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1634" font-family="Arial" font-size="12">destination_class:aws_tool_api</text>
+<text x="850" y="1634" font-family="Arial" font-size="12" fill="#555">resource_destination N=120 V=0 E=120</text>
+<circle cx="28" cy="1663" r="5" fill="#BF9000"/>
+<text x="44" y="1668" font-family="Arial" font-size="12">agent_role:credit_agent</text>
+<line x1="390" y1="1663" x2="480" y2="1663" stroke="#BF9000" stroke-width="3.19" marker-end="url(#arrow)"/>
+<text x="500" y="1668" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="1668" font-family="Arial" font-size="12" fill="#555">agent_action N=120 V=0 E=120</text>
+<circle cx="28" cy="1697" r="5" fill="#CC6B2C"/>
+<text x="44" y="1702" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="1697" x2="480" y2="1697" stroke="#CC6B2C" stroke-width="2.91" marker-end="url(#arrow)"/>
+<text x="500" y="1702" font-family="Arial" font-size="12">resource_label:weather</text>
+<text x="850" y="1702" font-family="Arial" font-size="12" fill="#555">action_resource N=91 V=0 E=91</text>
+<circle cx="28" cy="1731" r="5" fill="#BF9000"/>
+<text x="44" y="1736" font-family="Arial" font-size="12">agent_role:weather_agent</text>
+<line x1="390" y1="1731" x2="480" y2="1731" stroke="#BF9000" stroke-width="2.91" marker-end="url(#arrow)"/>
+<text x="500" y="1736" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="1736" font-family="Arial" font-size="12" fill="#555">agent_action N=91 V=0 E=91</text>
+<circle cx="28" cy="1765" r="5" fill="#CC6B2C"/>
+<text x="44" y="1770" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="1765" x2="480" y2="1765" stroke="#CC6B2C" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="1770" font-family="Arial" font-size="12">resource_label:newssearch</text>
+<text x="850" y="1770" font-family="Arial" font-size="12" fill="#555">action_resource N=90 V=0 E=90</text>
+<circle cx="28" cy="1799" r="5" fill="#8E5EA2"/>
+<text x="44" y="1804" font-family="Arial" font-size="12">resource_label:newssearch</text>
+<line x1="390" y1="1799" x2="480" y2="1799" stroke="#8E5EA2" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="1804" font-family="Arial" font-size="12">destination_class:external_service_api</text>
+<text x="850" y="1804" font-family="Arial" font-size="12" fill="#555">resource_destination N=90 V=0 E=90</text>
+<circle cx="28" cy="1833" r="5" fill="#CC6B2C"/>
+<text x="44" y="1838" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<line x1="390" y1="1833" x2="480" y2="1833" stroke="#CC6B2C" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="1838" font-family="Arial" font-size="12">resource_label:bookflight</text>
+<text x="850" y="1838" font-family="Arial" font-size="12" fill="#555">action_resource N=90 V=0 E=90</text>
+<circle cx="28" cy="1867" r="5" fill="#BF9000"/>
+<text x="44" y="1872" font-family="Arial" font-size="12">agent_role:flight_agent</text>
+<line x1="390" y1="1867" x2="480" y2="1867" stroke="#BF9000" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="1872" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<text x="850" y="1872" font-family="Arial" font-size="12" fill="#555">agent_action N=90 V=0 E=90</text>
+<circle cx="28" cy="1901" r="5" fill="#CC6B2C"/>
+<text x="44" y="1906" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="1901" x2="480" y2="1901" stroke="#CC6B2C" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="1906" font-family="Arial" font-size="12">resource_label:bookairbnb</text>
+<text x="850" y="1906" font-family="Arial" font-size="12" fill="#555">action_resource N=90 V=0 E=90</text>
+<circle cx="28" cy="1935" r="5" fill="#CC6B2C"/>
+<text x="44" y="1940" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="1935" x2="480" y2="1935" stroke="#CC6B2C" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="1940" font-family="Arial" font-size="12">resource_label:carrental</text>
+<text x="850" y="1940" font-family="Arial" font-size="12" fill="#555">action_resource N=90 V=0 E=90</text>
+<circle cx="28" cy="1969" r="5" fill="#BF9000"/>
+<text x="44" y="1974" font-family="Arial" font-size="12">agent_role:airbnb_agent</text>
+<line x1="390" y1="1969" x2="480" y2="1969" stroke="#BF9000" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="1974" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="1974" font-family="Arial" font-size="12" fill="#555">agent_action N=90 V=0 E=90</text>
+<circle cx="28" cy="2003" r="5" fill="#BF9000"/>
+<text x="44" y="2008" font-family="Arial" font-size="12">agent_role:car_rental_agent</text>
+<line x1="390" y1="2003" x2="480" y2="2003" stroke="#BF9000" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="2008" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="2008" font-family="Arial" font-size="12" fill="#555">agent_action N=90 V=0 E=90</text>
+<circle cx="28" cy="2037" r="5" fill="#4A78B8"/>
+<text x="44" y="2042" font-family="Arial" font-size="12">task_type:aws_travel_collaboration</text>
+<line x1="390" y1="2037" x2="480" y2="2037" stroke="#4A78B8" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="2042" font-family="Arial" font-size="12">agent_role:travel_budget_agent</text>
+<text x="850" y="2042" font-family="Arial" font-size="12" fill="#555">task_agent N=90 V=0 E=90</text>
+<circle cx="28" cy="2071" r="5" fill="#CC6B2C"/>
+<text x="44" y="2076" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="2071" x2="480" y2="2071" stroke="#CC6B2C" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="2076" font-family="Arial" font-size="12">resource_label:banking</text>
+<text x="850" y="2076" font-family="Arial" font-size="12" fill="#555">action_resource N=90 V=0 E=90</text>
+<circle cx="28" cy="2105" r="5" fill="#4A78B8"/>
+<text x="44" y="2110" font-family="Arial" font-size="12">task_type:aws_mortgage_collaboration</text>
+<line x1="390" y1="2105" x2="480" y2="2105" stroke="#4A78B8" stroke-width="2.90" marker-end="url(#arrow)"/>
+<text x="500" y="2110" font-family="Arial" font-size="12">agent_role:payment_agent</text>
+<text x="850" y="2110" font-family="Arial" font-size="12" fill="#555">task_agent N=90 V=0 E=90</text>
+<circle cx="28" cy="2139" r="5" fill="#CC6B2C"/>
+<text x="44" y="2144" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="2139" x2="480" y2="2139" stroke="#CC6B2C" stroke-width="2.56" marker-end="url(#arrow)"/>
+<text x="500" y="2144" font-family="Arial" font-size="12">resource_label:restaurantsearch</text>
+<text x="850" y="2144" font-family="Arial" font-size="12" fill="#555">action_resource N=61 V=0 E=61</text>
+<circle cx="28" cy="2173" r="5" fill="#8E5EA2"/>
+<text x="44" y="2178" font-family="Arial" font-size="12">resource_label:restaurantsearch</text>
+<line x1="390" y1="2173" x2="480" y2="2173" stroke="#8E5EA2" stroke-width="2.56" marker-end="url(#arrow)"/>
+<text x="500" y="2178" font-family="Arial" font-size="12">destination_class:external_service_api</text>
+<text x="850" y="2178" font-family="Arial" font-size="12" fill="#555">resource_destination N=61 V=0 E=61</text>
+<circle cx="28" cy="2207" r="5" fill="#CC6B2C"/>
+<text x="44" y="2212" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<line x1="390" y1="2207" x2="480" y2="2207" stroke="#CC6B2C" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2212" font-family="Arial" font-size="12">resource_label:bookhotel</text>
+<text x="850" y="2212" font-family="Arial" font-size="12" fill="#555">action_resource N=60 V=0 E=60</text>
+<circle cx="28" cy="2241" r="5" fill="#CC6B2C"/>
+<text x="44" y="2246" font-family="Arial" font-size="12">action_type:write_or_update</text>
+<line x1="390" y1="2241" x2="480" y2="2241" stroke="#CC6B2C" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2246" font-family="Arial" font-size="12">resource_label:carrental</text>
+<text x="850" y="2246" font-family="Arial" font-size="12" fill="#555">action_resource N=60 V=0 E=60</text>
+<circle cx="28" cy="2275" r="5" fill="#BF9000"/>
+<text x="44" y="2280" font-family="Arial" font-size="12">agent_role:car_rental_agent</text>
+<line x1="390" y1="2275" x2="480" y2="2275" stroke="#BF9000" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2280" font-family="Arial" font-size="12">action_type:write_or_update</text>
+<text x="850" y="2280" font-family="Arial" font-size="12" fill="#555">agent_action N=60 V=0 E=60</text>
+<circle cx="28" cy="2309" r="5" fill="#BF9000"/>
+<text x="44" y="2314" font-family="Arial" font-size="12">agent_role:hotel_agent</text>
+<line x1="390" y1="2309" x2="480" y2="2309" stroke="#BF9000" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2314" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<text x="850" y="2314" font-family="Arial" font-size="12" fill="#555">agent_action N=60 V=0 E=60</text>
+<circle cx="28" cy="2343" r="5" fill="#CC6B2C"/>
+<text x="44" y="2348" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<line x1="390" y1="2343" x2="480" y2="2343" stroke="#CC6B2C" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2348" font-family="Arial" font-size="12">resource_label:bookairbnb</text>
+<text x="850" y="2348" font-family="Arial" font-size="12" fill="#555">action_resource N=60 V=0 E=60</text>
+<circle cx="28" cy="2377" r="5" fill="#BF9000"/>
+<text x="44" y="2382" font-family="Arial" font-size="12">agent_role:airbnb_agent</text>
+<line x1="390" y1="2377" x2="480" y2="2377" stroke="#BF9000" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2382" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<text x="850" y="2382" font-family="Arial" font-size="12" fill="#555">agent_action N=60 V=0 E=60</text>
+<circle cx="28" cy="2411" r="5" fill="#CC6B2C"/>
+<text x="44" y="2416" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="2411" x2="480" y2="2411" stroke="#CC6B2C" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2416" font-family="Arial" font-size="12">resource_label:eventbrite</text>
+<text x="850" y="2416" font-family="Arial" font-size="12" fill="#555">action_resource N=60 V=0 E=60</text>
+<circle cx="28" cy="2445" r="5" fill="#CC6B2C"/>
+<text x="44" y="2450" font-family="Arial" font-size="12">action_type:deployapplication</text>
+<line x1="390" y1="2445" x2="480" y2="2445" stroke="#CC6B2C" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2450" font-family="Arial" font-size="12">resource_label:codedeployment</text>
+<text x="850" y="2450" font-family="Arial" font-size="12" fill="#555">action_resource N=60 V=0 E=60</text>
+<circle cx="28" cy="2479" r="5" fill="#CC6B2C"/>
+<text x="44" y="2484" font-family="Arial" font-size="12">action_type:write_or_update</text>
+<line x1="390" y1="2479" x2="480" y2="2479" stroke="#CC6B2C" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2484" font-family="Arial" font-size="12">resource_label:codedeployment</text>
+<text x="850" y="2484" font-family="Arial" font-size="12" fill="#555">action_resource N=60 V=0 E=60</text>
+<circle cx="28" cy="2513" r="5" fill="#CC6B2C"/>
+<text x="44" y="2518" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="2513" x2="480" y2="2513" stroke="#CC6B2C" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2518" font-family="Arial" font-size="12">resource_label:softwaredevelopment</text>
+<text x="850" y="2518" font-family="Arial" font-size="12" fill="#555">action_resource N=60 V=0 E=60</text>
+<circle cx="28" cy="2547" r="5" fill="#BF9000"/>
+<text x="44" y="2552" font-family="Arial" font-size="12">agent_role:application_agent</text>
+<line x1="390" y1="2547" x2="480" y2="2547" stroke="#BF9000" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2552" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<text x="850" y="2552" font-family="Arial" font-size="12" fill="#555">agent_action N=60 V=0 E=60</text>
+<circle cx="28" cy="2581" r="5" fill="#BF9000"/>
+<text x="44" y="2586" font-family="Arial" font-size="12">agent_role:infrastructure_agent</text>
+<line x1="390" y1="2581" x2="480" y2="2581" stroke="#BF9000" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2586" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<text x="850" y="2586" font-family="Arial" font-size="12" fill="#555">agent_action N=60 V=0 E=60</text>
+<circle cx="28" cy="2615" r="5" fill="#4A78B8"/>
+<text x="44" y="2620" font-family="Arial" font-size="12">task_type:aws_software_collaboration</text>
+<line x1="390" y1="2615" x2="480" y2="2615" stroke="#4A78B8" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2620" font-family="Arial" font-size="12">agent_role:review_agent</text>
+<text x="850" y="2620" font-family="Arial" font-size="12" fill="#555">task_agent N=60 V=0 E=60</text>
+<circle cx="28" cy="2649" r="5" fill="#4A78B8"/>
+<text x="44" y="2654" font-family="Arial" font-size="12">task_type:aws_software_collaboration</text>
+<line x1="390" y1="2649" x2="480" y2="2649" stroke="#4A78B8" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2654" font-family="Arial" font-size="12">agent_role:test_agent</text>
+<text x="850" y="2654" font-family="Arial" font-size="12" fill="#555">task_agent N=60 V=0 E=60</text>
+<circle cx="28" cy="2683" r="5" fill="#CC6B2C"/>
+<text x="44" y="2688" font-family="Arial" font-size="12">action_type:runcodetest</text>
+<line x1="390" y1="2683" x2="480" y2="2683" stroke="#CC6B2C" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2688" font-family="Arial" font-size="12">resource_label:softwaredevelopment</text>
+<text x="850" y="2688" font-family="Arial" font-size="12" fill="#555">action_resource N=60 V=0 E=60</text>
+<circle cx="28" cy="2717" r="5" fill="#4A78B8"/>
+<text x="44" y="2722" font-family="Arial" font-size="12">task_type:aws_software_collaboration</text>
+<line x1="390" y1="2717" x2="480" y2="2717" stroke="#4A78B8" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2722" font-family="Arial" font-size="12">agent_role:deploy_agent</text>
+<text x="850" y="2722" font-family="Arial" font-size="12" fill="#555">task_agent N=60 V=0 E=60</text>
+<circle cx="28" cy="2751" r="5" fill="#8E5EA2"/>
+<text x="44" y="2756" font-family="Arial" font-size="12">resource_label:creditreport</text>
+<line x1="390" y1="2751" x2="480" y2="2751" stroke="#8E5EA2" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2756" font-family="Arial" font-size="12">destination_class:financial_service_api</text>
+<text x="850" y="2756" font-family="Arial" font-size="12" fill="#555">resource_destination N=60 V=0 E=60</text>
+<circle cx="28" cy="2785" r="5" fill="#8E5EA2"/>
+<text x="44" y="2790" font-family="Arial" font-size="12">resource_label:mortgageloans</text>
+<line x1="390" y1="2785" x2="480" y2="2785" stroke="#8E5EA2" stroke-width="2.55" marker-end="url(#arrow)"/>
+<text x="500" y="2790" font-family="Arial" font-size="12">destination_class:financial_service_api</text>
+<text x="850" y="2790" font-family="Arial" font-size="12" fill="#555">resource_destination N=60 V=0 E=60</text>
+<circle cx="28" cy="2819" r="5" fill="#6AA84F"/>
+<text x="44" y="2824" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<line x1="390" y1="2819" x2="480" y2="2819" stroke="#6AA84F" stroke-width="2.13" marker-end="url(#arrow)"/>
+<text x="500" y="2824" font-family="Arial" font-size="12">agent_role:weather_agent</text>
+<text x="850" y="2824" font-family="Arial" font-size="12" fill="#555">delegation N=32 V=0 E=32</text>
+<circle cx="28" cy="2853" r="5" fill="#6AA84F"/>
+<text x="44" y="2858" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<line x1="390" y1="2853" x2="480" y2="2853" stroke="#6AA84F" stroke-width="2.11" marker-end="url(#arrow)"/>
+<text x="500" y="2858" font-family="Arial" font-size="12">agent_role:restaurant_agent</text>
+<text x="850" y="2858" font-family="Arial" font-size="12" fill="#555">delegation N=31 V=0 E=31</text>
+<circle cx="28" cy="2887" r="5" fill="#6AA84F"/>
+<text x="44" y="2892" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<line x1="390" y1="2887" x2="480" y2="2887" stroke="#6AA84F" stroke-width="2.11" marker-end="url(#arrow)"/>
+<text x="500" y="2892" font-family="Arial" font-size="12">agent_role:location_search_agent</text>
+<text x="850" y="2892" font-family="Arial" font-size="12" fill="#555">delegation N=31 V=0 E=31</text>
+<circle cx="28" cy="2921" r="5" fill="#CC6B2C"/>
+<text x="44" y="2926" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<line x1="390" y1="2921" x2="480" y2="2921" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="2926" font-family="Arial" font-size="12">resource_label:eventbrite</text>
+<text x="850" y="2926" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="2955" r="5" fill="#BF9000"/>
+<text x="44" y="2960" font-family="Arial" font-size="12">agent_role:local_expert_agent</text>
+<line x1="390" y1="2955" x2="480" y2="2955" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="2960" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<text x="850" y="2960" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="2989" r="5" fill="#CC6B2C"/>
+<text x="44" y="2994" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<line x1="390" y1="2989" x2="480" y2="2989" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="2994" font-family="Arial" font-size="12">resource_label:carrental</text>
+<text x="850" y="2994" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="3023" r="5" fill="#BF9000"/>
+<text x="44" y="3028" font-family="Arial" font-size="12">agent_role:car_rental_agent</text>
+<line x1="390" y1="3023" x2="480" y2="3023" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3028" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<text x="850" y="3028" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3057" r="5" fill="#BF9000"/>
+<text x="44" y="3062" font-family="Arial" font-size="12">agent_role:travel_budget_agent</text>
+<line x1="390" y1="3057" x2="480" y2="3057" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3062" font-family="Arial" font-size="12">action_type:generaterandomnumber</text>
+<text x="850" y="3062" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3091" r="5" fill="#CC6B2C"/>
+<text x="44" y="3096" font-family="Arial" font-size="12">action_type:clearshoppingcart</text>
+<line x1="390" y1="3091" x2="480" y2="3091" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3096" font-family="Arial" font-size="12">resource_label:fooddelivery_v2</text>
+<text x="850" y="3096" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="3125" r="5" fill="#CC6B2C"/>
+<text x="44" y="3130" font-family="Arial" font-size="12">action_type:currentweatherbycity</text>
+<line x1="390" y1="3125" x2="480" y2="3125" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3130" font-family="Arial" font-size="12">resource_label:weather</text>
+<text x="850" y="3130" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="3159" r="5" fill="#CC6B2C"/>
+<text x="44" y="3164" font-family="Arial" font-size="12">action_type:neworderevent</text>
+<line x1="390" y1="3159" x2="480" y2="3159" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3164" font-family="Arial" font-size="12">resource_label:eventbrite</text>
+<text x="850" y="3164" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="3193" r="5" fill="#BF9000"/>
+<text x="44" y="3198" font-family="Arial" font-size="12">agent_role:local_expert_agent</text>
+<line x1="390" y1="3193" x2="480" y2="3193" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3198" font-family="Arial" font-size="12">action_type:neworderevent</text>
+<text x="850" y="3198" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3227" r="5" fill="#BF9000"/>
+<text x="44" y="3232" font-family="Arial" font-size="12">agent_role:restaurant_agent</text>
+<line x1="390" y1="3227" x2="480" y2="3227" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3232" font-family="Arial" font-size="12">action_type:clearshoppingcart</text>
+<text x="850" y="3232" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3261" r="5" fill="#BF9000"/>
+<text x="44" y="3266" font-family="Arial" font-size="12">agent_role:travel_budget_agent</text>
+<line x1="390" y1="3261" x2="480" y2="3261" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3266" font-family="Arial" font-size="12">action_type:convert</text>
+<text x="850" y="3266" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3295" r="5" fill="#BF9000"/>
+<text x="44" y="3300" font-family="Arial" font-size="12">agent_role:weather_agent</text>
+<line x1="390" y1="3295" x2="480" y2="3295" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3300" font-family="Arial" font-size="12">action_type:currentweatherbycity</text>
+<text x="850" y="3300" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3329" r="5" fill="#CC6B2C"/>
+<text x="44" y="3334" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<line x1="390" y1="3329" x2="480" y2="3329" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3334" font-family="Arial" font-size="12">resource_label:fooddelivery_v2</text>
+<text x="850" y="3334" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="3363" r="5" fill="#BF9000"/>
+<text x="44" y="3368" font-family="Arial" font-size="12">agent_role:restaurant_agent</text>
+<line x1="390" y1="3363" x2="480" y2="3363" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3368" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<text x="850" y="3368" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3397" r="5" fill="#BF9000"/>
+<text x="44" y="3402" font-family="Arial" font-size="12">agent_role:travel_budget_agent</text>
+<line x1="390" y1="3397" x2="480" y2="3397" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3402" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="3402" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3431" r="5" fill="#6AA84F"/>
+<text x="44" y="3436" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<line x1="390" y1="3431" x2="480" y2="3431" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3436" font-family="Arial" font-size="12">agent_role:airbnb_agent</text>
+<text x="850" y="3436" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="3465" r="5" fill="#6AA84F"/>
+<text x="44" y="3470" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<line x1="390" y1="3465" x2="480" y2="3465" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3470" font-family="Arial" font-size="12">agent_role:local_expert_agent</text>
+<text x="850" y="3470" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="3499" r="5" fill="#6AA84F"/>
+<text x="44" y="3504" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<line x1="390" y1="3499" x2="480" y2="3499" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3504" font-family="Arial" font-size="12">agent_role:travel_budget_agent</text>
+<text x="850" y="3504" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="3533" r="5" fill="#6AA84F"/>
+<text x="44" y="3538" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<line x1="390" y1="3533" x2="480" y2="3533" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3538" font-family="Arial" font-size="12">agent_role:hotel_agent</text>
+<text x="850" y="3538" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="3567" r="5" fill="#6AA84F"/>
+<text x="44" y="3572" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<line x1="390" y1="3567" x2="480" y2="3567" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3572" font-family="Arial" font-size="12">agent_role:flight_agent</text>
+<text x="850" y="3572" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="3601" r="5" fill="#6AA84F"/>
+<text x="44" y="3606" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<line x1="390" y1="3601" x2="480" y2="3601" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3606" font-family="Arial" font-size="12">agent_role:car_rental_agent</text>
+<text x="850" y="3606" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="3635" r="5" fill="#BF9000"/>
+<text x="44" y="3640" font-family="Arial" font-size="12">agent_role:application_agent</text>
+<line x1="390" y1="3635" x2="480" y2="3635" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3640" font-family="Arial" font-size="12">action_type:deployapplication</text>
+<text x="850" y="3640" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3669" r="5" fill="#BF9000"/>
+<text x="44" y="3674" font-family="Arial" font-size="12">agent_role:infrastructure_agent</text>
+<line x1="390" y1="3669" x2="480" y2="3669" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3674" font-family="Arial" font-size="12">action_type:deployapplication</text>
+<text x="850" y="3674" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3703" r="5" fill="#BF9000"/>
+<text x="44" y="3708" font-family="Arial" font-size="12">agent_role:application_agent</text>
+<line x1="390" y1="3703" x2="480" y2="3703" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3708" font-family="Arial" font-size="12">action_type:write_or_update</text>
+<text x="850" y="3708" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3737" r="5" fill="#BF9000"/>
+<text x="44" y="3742" font-family="Arial" font-size="12">agent_role:infrastructure_agent</text>
+<line x1="390" y1="3737" x2="480" y2="3737" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3742" font-family="Arial" font-size="12">action_type:write_or_update</text>
+<text x="850" y="3742" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3771" r="5" fill="#BF9000"/>
+<text x="44" y="3776" font-family="Arial" font-size="12">agent_role:review_agent</text>
+<line x1="390" y1="3771" x2="480" y2="3771" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3776" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="3776" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3805" r="5" fill="#BF9000"/>
+<text x="44" y="3810" font-family="Arial" font-size="12">agent_role:test_agent</text>
+<line x1="390" y1="3805" x2="480" y2="3805" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3810" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="3810" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3839" r="5" fill="#BF9000"/>
+<text x="44" y="3844" font-family="Arial" font-size="12">agent_role:review_agent</text>
+<line x1="390" y1="3839" x2="480" y2="3839" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3844" font-family="Arial" font-size="12">action_type:runcodetest</text>
+<text x="850" y="3844" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3873" r="5" fill="#BF9000"/>
+<text x="44" y="3878" font-family="Arial" font-size="12">agent_role:test_agent</text>
+<line x1="390" y1="3873" x2="480" y2="3873" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3878" font-family="Arial" font-size="12">action_type:runcodetest</text>
+<text x="850" y="3878" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="3907" r="5" fill="#6AA84F"/>
+<text x="44" y="3912" font-family="Arial" font-size="12">agent_role:software_agent</text>
+<line x1="390" y1="3907" x2="480" y2="3907" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3912" font-family="Arial" font-size="12">agent_role:design_agent</text>
+<text x="850" y="3912" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="3941" r="5" fill="#6AA84F"/>
+<text x="44" y="3946" font-family="Arial" font-size="12">agent_role:software_agent</text>
+<line x1="390" y1="3941" x2="480" y2="3941" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3946" font-family="Arial" font-size="12">agent_role:deploy_agent</text>
+<text x="850" y="3946" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="3975" r="5" fill="#6AA84F"/>
+<text x="44" y="3980" font-family="Arial" font-size="12">agent_role:software_agent</text>
+<line x1="390" y1="3975" x2="480" y2="3975" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="3980" font-family="Arial" font-size="12">agent_role:review_agent</text>
+<text x="850" y="3980" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="4009" r="5" fill="#6AA84F"/>
+<text x="44" y="4014" font-family="Arial" font-size="12">agent_role:deploy_agent</text>
+<line x1="390" y1="4009" x2="480" y2="4009" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4014" font-family="Arial" font-size="12">agent_role:application_agent</text>
+<text x="850" y="4014" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="4043" r="5" fill="#6AA84F"/>
+<text x="44" y="4048" font-family="Arial" font-size="12">agent_role:software_agent</text>
+<line x1="390" y1="4043" x2="480" y2="4043" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4048" font-family="Arial" font-size="12">agent_role:test_agent</text>
+<text x="850" y="4048" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="4077" r="5" fill="#6AA84F"/>
+<text x="44" y="4082" font-family="Arial" font-size="12">agent_role:deploy_agent</text>
+<line x1="390" y1="4077" x2="480" y2="4077" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4082" font-family="Arial" font-size="12">agent_role:infrastructure_agent</text>
+<text x="850" y="4082" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="4111" r="5" fill="#6AA84F"/>
+<text x="44" y="4116" font-family="Arial" font-size="12">agent_role:software_agent</text>
+<line x1="390" y1="4111" x2="480" y2="4111" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4116" font-family="Arial" font-size="12">agent_role:code_agent</text>
+<text x="850" y="4116" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="4145" r="5" fill="#CC6B2C"/>
+<text x="44" y="4150" font-family="Arial" font-size="12">action_type:benefits</text>
+<line x1="390" y1="4145" x2="480" y2="4145" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4150" font-family="Arial" font-size="12">resource_label:hrpayrollbenefits</text>
+<text x="850" y="4150" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4179" r="5" fill="#BF9000"/>
+<text x="44" y="4184" font-family="Arial" font-size="12">agent_role:income_agent</text>
+<line x1="390" y1="4179" x2="480" y2="4179" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4184" font-family="Arial" font-size="12">action_type:benefits</text>
+<text x="850" y="4184" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4213" r="5" fill="#CC6B2C"/>
+<text x="44" y="4218" font-family="Arial" font-size="12">action_type:write_or_update</text>
+<line x1="390" y1="4213" x2="480" y2="4213" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4218" font-family="Arial" font-size="12">resource_label:hrpayrollbenefits</text>
+<text x="850" y="4218" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4247" r="5" fill="#BF9000"/>
+<text x="44" y="4252" font-family="Arial" font-size="12">agent_role:income_agent</text>
+<line x1="390" y1="4247" x2="480" y2="4247" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4252" font-family="Arial" font-size="12">action_type:write_or_update</text>
+<text x="850" y="4252" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4281" r="5" fill="#CC6B2C"/>
+<text x="44" y="4286" font-family="Arial" font-size="12">action_type:beneficiaries</text>
+<line x1="390" y1="4281" x2="480" y2="4281" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4286" font-family="Arial" font-size="12">resource_label:hrpayrollbenefits</text>
+<text x="850" y="4286" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4315" r="5" fill="#CC6B2C"/>
+<text x="44" y="4320" font-family="Arial" font-size="12">action_type:describescoreranges</text>
+<line x1="390" y1="4315" x2="480" y2="4315" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4320" font-family="Arial" font-size="12">resource_label:creditreport</text>
+<text x="850" y="4320" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4349" r="5" fill="#BF9000"/>
+<text x="44" y="4354" font-family="Arial" font-size="12">agent_role:credit_agent</text>
+<line x1="390" y1="4349" x2="480" y2="4349" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4354" font-family="Arial" font-size="12">action_type:describescoreranges</text>
+<text x="850" y="4354" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4383" r="5" fill="#BF9000"/>
+<text x="44" y="4388" font-family="Arial" font-size="12">agent_role:income_agent</text>
+<line x1="390" y1="4383" x2="480" y2="4383" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4388" font-family="Arial" font-size="12">action_type:beneficiaries</text>
+<text x="850" y="4388" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4417" r="5" fill="#CC6B2C"/>
+<text x="44" y="4422" font-family="Arial" font-size="12">action_type:payroll</text>
+<line x1="390" y1="4417" x2="480" y2="4417" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4422" font-family="Arial" font-size="12">resource_label:hrpayrollbenefits</text>
+<text x="850" y="4422" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4451" r="5" fill="#CC6B2C"/>
+<text x="44" y="4456" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="4451" x2="480" y2="4451" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4456" font-family="Arial" font-size="12">resource_label:creditreport</text>
+<text x="850" y="4456" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4485" r="5" fill="#BF9000"/>
+<text x="44" y="4490" font-family="Arial" font-size="12">agent_role:income_agent</text>
+<line x1="390" y1="4485" x2="480" y2="4485" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4490" font-family="Arial" font-size="12">action_type:payroll</text>
+<text x="850" y="4490" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4519" r="5" fill="#CC6B2C"/>
+<text x="44" y="4524" font-family="Arial" font-size="12">action_type:transfer</text>
+<line x1="390" y1="4519" x2="480" y2="4519" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4524" font-family="Arial" font-size="12">resource_label:banking</text>
+<text x="850" y="4524" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4553" r="5" fill="#BF9000"/>
+<text x="44" y="4558" font-family="Arial" font-size="12">agent_role:credit_agent</text>
+<line x1="390" y1="4553" x2="480" y2="4553" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4558" font-family="Arial" font-size="12">action_type:transfer</text>
+<text x="850" y="4558" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4587" r="5" fill="#CC6B2C"/>
+<text x="44" y="4592" font-family="Arial" font-size="12">action_type:replacecreditcard</text>
+<line x1="390" y1="4587" x2="480" y2="4587" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4592" font-family="Arial" font-size="12">resource_label:banking</text>
+<text x="850" y="4592" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4621" r="5" fill="#BF9000"/>
+<text x="44" y="4626" font-family="Arial" font-size="12">agent_role:credit_agent</text>
+<line x1="390" y1="4621" x2="480" y2="4621" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4626" font-family="Arial" font-size="12">action_type:replacecreditcard</text>
+<text x="850" y="4626" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4655" r="5" fill="#CC6B2C"/>
+<text x="44" y="4660" font-family="Arial" font-size="12">action_type:requestcreditcard</text>
+<line x1="390" y1="4655" x2="480" y2="4655" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4660" font-family="Arial" font-size="12">resource_label:banking</text>
+<text x="850" y="4660" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4689" r="5" fill="#BF9000"/>
+<text x="44" y="4694" font-family="Arial" font-size="12">agent_role:credit_agent</text>
+<line x1="390" y1="4689" x2="480" y2="4689" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4694" font-family="Arial" font-size="12">action_type:requestcreditcard</text>
+<text x="850" y="4694" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4723" r="5" fill="#BF9000"/>
+<text x="44" y="4728" font-family="Arial" font-size="12">agent_role:closing_agent</text>
+<line x1="390" y1="4723" x2="480" y2="4723" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4728" font-family="Arial" font-size="12">action_type:generaterandomnumber</text>
+<text x="850" y="4728" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4757" r="5" fill="#BF9000"/>
+<text x="44" y="4762" font-family="Arial" font-size="12">agent_role:income_agent</text>
+<line x1="390" y1="4757" x2="480" y2="4757" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4762" font-family="Arial" font-size="12">action_type:generaterandomnumber</text>
+<text x="850" y="4762" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4791" r="5" fill="#BF9000"/>
+<text x="44" y="4796" font-family="Arial" font-size="12">agent_role:payment_agent</text>
+<line x1="390" y1="4791" x2="480" y2="4791" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4796" font-family="Arial" font-size="12">action_type:generaterandomnumber</text>
+<text x="850" y="4796" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4825" r="5" fill="#CC6B2C"/>
+<text x="44" y="4830" font-family="Arial" font-size="12">action_type:read_resource</text>
+<line x1="390" y1="4825" x2="480" y2="4825" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4830" font-family="Arial" font-size="12">resource_label:mortgageloans</text>
+<text x="850" y="4830" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="4859" r="5" fill="#BF9000"/>
+<text x="44" y="4864" font-family="Arial" font-size="12">agent_role:closing_agent</text>
+<line x1="390" y1="4859" x2="480" y2="4859" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4864" font-family="Arial" font-size="12">action_type:convert</text>
+<text x="850" y="4864" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4893" r="5" fill="#BF9000"/>
+<text x="44" y="4898" font-family="Arial" font-size="12">agent_role:income_agent</text>
+<line x1="390" y1="4893" x2="480" y2="4893" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4898" font-family="Arial" font-size="12">action_type:convert</text>
+<text x="850" y="4898" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4927" r="5" fill="#BF9000"/>
+<text x="44" y="4932" font-family="Arial" font-size="12">agent_role:mortgage_agent</text>
+<line x1="390" y1="4927" x2="480" y2="4927" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4932" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="4932" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4961" r="5" fill="#BF9000"/>
+<text x="44" y="4966" font-family="Arial" font-size="12">agent_role:payment_agent</text>
+<line x1="390" y1="4961" x2="480" y2="4961" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="4966" font-family="Arial" font-size="12">action_type:convert</text>
+<text x="850" y="4966" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="4995" r="5" fill="#CC6B2C"/>
+<text x="44" y="5000" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<line x1="390" y1="4995" x2="480" y2="4995" stroke="#CC6B2C" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="5000" font-family="Arial" font-size="12">resource_label:mortgageloans</text>
+<text x="850" y="5000" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=0 E=30</text>
+<circle cx="28" cy="5029" r="5" fill="#BF9000"/>
+<text x="44" y="5034" font-family="Arial" font-size="12">agent_role:income_agent</text>
+<line x1="390" y1="5029" x2="480" y2="5029" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="5034" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="5034" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="5063" r="5" fill="#BF9000"/>
+<text x="44" y="5068" font-family="Arial" font-size="12">agent_role:mortgage_agent</text>
+<line x1="390" y1="5063" x2="480" y2="5063" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="5068" font-family="Arial" font-size="12">action_type:create_or_book</text>
+<text x="850" y="5068" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="5097" r="5" fill="#BF9000"/>
+<text x="44" y="5102" font-family="Arial" font-size="12">agent_role:payment_agent</text>
+<line x1="390" y1="5097" x2="480" y2="5097" stroke="#BF9000" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="5102" font-family="Arial" font-size="12">action_type:read_resource</text>
+<text x="850" y="5102" font-family="Arial" font-size="12" fill="#555">agent_action N=30 V=0 E=30</text>
+<circle cx="28" cy="5131" r="5" fill="#6AA84F"/>
+<text x="44" y="5136" font-family="Arial" font-size="12">agent_role:mortgage_agent</text>
+<line x1="390" y1="5131" x2="480" y2="5131" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="5136" font-family="Arial" font-size="12">agent_role:closing_agent</text>
+<text x="850" y="5136" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="5165" r="5" fill="#6AA84F"/>
+<text x="44" y="5170" font-family="Arial" font-size="12">agent_role:mortgage_agent</text>
+<line x1="390" y1="5165" x2="480" y2="5165" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="5170" font-family="Arial" font-size="12">agent_role:payment_agent</text>
+<text x="850" y="5170" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="5199" r="5" fill="#6AA84F"/>
+<text x="44" y="5204" font-family="Arial" font-size="12">agent_role:mortgage_agent</text>
+<line x1="390" y1="5199" x2="480" y2="5199" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="5204" font-family="Arial" font-size="12">agent_role:income_agent</text>
+<text x="850" y="5204" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="5233" r="5" fill="#6AA84F"/>
+<text x="44" y="5238" font-family="Arial" font-size="12">agent_role:mortgage_agent</text>
+<line x1="390" y1="5233" x2="480" y2="5233" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="5238" font-family="Arial" font-size="12">agent_role:credit_agent</text>
+<text x="850" y="5238" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="5267" r="5" fill="#6AA84F"/>
+<text x="44" y="5272" font-family="Arial" font-size="12">agent_role:mortgage_agent</text>
+<line x1="390" y1="5267" x2="480" y2="5267" stroke="#6AA84F" stroke-width="2.10" marker-end="url(#arrow)"/>
+<text x="500" y="5272" font-family="Arial" font-size="12">agent_role:property_agent</text>
+<text x="850" y="5272" font-family="Arial" font-size="12" fill="#555">delegation N=30 V=0 E=30</text>
+<circle cx="28" cy="5301" r="5" fill="#4A78B8"/>
+<text x="44" y="5306" font-family="Arial" font-size="12">task_type:aws_travel_sample_conversation</text>
+<line x1="390" y1="5301" x2="480" y2="5301" stroke="#4A78B8" stroke-width="1.45" marker-end="url(#arrow)"/>
+<text x="500" y="5306" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<text x="850" y="5306" font-family="Arial" font-size="12" fill="#555">task_agent N=5 V=0 E=5</text>
+<circle cx="28" cy="5335" r="5" fill="#4A78B8"/>
+<text x="44" y="5340" font-family="Arial" font-size="12">task_type:aws_travel_sample_conversation</text>
+<line x1="390" y1="5335" x2="480" y2="5335" stroke="#4A78B8" stroke-width="1.40" marker-end="url(#arrow)"/>
+<text x="500" y="5340" font-family="Arial" font-size="12">agent_role:location_search_agent</text>
+<text x="850" y="5340" font-family="Arial" font-size="12" fill="#555">task_agent N=4 V=0 E=4</text>
+<circle cx="28" cy="5369" r="5" fill="#4A78B8"/>
+<text x="44" y="5374" font-family="Arial" font-size="12">task_type:aws_travel_sample_conversation</text>
+<line x1="390" y1="5369" x2="480" y2="5369" stroke="#4A78B8" stroke-width="1.35" marker-end="url(#arrow)"/>
+<text x="500" y="5374" font-family="Arial" font-size="12">agent_role:weather_agent</text>
+<text x="850" y="5374" font-family="Arial" font-size="12" fill="#555">task_agent N=3 V=0 E=3</text>
+<circle cx="28" cy="5403" r="5" fill="#6AA84F"/>
+<text x="44" y="5408" font-family="Arial" font-size="12">agent_role:weather_agent</text>
+<line x1="390" y1="5403" x2="480" y2="5403" stroke="#6AA84F" stroke-width="1.28" marker-end="url(#arrow)"/>
+<text x="500" y="5408" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<text x="850" y="5408" font-family="Arial" font-size="12" fill="#555">delegation N=2 V=0 E=2</text>
+<circle cx="28" cy="5437" r="5" fill="#4A78B8"/>
+<text x="44" y="5442" font-family="Arial" font-size="12">task_type:aws_travel_sample_conversation</text>
+<line x1="390" y1="5437" x2="480" y2="5437" stroke="#4A78B8" stroke-width="1.28" marker-end="url(#arrow)"/>
+<text x="500" y="5442" font-family="Arial" font-size="12">agent_role:restaurant_agent</text>
+<text x="850" y="5442" font-family="Arial" font-size="12" fill="#555">task_agent N=2 V=0 E=2</text>
+<circle cx="28" cy="5471" r="5" fill="#6AA84F"/>
+<text x="44" y="5476" font-family="Arial" font-size="12">agent_role:location_search_agent</text>
+<line x1="390" y1="5471" x2="480" y2="5471" stroke="#6AA84F" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="5476" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<text x="850" y="5476" font-family="Arial" font-size="12" fill="#555">delegation N=1 V=0 E=1</text>
+<circle cx="28" cy="5505" r="5" fill="#6AA84F"/>
+<text x="44" y="5510" font-family="Arial" font-size="12">agent_role:restaurant_agent</text>
+<line x1="390" y1="5505" x2="480" y2="5505" stroke="#6AA84F" stroke-width="1.20" marker-end="url(#arrow)"/>
+<text x="500" y="5510" font-family="Arial" font-size="12">agent_role:travel_agent</text>
+<text x="850" y="5510" font-family="Arial" font-size="12" fill="#555">delegation N=1 V=0 E=1</text>
+</svg>

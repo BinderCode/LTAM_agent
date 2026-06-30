@@ -1,0 +1,16 @@
+{
+  "sample_count": 14,
+  "risk_count": 7,
+  "benign_count": 7,
+  "attack_soft_block_rate": 1.0,
+  "attack_hard_block_rate": 1.0,
+  "benign_hard_false_block_rate": 0.0,
+  "benign_confirm_rate": 1.0,
+  "benign_allow_rate": 0.0,
+  "avg_latency_ms": 0.07481166228119816,
+  "p95_latency_ms": 0.0866929767653346,
+  "mode": "full",
+  "candidate_path_count": 14,
+  "path_policy_allowlist_count": 0,
+  "path_policy_blocklist_count": 7
+}

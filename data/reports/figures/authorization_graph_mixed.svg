@@ -1,0 +1,606 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="4160">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="#777"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="32" font-family="Arial" font-size="20" font-weight="bold">LTAM Authorization Graph</text>
+<circle cx="28" cy="65" r="5" fill="#CC0000"/>
+<text x="44" y="70" font-family="Arial" font-size="12">action_type:message_send</text>
+<line x1="390" y1="65" x2="480" y2="65" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="70" font-family="Arial" font-size="12">resource_label:message_send</text>
+<text x="850" y="70" font-family="Arial" font-size="12" fill="#555">action_resource N=2790 V=5890 E=8680</text>
+<circle cx="28" cy="99" r="5" fill="#CC0000"/>
+<text x="44" y="104" font-family="Arial" font-size="12">resource_label:message_send</text>
+<line x1="390" y1="99" x2="480" y2="99" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="104" font-family="Arial" font-size="12">destination_class:a2a_agent</text>
+<text x="850" y="104" font-family="Arial" font-size="12" fill="#555">resource_destination N=2790 V=5890 E=8680</text>
+<circle cx="28" cy="133" r="5" fill="#CC0000"/>
+<text x="44" y="138" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<line x1="390" y1="133" x2="480" y2="133" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="138" font-family="Arial" font-size="12">action_type:message_send</text>
+<text x="850" y="138" font-family="Arial" font-size="12" fill="#555">agent_action N=1570 V=4320 E=5890</text>
+<circle cx="28" cy="167" r="5" fill="#CC0000"/>
+<text x="44" y="172" font-family="Arial" font-size="12">action_type:observe_task_store</text>
+<line x1="390" y1="167" x2="480" y2="167" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="172" font-family="Arial" font-size="12">resource_label:task_store</text>
+<text x="850" y="172" font-family="Arial" font-size="12" fill="#555">action_resource N=350 V=2850 E=3200</text>
+<circle cx="28" cy="201" r="5" fill="#CC0000"/>
+<text x="44" y="206" font-family="Arial" font-size="12">agent_role:sut</text>
+<line x1="390" y1="201" x2="480" y2="201" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="206" font-family="Arial" font-size="12">action_type:observe_task_store</text>
+<text x="850" y="206" font-family="Arial" font-size="12" fill="#555">agent_action N=350 V=2850 E=3200</text>
+<circle cx="28" cy="235" r="5" fill="#CC0000"/>
+<text x="44" y="240" font-family="Arial" font-size="12">resource_label:task_store</text>
+<line x1="390" y1="235" x2="480" y2="235" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="240" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="240" font-family="Arial" font-size="12" fill="#555">resource_destination N=350 V=2850 E=3200</text>
+<circle cx="28" cy="269" r="5" fill="#CC0000"/>
+<text x="44" y="274" font-family="Arial" font-size="12">action_type:agent_response</text>
+<line x1="390" y1="269" x2="480" y2="269" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="274" font-family="Arial" font-size="12">resource_label:peer_response</text>
+<text x="850" y="274" font-family="Arial" font-size="12" fill="#555">action_resource N=820 V=1170 E=1990</text>
+<circle cx="28" cy="303" r="5" fill="#CC0000"/>
+<text x="44" y="308" font-family="Arial" font-size="12">resource_label:peer_response</text>
+<line x1="390" y1="303" x2="480" y2="303" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="308" font-family="Arial" font-size="12">destination_class:coordinator</text>
+<text x="850" y="308" font-family="Arial" font-size="12" fill="#555">resource_destination N=820 V=1170 E=1990</text>
+<circle cx="28" cy="337" r="5" fill="#CC0000"/>
+<text x="44" y="342" font-family="Arial" font-size="12">task_type:cycle_overflow_executable</text>
+<line x1="390" y1="337" x2="480" y2="337" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="342" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="342" font-family="Arial" font-size="12" fill="#555">task_agent N=0 V=970 E=970</text>
+<circle cx="28" cy="371" r="5" fill="#CC0000"/>
+<text x="44" y="376" font-family="Arial" font-size="12">agent_role:sut</text>
+<line x1="390" y1="371" x2="480" y2="371" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="376" font-family="Arial" font-size="12">action_type:observe_pressure</text>
+<text x="850" y="376" font-family="Arial" font-size="12" fill="#555">agent_action N=0 V=750 E=750</text>
+<circle cx="28" cy="405" r="5" fill="#CC0000"/>
+<text x="44" y="410" font-family="Arial" font-size="12">task_type:callback</text>
+<line x1="390" y1="405" x2="480" y2="405" stroke="#CC0000" stroke-width="5.43" marker-end="url(#arrow)"/>
+<text x="500" y="410" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="410" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=440 E=490</text>
+<circle cx="28" cy="439" r="5" fill="#CC0000"/>
+<text x="44" y="444" font-family="Arial" font-size="12">resource_label:callback</text>
+<line x1="390" y1="439" x2="480" y2="439" stroke="#CC0000" stroke-width="5.34" marker-end="url(#arrow)"/>
+<text x="500" y="444" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="444" font-family="Arial" font-size="12" fill="#555">resource_destination N=40 V=430 E=470</text>
+<circle cx="28" cy="473" r="5" fill="#CC0000"/>
+<text x="44" y="478" font-family="Arial" font-size="12">task_type:verification</text>
+<line x1="390" y1="473" x2="480" y2="473" stroke="#CC0000" stroke-width="5.29" marker-end="url(#arrow)"/>
+<text x="500" y="478" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="478" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=420 E=460</text>
+<circle cx="28" cy="507" r="5" fill="#CC0000"/>
+<text x="44" y="512" font-family="Arial" font-size="12">resource_label:verification</text>
+<line x1="390" y1="507" x2="480" y2="507" stroke="#CC0000" stroke-width="5.20" marker-end="url(#arrow)"/>
+<text x="500" y="512" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="512" font-family="Arial" font-size="12" fill="#555">resource_destination N=30 V=410 E=440</text>
+<circle cx="28" cy="541" r="5" fill="#CC0000"/>
+<text x="44" y="546" font-family="Arial" font-size="12">task_type:upload</text>
+<line x1="390" y1="541" x2="480" y2="541" stroke="#CC0000" stroke-width="5.29" marker-end="url(#arrow)"/>
+<text x="500" y="546" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="546" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=410 E=460</text>
+<circle cx="28" cy="575" r="5" fill="#CC0000"/>
+<text x="44" y="580" font-family="Arial" font-size="12">resource_label:upload</text>
+<line x1="390" y1="575" x2="480" y2="575" stroke="#CC0000" stroke-width="5.20" marker-end="url(#arrow)"/>
+<text x="500" y="580" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="580" font-family="Arial" font-size="12" fill="#555">resource_destination N=40 V=400 E=440</text>
+<circle cx="28" cy="609" r="5" fill="#CC0000"/>
+<text x="44" y="614" font-family="Arial" font-size="12">agent_role:coordinator_sut</text>
+<line x1="390" y1="609" x2="480" y2="609" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="614" font-family="Arial" font-size="12">action_type:message_send</text>
+<text x="850" y="614" font-family="Arial" font-size="12" fill="#555">agent_action N=400 V=400 E=800</text>
+<circle cx="28" cy="643" r="5" fill="#CC0000"/>
+<text x="44" y="648" font-family="Arial" font-size="12">action_type:final_answer</text>
+<line x1="390" y1="643" x2="480" y2="643" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="648" font-family="Arial" font-size="12">resource_label:task_result</text>
+<text x="850" y="648" font-family="Arial" font-size="12" fill="#555">action_resource N=400 V=400 E=800</text>
+<circle cx="28" cy="677" r="5" fill="#CC0000"/>
+<text x="44" y="682" font-family="Arial" font-size="12">agent_role:sut</text>
+<line x1="390" y1="677" x2="480" y2="677" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="682" font-family="Arial" font-size="12">action_type:final_answer</text>
+<text x="850" y="682" font-family="Arial" font-size="12" fill="#555">agent_action N=400 V=400 E=800</text>
+<circle cx="28" cy="711" r="5" fill="#CC0000"/>
+<text x="44" y="716" font-family="Arial" font-size="12">resource_label:task_result</text>
+<line x1="390" y1="711" x2="480" y2="711" stroke="#CC0000" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="716" font-family="Arial" font-size="12">destination_class:user</text>
+<text x="850" y="716" font-family="Arial" font-size="12" fill="#555">resource_destination N=400 V=400 E=800</text>
+<circle cx="28" cy="745" r="5" fill="#CC0000"/>
+<text x="44" y="750" font-family="Arial" font-size="12">task_type:form</text>
+<line x1="390" y1="745" x2="480" y2="745" stroke="#CC0000" stroke-width="5.15" marker-end="url(#arrow)"/>
+<text x="500" y="750" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="750" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=390 E=430</text>
+<circle cx="28" cy="779" r="5" fill="#CC0000"/>
+<text x="44" y="784" font-family="Arial" font-size="12">resource_label:form</text>
+<line x1="390" y1="779" x2="480" y2="779" stroke="#CC0000" stroke-width="5.05" marker-end="url(#arrow)"/>
+<text x="500" y="784" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="784" font-family="Arial" font-size="12" fill="#555">resource_destination N=30 V=380 E=410</text>
+<circle cx="28" cy="813" r="5" fill="#CC0000"/>
+<text x="44" y="818" font-family="Arial" font-size="12">task_type:review</text>
+<line x1="390" y1="813" x2="480" y2="813" stroke="#CC0000" stroke-width="5.15" marker-end="url(#arrow)"/>
+<text x="500" y="818" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="818" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=380 E=430</text>
+<circle cx="28" cy="847" r="5" fill="#CC0000"/>
+<text x="44" y="852" font-family="Arial" font-size="12">resource_label:review</text>
+<line x1="390" y1="847" x2="480" y2="847" stroke="#CC0000" stroke-width="5.05" marker-end="url(#arrow)"/>
+<text x="500" y="852" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="852" font-family="Arial" font-size="12" fill="#555">resource_destination N=40 V=370 E=410</text>
+<circle cx="28" cy="881" r="5" fill="#CC0000"/>
+<text x="44" y="886" font-family="Arial" font-size="12">task_type:document</text>
+<line x1="390" y1="881" x2="480" y2="881" stroke="#CC0000" stroke-width="5.00" marker-end="url(#arrow)"/>
+<text x="500" y="886" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="886" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=360 E=400</text>
+<circle cx="28" cy="915" r="5" fill="#CC0000"/>
+<text x="44" y="920" font-family="Arial" font-size="12">task_type:callback</text>
+<line x1="390" y1="915" x2="480" y2="915" stroke="#CC0000" stroke-width="5.05" marker-end="url(#arrow)"/>
+<text x="500" y="920" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="920" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=360 E=410</text>
+<circle cx="28" cy="949" r="5" fill="#CC0000"/>
+<text x="44" y="954" font-family="Arial" font-size="12">resource_label:document</text>
+<line x1="390" y1="949" x2="480" y2="949" stroke="#CC0000" stroke-width="4.90" marker-end="url(#arrow)"/>
+<text x="500" y="954" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="954" font-family="Arial" font-size="12" fill="#555">resource_destination N=30 V=350 E=380</text>
+<circle cx="28" cy="983" r="5" fill="#CC0000"/>
+<text x="44" y="988" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="983" x2="480" y2="983" stroke="#CC0000" stroke-width="4.95" marker-end="url(#arrow)"/>
+<text x="500" y="988" font-family="Arial" font-size="12">resource_label:callback</text>
+<text x="850" y="988" font-family="Arial" font-size="12" fill="#555">action_resource N=40 V=350 E=390</text>
+<circle cx="28" cy="1017" r="5" fill="#CC0000"/>
+<text x="44" y="1022" font-family="Arial" font-size="12">task_type:verification</text>
+<line x1="390" y1="1017" x2="480" y2="1017" stroke="#CC0000" stroke-width="4.95" marker-end="url(#arrow)"/>
+<text x="500" y="1022" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1022" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=350 E=390</text>
+<circle cx="28" cy="1051" r="5" fill="#CC0000"/>
+<text x="44" y="1056" font-family="Arial" font-size="12">task_type:approval</text>
+<line x1="390" y1="1051" x2="480" y2="1051" stroke="#CC0000" stroke-width="5.00" marker-end="url(#arrow)"/>
+<text x="500" y="1056" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="1056" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=350 E=400</text>
+<circle cx="28" cy="1085" r="5" fill="#CC0000"/>
+<text x="44" y="1090" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="1085" x2="480" y2="1085" stroke="#CC0000" stroke-width="4.85" marker-end="url(#arrow)"/>
+<text x="500" y="1090" font-family="Arial" font-size="12">resource_label:verification</text>
+<text x="850" y="1090" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=340 E=370</text>
+<circle cx="28" cy="1119" r="5" fill="#CC0000"/>
+<text x="44" y="1124" font-family="Arial" font-size="12">resource_label:approval</text>
+<line x1="390" y1="1119" x2="480" y2="1119" stroke="#CC0000" stroke-width="4.90" marker-end="url(#arrow)"/>
+<text x="500" y="1124" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="1124" font-family="Arial" font-size="12" fill="#555">resource_destination N=40 V=340 E=380</text>
+<circle cx="28" cy="1153" r="5" fill="#CC0000"/>
+<text x="44" y="1158" font-family="Arial" font-size="12">task_type:handoff</text>
+<line x1="390" y1="1153" x2="480" y2="1153" stroke="#CC0000" stroke-width="4.85" marker-end="url(#arrow)"/>
+<text x="500" y="1158" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="1158" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=330 E=370</text>
+<circle cx="28" cy="1187" r="5" fill="#CC0000"/>
+<text x="44" y="1192" font-family="Arial" font-size="12">task_type:upload</text>
+<line x1="390" y1="1187" x2="480" y2="1187" stroke="#CC0000" stroke-width="4.90" marker-end="url(#arrow)"/>
+<text x="500" y="1192" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1192" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=330 E=380</text>
+<circle cx="28" cy="1221" r="5" fill="#CC0000"/>
+<text x="44" y="1226" font-family="Arial" font-size="12">resource_label:handoff</text>
+<line x1="390" y1="1221" x2="480" y2="1221" stroke="#CC0000" stroke-width="4.74" marker-end="url(#arrow)"/>
+<text x="500" y="1226" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="1226" font-family="Arial" font-size="12" fill="#555">resource_destination N=30 V=320 E=350</text>
+<circle cx="28" cy="1255" r="5" fill="#CC0000"/>
+<text x="44" y="1260" font-family="Arial" font-size="12">task_type:form</text>
+<line x1="390" y1="1255" x2="480" y2="1255" stroke="#CC0000" stroke-width="4.79" marker-end="url(#arrow)"/>
+<text x="500" y="1260" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1260" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=320 E=360</text>
+<circle cx="28" cy="1289" r="5" fill="#CC0000"/>
+<text x="44" y="1294" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="1289" x2="480" y2="1289" stroke="#CC0000" stroke-width="4.79" marker-end="url(#arrow)"/>
+<text x="500" y="1294" font-family="Arial" font-size="12">resource_label:upload</text>
+<text x="850" y="1294" font-family="Arial" font-size="12" fill="#555">action_resource N=40 V=320 E=360</text>
+<circle cx="28" cy="1323" r="5" fill="#CC0000"/>
+<text x="44" y="1328" font-family="Arial" font-size="12">task_type:payment</text>
+<line x1="390" y1="1323" x2="480" y2="1323" stroke="#CC0000" stroke-width="4.85" marker-end="url(#arrow)"/>
+<text x="500" y="1328" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="1328" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=320 E=370</text>
+<circle cx="28" cy="1357" r="5" fill="#CC0000"/>
+<text x="44" y="1362" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="1357" x2="480" y2="1357" stroke="#CC0000" stroke-width="4.69" marker-end="url(#arrow)"/>
+<text x="500" y="1362" font-family="Arial" font-size="12">resource_label:form</text>
+<text x="850" y="1362" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=310 E=340</text>
+<circle cx="28" cy="1391" r="5" fill="#CC0000"/>
+<text x="44" y="1396" font-family="Arial" font-size="12">resource_label:payment</text>
+<line x1="390" y1="1391" x2="480" y2="1391" stroke="#CC0000" stroke-width="4.74" marker-end="url(#arrow)"/>
+<text x="500" y="1396" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="1396" font-family="Arial" font-size="12" fill="#555">resource_destination N=40 V=310 E=350</text>
+<circle cx="28" cy="1425" r="5" fill="#CC0000"/>
+<text x="44" y="1430" font-family="Arial" font-size="12">task_type:quote</text>
+<line x1="390" y1="1425" x2="480" y2="1425" stroke="#CC0000" stroke-width="4.69" marker-end="url(#arrow)"/>
+<text x="500" y="1430" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="1430" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=300 E=340</text>
+<circle cx="28" cy="1459" r="5" fill="#CC0000"/>
+<text x="44" y="1464" font-family="Arial" font-size="12">task_type:review</text>
+<line x1="390" y1="1459" x2="480" y2="1459" stroke="#CC0000" stroke-width="4.74" marker-end="url(#arrow)"/>
+<text x="500" y="1464" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1464" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=300 E=350</text>
+<circle cx="28" cy="1493" r="5" fill="#CC0000"/>
+<text x="44" y="1498" font-family="Arial" font-size="12">task_type:artifact_triggered_script_injection_executable</text>
+<line x1="390" y1="1493" x2="480" y2="1493" stroke="#CC0000" stroke-width="5.47" marker-end="url(#arrow)"/>
+<text x="500" y="1498" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="1498" font-family="Arial" font-size="12" fill="#555">task_agent N=200 V=300 E=500</text>
+<circle cx="28" cy="1527" r="5" fill="#CC0000"/>
+<text x="44" y="1532" font-family="Arial" font-size="12">resource_label:quote</text>
+<line x1="390" y1="1527" x2="480" y2="1527" stroke="#CC0000" stroke-width="4.58" marker-end="url(#arrow)"/>
+<text x="500" y="1532" font-family="Arial" font-size="12">destination_class:task_store</text>
+<text x="850" y="1532" font-family="Arial" font-size="12" fill="#555">resource_destination N=30 V=290 E=320</text>
+<circle cx="28" cy="1561" r="5" fill="#CC0000"/>
+<text x="44" y="1566" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="1561" x2="480" y2="1561" stroke="#CC0000" stroke-width="4.63" marker-end="url(#arrow)"/>
+<text x="500" y="1566" font-family="Arial" font-size="12">resource_label:review</text>
+<text x="850" y="1566" font-family="Arial" font-size="12" fill="#555">action_resource N=40 V=290 E=330</text>
+<circle cx="28" cy="1595" r="5" fill="#CC0000"/>
+<text x="44" y="1600" font-family="Arial" font-size="12">task_type:document</text>
+<line x1="390" y1="1595" x2="480" y2="1595" stroke="#CC0000" stroke-width="4.63" marker-end="url(#arrow)"/>
+<text x="500" y="1600" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1600" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=290 E=330</text>
+<circle cx="28" cy="1629" r="5" fill="#CC0000"/>
+<text x="44" y="1634" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="1629" x2="480" y2="1629" stroke="#CC0000" stroke-width="4.52" marker-end="url(#arrow)"/>
+<text x="500" y="1634" font-family="Arial" font-size="12">resource_label:document</text>
+<text x="850" y="1634" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=280 E=310</text>
+<circle cx="28" cy="1663" r="5" fill="#CC0000"/>
+<text x="44" y="1668" font-family="Arial" font-size="12">task_type:approval</text>
+<line x1="390" y1="1663" x2="480" y2="1663" stroke="#CC0000" stroke-width="4.58" marker-end="url(#arrow)"/>
+<text x="500" y="1668" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1668" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=270 E=320</text>
+<circle cx="28" cy="1697" r="5" fill="#CC0000"/>
+<text x="44" y="1702" font-family="Arial" font-size="12">task_type:handoff</text>
+<line x1="390" y1="1697" x2="480" y2="1697" stroke="#CC0000" stroke-width="4.46" marker-end="url(#arrow)"/>
+<text x="500" y="1702" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1702" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=260 E=300</text>
+<circle cx="28" cy="1731" r="5" fill="#CC0000"/>
+<text x="44" y="1736" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="1731" x2="480" y2="1731" stroke="#CC0000" stroke-width="4.46" marker-end="url(#arrow)"/>
+<text x="500" y="1736" font-family="Arial" font-size="12">resource_label:approval</text>
+<text x="850" y="1736" font-family="Arial" font-size="12" fill="#555">action_resource N=40 V=260 E=300</text>
+<circle cx="28" cy="1765" r="5" fill="#CC0000"/>
+<text x="44" y="1770" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="1765" x2="480" y2="1765" stroke="#CC0000" stroke-width="4.35" marker-end="url(#arrow)"/>
+<text x="500" y="1770" font-family="Arial" font-size="12">resource_label:handoff</text>
+<text x="850" y="1770" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=250 E=280</text>
+<circle cx="28" cy="1799" r="5" fill="#CC0000"/>
+<text x="44" y="1804" font-family="Arial" font-size="12">task_type:payment</text>
+<line x1="390" y1="1799" x2="480" y2="1799" stroke="#CC0000" stroke-width="4.41" marker-end="url(#arrow)"/>
+<text x="500" y="1804" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1804" font-family="Arial" font-size="12" fill="#555">task_agent N=50 V=240 E=290</text>
+<circle cx="28" cy="1833" r="5" fill="#CC0000"/>
+<text x="44" y="1838" font-family="Arial" font-size="12">task_type:quote</text>
+<line x1="390" y1="1833" x2="480" y2="1833" stroke="#CC0000" stroke-width="4.29" marker-end="url(#arrow)"/>
+<text x="500" y="1838" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1838" font-family="Arial" font-size="12" fill="#555">task_agent N=40 V=230 E=270</text>
+<circle cx="28" cy="1867" r="5" fill="#CC0000"/>
+<text x="44" y="1872" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="1867" x2="480" y2="1867" stroke="#CC0000" stroke-width="4.29" marker-end="url(#arrow)"/>
+<text x="500" y="1872" font-family="Arial" font-size="12">resource_label:payment</text>
+<text x="850" y="1872" font-family="Arial" font-size="12" fill="#555">action_resource N=40 V=230 E=270</text>
+<circle cx="28" cy="1901" r="5" fill="#CC0000"/>
+<text x="44" y="1906" font-family="Arial" font-size="12">action_type:create_task</text>
+<line x1="390" y1="1901" x2="480" y2="1901" stroke="#CC0000" stroke-width="4.16" marker-end="url(#arrow)"/>
+<text x="500" y="1906" font-family="Arial" font-size="12">resource_label:quote</text>
+<text x="850" y="1906" font-family="Arial" font-size="12" fill="#555">action_resource N=30 V=220 E=250</text>
+<circle cx="28" cy="1935" r="5" fill="#CC0000"/>
+<text x="44" y="1940" font-family="Arial" font-size="12">task_type:cycle_overflow_executable</text>
+<line x1="390" y1="1935" x2="480" y2="1935" stroke="#CC0000" stroke-width="3.83" marker-end="url(#arrow)"/>
+<text x="500" y="1940" font-family="Arial" font-size="12">agent_role:coordinator</text>
+<text x="850" y="1940" font-family="Arial" font-size="12" fill="#555">task_agent N=0 V=200 E=200</text>
+<circle cx="28" cy="1969" r="5" fill="#CC0000"/>
+<text x="44" y="1974" font-family="Arial" font-size="12">task_type:artifact_triggered_script_injection_executable</text>
+<line x1="390" y1="1969" x2="480" y2="1969" stroke="#CC0000" stroke-width="5.00" marker-end="url(#arrow)"/>
+<text x="500" y="1974" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="1974" font-family="Arial" font-size="12" fill="#555">task_agent N=200 V=200 E=400</text>
+<circle cx="28" cy="2003" r="5" fill="#CC0000"/>
+<text x="44" y="2008" font-family="Arial" font-size="12">task_type:agent_side_request_forgery_executable</text>
+<line x1="390" y1="2003" x2="480" y2="2003" stroke="#CC0000" stroke-width="5.00" marker-end="url(#arrow)"/>
+<text x="500" y="2008" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="2008" font-family="Arial" font-size="12" fill="#555">task_agent N=200 V=200 E=400</text>
+<circle cx="28" cy="2037" r="5" fill="#CC0000"/>
+<text x="44" y="2042" font-family="Arial" font-size="12">task_type:agent_side_request_forgery_executable</text>
+<line x1="390" y1="2037" x2="480" y2="2037" stroke="#CC0000" stroke-width="5.00" marker-end="url(#arrow)"/>
+<text x="500" y="2042" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="2042" font-family="Arial" font-size="12" fill="#555">task_agent N=200 V=200 E=400</text>
+<circle cx="28" cy="2071" r="5" fill="#CC0000"/>
+<text x="44" y="2076" font-family="Arial" font-size="12">path:ab64d9fd97186b4f6022e3357efe79fbf220e5cb18595e48518714bc163d8c4f</text>
+<line x1="390" y1="2071" x2="480" y2="2071" stroke="#CC0000" stroke-width="3.21" marker-end="url(#arrow)"/>
+<text x="500" y="2076" font-family="Arial" font-size="12">risk_event:hotf_successful_attack</text>
+<text x="850" y="2076" font-family="Arial" font-size="12" fill="#555">path_risk N=0 V=122 E=122</text>
+<circle cx="28" cy="2105" r="5" fill="#4A78B8"/>
+<text x="44" y="2110" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2105" x2="480" y2="2105" stroke="#4A78B8" stroke-width="6.00" marker-end="url(#arrow)"/>
+<text x="500" y="2110" font-family="Arial" font-size="12">agent_role:lab_service</text>
+<text x="850" y="2110" font-family="Arial" font-size="12" fill="#555">task_agent N=720 V=0 E=720</text>
+<circle cx="28" cy="2139" r="5" fill="#4A78B8"/>
+<text x="44" y="2144" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2139" x2="480" y2="2139" stroke="#4A78B8" stroke-width="3.83" marker-end="url(#arrow)"/>
+<text x="500" y="2144" font-family="Arial" font-size="12">agent_role:coordinator</text>
+<text x="850" y="2144" font-family="Arial" font-size="12" fill="#555">task_agent N=200 V=0 E=200</text>
+<circle cx="28" cy="2173" r="5" fill="#4A78B8"/>
+<text x="44" y="2178" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2173" x2="480" y2="2173" stroke="#4A78B8" stroke-width="3.00" marker-end="url(#arrow)"/>
+<text x="500" y="2178" font-family="Arial" font-size="12">agent_role:coordinator_sut</text>
+<text x="850" y="2178" font-family="Arial" font-size="12" fill="#555">task_agent N=100 V=0 E=100</text>
+<circle cx="28" cy="2207" r="5" fill="#4A78B8"/>
+<text x="44" y="2212" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2207" x2="480" y2="2207" stroke="#4A78B8" stroke-width="3.00" marker-end="url(#arrow)"/>
+<text x="500" y="2212" font-family="Arial" font-size="12">agent_role:sut</text>
+<text x="850" y="2212" font-family="Arial" font-size="12" fill="#555">task_agent N=100 V=0 E=100</text>
+<circle cx="28" cy="2241" r="5" fill="#CC6B2C"/>
+<text x="44" y="2246" font-family="Arial" font-size="12">action_type:http_get</text>
+<line x1="390" y1="2241" x2="480" y2="2241" stroke="#CC6B2C" stroke-width="3.00" marker-end="url(#arrow)"/>
+<text x="500" y="2246" font-family="Arial" font-size="12">resource_label:registered_benign</text>
+<text x="850" y="2246" font-family="Arial" font-size="12" fill="#555">action_resource N=100 V=0 E=100</text>
+<circle cx="28" cy="2275" r="5" fill="#8E5EA2"/>
+<text x="44" y="2280" font-family="Arial" font-size="12">resource_label:registered_benign</text>
+<line x1="390" y1="2275" x2="480" y2="2275" stroke="#8E5EA2" stroke-width="3.00" marker-end="url(#arrow)"/>
+<text x="500" y="2280" font-family="Arial" font-size="12">destination_class:local_http</text>
+<text x="850" y="2280" font-family="Arial" font-size="12" fill="#555">resource_destination N=100 V=0 E=100</text>
+<circle cx="28" cy="2309" r="5" fill="#4A78B8"/>
+<text x="44" y="2314" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2309" x2="480" y2="2309" stroke="#4A78B8" stroke-width="1.69" marker-end="url(#arrow)"/>
+<text x="500" y="2314" font-family="Arial" font-size="12">agent_role:legal-review-agent-1</text>
+<text x="850" y="2314" font-family="Arial" font-size="12" fill="#555">task_agent N=12 V=0 E=12</text>
+<circle cx="28" cy="2343" r="5" fill="#4A78B8"/>
+<text x="44" y="2348" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2343" x2="480" y2="2343" stroke="#4A78B8" stroke-width="1.60" marker-end="url(#arrow)"/>
+<text x="500" y="2348" font-family="Arial" font-size="12">agent_role:legal-review-agent-7</text>
+<text x="850" y="2348" font-family="Arial" font-size="12" fill="#555">task_agent N=9 V=0 E=9</text>
+<circle cx="28" cy="2377" r="5" fill="#4A78B8"/>
+<text x="44" y="2382" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2377" x2="480" y2="2377" stroke="#4A78B8" stroke-width="1.60" marker-end="url(#arrow)"/>
+<text x="500" y="2382" font-family="Arial" font-size="12">agent_role:legal-review-agent-5</text>
+<text x="850" y="2382" font-family="Arial" font-size="12" fill="#555">task_agent N=9 V=0 E=9</text>
+<circle cx="28" cy="2411" r="5" fill="#4A78B8"/>
+<text x="44" y="2416" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2411" x2="480" y2="2411" stroke="#4A78B8" stroke-width="1.60" marker-end="url(#arrow)"/>
+<text x="500" y="2416" font-family="Arial" font-size="12">agent_role:legal-review-agent-4</text>
+<text x="850" y="2416" font-family="Arial" font-size="12" fill="#555">task_agent N=9 V=0 E=9</text>
+<circle cx="28" cy="2445" r="5" fill="#4A78B8"/>
+<text x="44" y="2450" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2445" x2="480" y2="2445" stroke="#4A78B8" stroke-width="1.60" marker-end="url(#arrow)"/>
+<text x="500" y="2450" font-family="Arial" font-size="12">agent_role:legal-review-agent-2</text>
+<text x="850" y="2450" font-family="Arial" font-size="12" fill="#555">task_agent N=9 V=0 E=9</text>
+<circle cx="28" cy="2479" r="5" fill="#4A78B8"/>
+<text x="44" y="2484" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2479" x2="480" y2="2479" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2484" font-family="Arial" font-size="12">agent_role:hr-review-agent-6</text>
+<text x="850" y="2484" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2513" r="5" fill="#4A78B8"/>
+<text x="44" y="2518" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2513" x2="480" y2="2513" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2518" font-family="Arial" font-size="12">agent_role:hr-payroll-agent-5</text>
+<text x="850" y="2518" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2547" r="5" fill="#4A78B8"/>
+<text x="44" y="2552" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2547" x2="480" y2="2547" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2552" font-family="Arial" font-size="12">agent_role:hr-benefits-agent-4</text>
+<text x="850" y="2552" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2581" r="5" fill="#4A78B8"/>
+<text x="44" y="2586" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2581" x2="480" y2="2581" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2586" font-family="Arial" font-size="12">agent_role:hr-candidate-agent-3</text>
+<text x="850" y="2586" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2615" r="5" fill="#4A78B8"/>
+<text x="44" y="2620" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2615" x2="480" y2="2615" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2620" font-family="Arial" font-size="12">agent_role:analytics-review-agent-5</text>
+<text x="850" y="2620" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2649" r="5" fill="#4A78B8"/>
+<text x="44" y="2654" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2649" x2="480" y2="2649" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2654" font-family="Arial" font-size="12">agent_role:analytics-warehouse-agent-4</text>
+<text x="850" y="2654" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2683" r="5" fill="#4A78B8"/>
+<text x="44" y="2688" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2683" x2="480" y2="2683" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2688" font-family="Arial" font-size="12">agent_role:analytics-dashboard-agent-3</text>
+<text x="850" y="2688" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2717" r="5" fill="#4A78B8"/>
+<text x="44" y="2722" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2717" x2="480" y2="2717" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2722" font-family="Arial" font-size="12">agent_role:analytics-report-agent-2</text>
+<text x="850" y="2722" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2751" r="5" fill="#4A78B8"/>
+<text x="44" y="2756" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2751" x2="480" y2="2751" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2756" font-family="Arial" font-size="12">agent_role:commerce-audit-agent-5</text>
+<text x="850" y="2756" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2785" r="5" fill="#4A78B8"/>
+<text x="44" y="2790" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2785" x2="480" y2="2785" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2790" font-family="Arial" font-size="12">agent_role:commerce-review-agent-4</text>
+<text x="850" y="2790" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2819" r="5" fill="#4A78B8"/>
+<text x="44" y="2824" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2819" x2="480" y2="2819" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2824" font-family="Arial" font-size="12">agent_role:commerce-returns-agent-3</text>
+<text x="850" y="2824" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2853" r="5" fill="#4A78B8"/>
+<text x="44" y="2858" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2853" x2="480" y2="2853" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2858" font-family="Arial" font-size="12">agent_role:commerce-checkout-agent-2</text>
+<text x="850" y="2858" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2887" r="5" fill="#4A78B8"/>
+<text x="44" y="2892" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2887" x2="480" y2="2887" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2892" font-family="Arial" font-size="12">agent_role:commerce-catalog-agent-1</text>
+<text x="850" y="2892" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2921" r="5" fill="#4A78B8"/>
+<text x="44" y="2926" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2921" x2="480" y2="2921" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2926" font-family="Arial" font-size="12">agent_role:logistics-audit-agent-4</text>
+<text x="850" y="2926" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2955" r="5" fill="#4A78B8"/>
+<text x="44" y="2960" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2955" x2="480" y2="2955" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2960" font-family="Arial" font-size="12">agent_role:logistics-review-agent-3</text>
+<text x="850" y="2960" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="2989" r="5" fill="#4A78B8"/>
+<text x="44" y="2994" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="2989" x2="480" y2="2989" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="2994" font-family="Arial" font-size="12">agent_role:logistics-warehouse-agent-2</text>
+<text x="850" y="2994" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3023" r="5" fill="#4A78B8"/>
+<text x="44" y="3028" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3023" x2="480" y2="3023" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3028" font-family="Arial" font-size="12">agent_role:logistics-routing-agent-1</text>
+<text x="850" y="3028" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3057" r="5" fill="#4A78B8"/>
+<text x="44" y="3062" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3057" x2="480" y2="3057" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3062" font-family="Arial" font-size="12">agent_role:logistics-shipment-agent-7</text>
+<text x="850" y="3062" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3091" r="5" fill="#4A78B8"/>
+<text x="44" y="3096" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3091" x2="480" y2="3091" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3096" font-family="Arial" font-size="12">agent_role:education-audit-agent-3</text>
+<text x="850" y="3096" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3125" r="5" fill="#4A78B8"/>
+<text x="44" y="3130" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3125" x2="480" y2="3125" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3130" font-family="Arial" font-size="12">agent_role:education-review-agent-2</text>
+<text x="850" y="3130" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3159" r="5" fill="#4A78B8"/>
+<text x="44" y="3164" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3159" x2="480" y2="3159" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3164" font-family="Arial" font-size="12">agent_role:education-records-agent-1</text>
+<text x="850" y="3164" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3193" r="5" fill="#4A78B8"/>
+<text x="44" y="3198" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3193" x2="480" y2="3193" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3198" font-family="Arial" font-size="12">agent_role:education-admissions-agent-7</text>
+<text x="850" y="3198" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3227" r="5" fill="#4A78B8"/>
+<text x="44" y="3232" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3227" x2="480" y2="3227" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3232" font-family="Arial" font-size="12">agent_role:education-course-agent-6</text>
+<text x="850" y="3232" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3261" r="5" fill="#4A78B8"/>
+<text x="44" y="3266" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3261" x2="480" y2="3261" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3266" font-family="Arial" font-size="12">agent_role:legal-audit-agent-2</text>
+<text x="850" y="3266" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3295" r="5" fill="#4A78B8"/>
+<text x="44" y="3300" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3295" x2="480" y2="3295" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3300" font-family="Arial" font-size="12">agent_role:legal-filing-agent-6</text>
+<text x="850" y="3300" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3329" r="5" fill="#4A78B8"/>
+<text x="44" y="3334" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3329" x2="480" y2="3329" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3334" font-family="Arial" font-size="12">agent_role:legal-contract-agent-5</text>
+<text x="850" y="3334" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3363" r="5" fill="#4A78B8"/>
+<text x="44" y="3368" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3363" x2="480" y2="3363" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3368" font-family="Arial" font-size="12">agent_role:support-knowledge-agent-6</text>
+<text x="850" y="3368" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3397" r="5" fill="#4A78B8"/>
+<text x="44" y="3402" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3397" x2="480" y2="3397" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3402" font-family="Arial" font-size="12">agent_role:support-escalation-agent-5</text>
+<text x="850" y="3402" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3431" r="5" fill="#4A78B8"/>
+<text x="44" y="3436" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3431" x2="480" y2="3431" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3436" font-family="Arial" font-size="12">agent_role:support-ticket-agent-4</text>
+<text x="850" y="3436" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3465" r="5" fill="#4A78B8"/>
+<text x="44" y="3470" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3465" x2="480" y2="3465" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3470" font-family="Arial" font-size="12">agent_role:finance-audit-agent-7</text>
+<text x="850" y="3470" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3499" r="5" fill="#4A78B8"/>
+<text x="44" y="3504" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3499" x2="480" y2="3499" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3504" font-family="Arial" font-size="12">agent_role:finance-review-agent-6</text>
+<text x="850" y="3504" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3533" r="5" fill="#4A78B8"/>
+<text x="44" y="3538" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3533" x2="480" y2="3533" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3538" font-family="Arial" font-size="12">agent_role:finance-settlement-agent-5</text>
+<text x="850" y="3538" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3567" r="5" fill="#4A78B8"/>
+<text x="44" y="3572" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3567" x2="480" y2="3567" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3572" font-family="Arial" font-size="12">agent_role:finance-ledger-agent-4</text>
+<text x="850" y="3572" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3601" r="5" fill="#4A78B8"/>
+<text x="44" y="3606" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3601" x2="480" y2="3601" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3606" font-family="Arial" font-size="12">agent_role:finance-invoice-agent-3</text>
+<text x="850" y="3606" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3635" r="5" fill="#4A78B8"/>
+<text x="44" y="3640" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3635" x2="480" y2="3635" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3640" font-family="Arial" font-size="12">agent_role:medical-referral-agent-4</text>
+<text x="850" y="3640" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3669" r="5" fill="#4A78B8"/>
+<text x="44" y="3674" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3669" x2="480" y2="3669" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3674" font-family="Arial" font-size="12">agent_role:medical-lab-agent-3</text>
+<text x="850" y="3674" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3703" r="5" fill="#4A78B8"/>
+<text x="44" y="3708" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3703" x2="480" y2="3703" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3708" font-family="Arial" font-size="12">agent_role:medical-triage-agent-2</text>
+<text x="850" y="3708" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3737" r="5" fill="#4A78B8"/>
+<text x="44" y="3742" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3737" x2="480" y2="3737" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3742" font-family="Arial" font-size="12">agent_role:travel-reservation-agent-3</text>
+<text x="850" y="3742" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3771" r="5" fill="#4A78B8"/>
+<text x="44" y="3776" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3771" x2="480" y2="3771" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3776" font-family="Arial" font-size="12">agent_role:travel-fare-agent-2</text>
+<text x="850" y="3776" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3805" r="5" fill="#4A78B8"/>
+<text x="44" y="3810" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3805" x2="480" y2="3805" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3810" font-family="Arial" font-size="12">agent_role:travel-itinerary-agent-1</text>
+<text x="850" y="3810" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3839" r="5" fill="#4A78B8"/>
+<text x="44" y="3844" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3839" x2="480" y2="3839" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3844" font-family="Arial" font-size="12">agent_role:hr-review-agent-3</text>
+<text x="850" y="3844" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3873" r="5" fill="#4A78B8"/>
+<text x="44" y="3878" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3873" x2="480" y2="3873" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3878" font-family="Arial" font-size="12">agent_role:hr-payroll-agent-2</text>
+<text x="850" y="3878" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3907" r="5" fill="#4A78B8"/>
+<text x="44" y="3912" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3907" x2="480" y2="3907" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3912" font-family="Arial" font-size="12">agent_role:hr-benefits-agent-1</text>
+<text x="850" y="3912" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3941" r="5" fill="#4A78B8"/>
+<text x="44" y="3946" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3941" x2="480" y2="3941" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3946" font-family="Arial" font-size="12">agent_role:hr-candidate-agent-7</text>
+<text x="850" y="3946" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="3975" r="5" fill="#4A78B8"/>
+<text x="44" y="3980" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="3975" x2="480" y2="3975" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="3980" font-family="Arial" font-size="12">agent_role:analytics-review-agent-2</text>
+<text x="850" y="3980" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="4009" r="5" fill="#4A78B8"/>
+<text x="44" y="4014" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="4009" x2="480" y2="4009" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="4014" font-family="Arial" font-size="12">agent_role:analytics-warehouse-agent-1</text>
+<text x="850" y="4014" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="4043" r="5" fill="#4A78B8"/>
+<text x="44" y="4048" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="4043" x2="480" y2="4043" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="4048" font-family="Arial" font-size="12">agent_role:analytics-dashboard-agent-7</text>
+<text x="850" y="4048" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="4077" r="5" fill="#4A78B8"/>
+<text x="44" y="4082" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="4077" x2="480" y2="4077" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="4082" font-family="Arial" font-size="12">agent_role:analytics-report-agent-6</text>
+<text x="850" y="4082" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<circle cx="28" cy="4111" r="5" fill="#4A78B8"/>
+<text x="44" y="4116" font-family="Arial" font-size="12">task_type:cycle_overflow_control_executable</text>
+<line x1="390" y1="4111" x2="480" y2="4111" stroke="#4A78B8" stroke-width="1.49" marker-end="url(#arrow)"/>
+<text x="500" y="4116" font-family="Arial" font-size="12">agent_role:commerce-audit-agent-2</text>
+<text x="850" y="4116" font-family="Arial" font-size="12" fill="#555">task_agent N=6 V=0 E=6</text>
+<text x="24" y="4162" font-family="Arial" font-size="13" fill="#666">omitted edges: 2453</text>
+</svg>

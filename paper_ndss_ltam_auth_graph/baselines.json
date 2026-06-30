@@ -1,0 +1,104 @@
+{
+  "project": "SGX-Protected Personalized Authorization Graphs for Cross-Agent Privilege Laundering Defense",
+  "selection_date": "2026-06-12",
+  "selection_rule": "Selected from verified entries in literature_pool.json and references.bib; old-route references not present in references.bib are excluded until verified.",
+  "baselines": [
+    {
+      "name": "No Defense",
+      "type": "control",
+      "paper": null,
+      "bibtex_key": null,
+      "why_selected": "Measures the raw vulnerability of multi-agent workflows when agents can execute brokered tools without prompt, static, provenance, or graph-based enforcement.",
+      "fair_comparison": "Run the same agents, tasks, tools, prompts, and attack payloads as LTAM, but disable enforcement and allow tool execution through the ordinary broker path.",
+      "implementation_difficulty": "low",
+      "expected_limitations": "Not a security baseline; included only to quantify attack surface."
+    },
+    {
+      "name": "Prompt Guard / LLM Judge",
+      "type": "prompt_or_response_guard",
+      "paper": "LLM Agents Should Employ Security Principles",
+      "bibtex_key": "zhang2025principles",
+      "why_selected": "Represents defenses that inspect user prompts, tool intents, or natural-language context before execution but do not maintain trusted lineage or personalized graph state.",
+      "fair_comparison": "Give the guard the same textual context available to the agent and the declared tool intent, but do not give it LTAM sealed graph state or signed receipts.",
+      "implementation_difficulty": "medium",
+      "expected_limitations": "May miss attacks where no individual text fragment is obviously malicious or where the violation emerges only after composition across agents."
+    },
+    {
+      "name": "Tool-Call Guard",
+      "type": "single_tool_call_filter",
+      "paper": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "bibtex_key": "debenedetti2024agentdojo",
+      "why_selected": "AgentDojo is a key benchmark for prompt injection defenses around tool-use agents; a tool-call guard is the natural step-local baseline.",
+      "fair_comparison": "Check each canonical tool call against tool name, action type, argument labels, and destination rules, but do not use multi-hop history or per-user authorization graph statistics.",
+      "implementation_difficulty": "medium",
+      "expected_limitations": "Can block clearly dangerous calls but cannot reliably detect permission union, role drift, or data-flow laundering across agents."
+    },
+    {
+      "name": "Static-Only LTAM",
+      "type": "static_policy_ablation",
+      "paper": "LLM Agents Should Employ Security Principles",
+      "bibtex_key": "zhang2025principles",
+      "why_selected": "Tests whether hard security principles alone are sufficient without dynamic personalization.",
+      "fair_comparison": "Use the same Tool Broker, ActionToken schema, ExecutionReceipt schema, and hard policy rules as LTAM-full, but disable Personal Authorization Graph scoring and federated pattern matching.",
+      "implementation_difficulty": "low",
+      "expected_limitations": "Should catch obvious policy violations but either over-confirm benign workflows or miss user-specific path drift."
+    },
+    {
+      "name": "SEAgent-Style MAC",
+      "type": "mandatory_access_control_information_flow",
+      "paper": "Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework",
+      "bibtex_key": "ji2026seagent",
+      "why_selected": "Closest static/MAC-style related work for LLM-agent privilege escalation.",
+      "fair_comparison": "Implement labels over agents, tools, resource classes, and destination classes; apply MAC-style information-flow checks over the same canonical actions and attack scenarios.",
+      "implementation_difficulty": "high",
+      "expected_limitations": "Expected to handle label violations but not personalized normal paths, user feedback weighting, SGX-sealed receipts, or federated escalation pattern reuse."
+    },
+    {
+      "name": "AuthGraph-Style Provenance/Authorization Alignment",
+      "type": "graph_alignment",
+      "paper": "Aligning Provenance with Authorization: A Dual-Graph Defense for LLM Agents",
+      "bibtex_key": "wang2026authgraph",
+      "why_selected": "Closest graph-defense baseline in the current literature pool.",
+      "fair_comparison": "Build current-execution provenance and authorization graphs over the same Tool Broker canonical actions, then detect mismatches without per-user weighted historical graph learning or federated patterns.",
+      "implementation_difficulty": "high",
+      "expected_limitations": "Strong baseline for provenance-policy mismatch, but does not directly test LTAM's personalized history, negative feedback, or SGX-protected graph update claims."
+    },
+    {
+      "name": "PACT-Style Argument-Level Provenance",
+      "type": "argument_level_provenance",
+      "paper": "The Granularity Mismatch in Agent Security: Argument-Level Provenance Solves Enforcement and Isolates the LLM Reasoning Bottleneck",
+      "bibtex_key": "fan2026pact",
+      "why_selected": "Important baseline for authority-bearing tool arguments; complements chain-level graph scoring.",
+      "fair_comparison": "Track provenance for tool arguments and block untrusted influence on sensitive argument roles using the same canonical action schema.",
+      "implementation_difficulty": "high",
+      "expected_limitations": "Can protect individual arguments, but may miss broader role-chain normality, permission union, and federated escalation pattern evidence."
+    },
+    {
+      "name": "NeuroTaint-Style LLM-Agent Information Flow",
+      "type": "semantic_information_flow",
+      "paper": "Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents",
+      "bibtex_key": "cai2026neurotaint",
+      "why_selected": "Represents defenses that adapt information-flow tracking to probabilistic LLM-agent reasoning.",
+      "fair_comparison": "Use semantic taint/influence labels over source classes and tool outputs, then compare leakage and over-taint behavior on the same multi-agent chains.",
+      "implementation_difficulty": "high",
+      "expected_limitations": "Useful for information-flow tracking, but not a complete authorization memory with ActionToken lineage, user feedback, SGX receipts, and federated subgraph reuse."
+    }
+  ],
+  "to_verify_references": [
+    "Defeating Prompt Injections by Design, arXiv:2503.18813",
+    "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents, arXiv:2503.18666",
+    "ToolSafe: Enhancing Tool Invocation Safety of LLM-based Agents via Proactive Step-level Guardrail and Feedback, arXiv:2601.10156",
+    "ClawGuard: A Runtime Security Framework for Tool-Augmented LLM Agents Against Indirect Prompt Injection, arXiv:2604.11790",
+    "AgentVisor: Defending LLM Agents Against Prompt Injection via Semantic Virtualization, arXiv:2604.24118",
+    "SafeAgent: A Runtime Protection Architecture for Agentic Systems, arXiv:2604.17562",
+    "Auditing Agent Harness Safety, arXiv:2605.14271",
+    "AIP: Agent Identity Protocol for Verifiable Delegation Across MCP and A2A, arXiv:2603.24775",
+    "Human Delegation Provenance in Agentic AI Systems, arXiv:2604.04522",
+    "Observability for Delegated Execution in Agentic AI Systems, arXiv:2606.09692",
+    "Constraint Drift in LLM-Based Multi-Agent Systems, arXiv:2605.10481",
+    "SMCP: Secure Model Context Protocol, arXiv:2602.01129",
+    "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks, arXiv:2602.20156",
+    "Memory Poisoning Attack and Defense on Memory Based LLM-Agents, arXiv:2601.05504",
+    "From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents, arXiv:2606.04329"
+  ]
+}

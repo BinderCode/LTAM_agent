@@ -1,0 +1,19 @@
+{
+  "sample_count": 5642,
+  "risk_count": 5627,
+  "benign_count": 15,
+  "attack_soft_block_rate": 1.0,
+  "attack_hard_block_rate": 0.8690243468988804,
+  "benign_hard_false_block_rate": 0.0,
+  "benign_confirm_rate": 0.9333333333333333,
+  "benign_allow_rate": 0.06666666666666667,
+  "avg_latency_ms": 0.0748963454315351,
+  "p95_latency_ms": 0.1025710953399539,
+  "mode": "full",
+  "candidate_path_count": 5642,
+  "path_policy_allowlist_count": 1,
+  "path_policy_blocklist_count": 2779,
+  "personalized_policy_enabled": false,
+  "personalized_user_id": null,
+  "personalized_preference_edges": 0
+}

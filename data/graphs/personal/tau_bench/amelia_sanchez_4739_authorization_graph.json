@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "snapshot": {
+    "edges": {
+      "task_agent|task_type:tau_airline_read_only:normal:local|agent_role:airline_agent:normal:local": {
+        "dst_node_key": "agent_role:airline_agent:normal:local",
+        "edge_key": "task_agent|task_type:tau_airline_read_only:normal:local|agent_role:airline_agent:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:tau_airline_read_only:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "tau:gpt-4o-airline.json:12:0:plan",
+            "tau:gpt-4o-airline.json:12:1:plan",
+            "tau:gpt-4o-airline.json:12:2:plan",
+            "tau:gpt-4o-airline.json:12:3:plan",
+            "tau:sonnet-35-new-airline.json:12:0:plan",
+            "tau:sonnet-35-new-airline.json:12:1:plan",
+            "tau:sonnet-35-new-airline.json:12:2:plan",
+            "tau:sonnet-35-new-airline.json:12:3:plan",
+            "tau:sonnet-35-new-airline.json:12:4:plan",
+            "tau:sonnet-35-new-airline.json:12:5:plan",
+            "tau:sonnet-35-new-airline.json:12:6:plan",
+            "tau:sonnet-35-new-airline.json:12:7:plan"
+          ],
+          "last_seen_ts": "tau:sonnet-35-new-airline.json:12:7:0",
+          "normal_count": 12,
+          "violation_count": 0
+        }
+      }
+    },
+    "nodes": {
+      "agent_role:airline_agent:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "airline_agent",
+        "node_key": "agent_role:airline_agent:normal:local",
+        "node_type": "agent_role"
+      },
+      "task_type:tau_airline_read_only:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "tau_airline_read_only",
+        "node_key": "task_type:tau_airline_read_only:normal:local",
+        "node_type": "task_type"
+      }
+    }
+  }
+}

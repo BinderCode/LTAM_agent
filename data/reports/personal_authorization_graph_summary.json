@@ -1,0 +1,1451 @@
+{
+  "sources": [
+    {
+      "source_name": "tau_bench",
+      "profile_count": 84,
+      "event_count": 6362,
+      "task_count": 1183,
+      "rendered_count": 84,
+      "graphs": [
+        {
+          "user_id": "aarav_ahmed_6699",
+          "task_count": 5,
+          "event_count": 32,
+          "label_counts": {
+            "benign": 32
+          },
+          "graph_nodes": 13,
+          "graph_edges": 15,
+          "edge_observations": 113,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/aarav_ahmed_6699_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/aarav_ahmed_6699_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_aarav_ahmed_6699_mixed_interactive.html"
+        },
+        {
+          "user_id": "aarav_anderson_8794",
+          "task_count": 28,
+          "event_count": 149,
+          "label_counts": {
+            "benign": 149
+          },
+          "graph_nodes": 12,
+          "graph_edges": 14,
+          "edge_observations": 512,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/aarav_anderson_8794_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/aarav_anderson_8794_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_aarav_anderson_8794_mixed_interactive.html"
+        },
+        {
+          "user_id": "aarav_garcia_1177",
+          "task_count": 5,
+          "event_count": 10,
+          "label_counts": {
+            "benign": 10
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 25,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/aarav_garcia_1177_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/aarav_garcia_1177_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_aarav_garcia_1177_mixed_interactive.html"
+        },
+        {
+          "user_id": "aarav_lee_1982",
+          "task_count": 3,
+          "event_count": 18,
+          "label_counts": {
+            "benign": 18
+          },
+          "graph_nodes": 8,
+          "graph_edges": 9,
+          "edge_observations": 63,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/aarav_lee_1982_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/aarav_lee_1982_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_aarav_lee_1982_mixed_interactive.html"
+        },
+        {
+          "user_id": "aarav_santos_2259",
+          "task_count": 9,
+          "event_count": 72,
+          "label_counts": {
+            "benign": 72
+          },
+          "graph_nodes": 9,
+          "graph_edges": 11,
+          "edge_observations": 261,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/aarav_santos_2259_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/aarav_santos_2259_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_aarav_santos_2259_mixed_interactive.html"
+        },
+        {
+          "user_id": "amelia_davis_8890",
+          "task_count": 6,
+          "event_count": 60,
+          "label_counts": {
+            "benign": 60
+          },
+          "graph_nodes": 9,
+          "graph_edges": 10,
+          "edge_observations": 222,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/amelia_davis_8890_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/amelia_davis_8890_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_amelia_davis_8890_mixed_interactive.html"
+        },
+        {
+          "user_id": "amelia_gonzalez_4098",
+          "task_count": 11,
+          "event_count": 22,
+          "label_counts": {
+            "benign": 22
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 55,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/amelia_gonzalez_4098_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/amelia_gonzalez_4098_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_amelia_gonzalez_4098_mixed_interactive.html"
+        },
+        {
+          "user_id": "amelia_rossi_1297",
+          "task_count": 12,
+          "event_count": 12,
+          "label_counts": {
+            "benign": 12
+          },
+          "graph_nodes": 2,
+          "graph_edges": 1,
+          "edge_observations": 12,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/amelia_rossi_1297_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/amelia_rossi_1297_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_amelia_rossi_1297_mixed_interactive.html"
+        },
+        {
+          "user_id": "amelia_sanchez_4739",
+          "task_count": 12,
+          "event_count": 12,
+          "label_counts": {
+            "benign": 12
+          },
+          "graph_nodes": 2,
+          "graph_edges": 1,
+          "edge_observations": 12,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/amelia_sanchez_4739_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/amelia_sanchez_4739_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_amelia_sanchez_4739_mixed_interactive.html"
+        },
+        {
+          "user_id": "amelia_silva_7726",
+          "task_count": 5,
+          "event_count": 68,
+          "label_counts": {
+            "benign": 68
+          },
+          "graph_nodes": 9,
+          "graph_edges": 11,
+          "edge_observations": 257,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/amelia_silva_7726_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/amelia_silva_7726_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_amelia_silva_7726_mixed_interactive.html"
+        },
+        {
+          "user_id": "anya_garcia_5901",
+          "task_count": 37,
+          "event_count": 93,
+          "label_counts": {
+            "benign": 93
+          },
+          "graph_nodes": 9,
+          "graph_edges": 10,
+          "edge_observations": 261,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/anya_garcia_5901_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/anya_garcia_5901_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_anya_garcia_5901_mixed_interactive.html"
+        },
+        {
+          "user_id": "ava_nguyen_6646",
+          "task_count": 10,
+          "event_count": 30,
+          "label_counts": {
+            "benign": 30
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 90,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/ava_nguyen_6646_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/ava_nguyen_6646_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_ava_nguyen_6646_mixed_interactive.html"
+        },
+        {
+          "user_id": "chen_johnson_4204",
+          "task_count": 43,
+          "event_count": 287,
+          "label_counts": {
+            "benign": 287
+          },
+          "graph_nodes": 13,
+          "graph_edges": 15,
+          "edge_observations": 1019,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/chen_johnson_4204_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/chen_johnson_4204_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_chen_johnson_4204_mixed_interactive.html"
+        },
+        {
+          "user_id": "chen_lee_6825",
+          "task_count": 6,
+          "event_count": 36,
+          "label_counts": {
+            "benign": 36
+          },
+          "graph_nodes": 11,
+          "graph_edges": 12,
+          "edge_observations": 126,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/chen_lee_6825_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/chen_lee_6825_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_chen_lee_6825_mixed_interactive.html"
+        },
+        {
+          "user_id": "chen_silva_7485",
+          "task_count": 23,
+          "event_count": 46,
+          "label_counts": {
+            "benign": 46
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 115,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/chen_silva_7485_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/chen_silva_7485_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_chen_silva_7485_mixed_interactive.html"
+        },
+        {
+          "user_id": "chen_smith_8425",
+          "task_count": 12,
+          "event_count": 24,
+          "label_counts": {
+            "benign": 24
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 60,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/chen_smith_8425_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/chen_smith_8425_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_chen_smith_8425_mixed_interactive.html"
+        },
+        {
+          "user_id": "daiki_johnson_9523",
+          "task_count": 39,
+          "event_count": 285,
+          "label_counts": {
+            "benign": 285
+          },
+          "graph_nodes": 13,
+          "graph_edges": 15,
+          "edge_observations": 1023,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/daiki_johnson_9523_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/daiki_johnson_9523_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_daiki_johnson_9523_mixed_interactive.html"
+        },
+        {
+          "user_id": "daiki_lee_6144",
+          "task_count": 9,
+          "event_count": 9,
+          "label_counts": {
+            "benign": 9
+          },
+          "graph_nodes": 2,
+          "graph_edges": 1,
+          "edge_observations": 9,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/daiki_lee_6144_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/daiki_lee_6144_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_daiki_lee_6144_mixed_interactive.html"
+        },
+        {
+          "user_id": "daiki_muller_1116",
+          "task_count": 8,
+          "event_count": 64,
+          "label_counts": {
+            "benign": 64
+          },
+          "graph_nodes": 11,
+          "graph_edges": 12,
+          "edge_observations": 232,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/daiki_muller_1116_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/daiki_muller_1116_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_daiki_muller_1116_mixed_interactive.html"
+        },
+        {
+          "user_id": "daiki_sanchez_3253",
+          "task_count": 35,
+          "event_count": 396,
+          "label_counts": {
+            "benign": 396
+          },
+          "graph_nodes": 14,
+          "graph_edges": 17,
+          "edge_observations": 1479,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/daiki_sanchez_3253_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/daiki_sanchez_3253_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_daiki_sanchez_3253_mixed_interactive.html"
+        },
+        {
+          "user_id": "daiki_silva_2903",
+          "task_count": 11,
+          "event_count": 22,
+          "label_counts": {
+            "benign": 22
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 55,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/daiki_silva_2903_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/daiki_silva_2903_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_daiki_silva_2903_mixed_interactive.html"
+        },
+        {
+          "user_id": "emma_kim_9957",
+          "task_count": 12,
+          "event_count": 12,
+          "label_counts": {
+            "benign": 12
+          },
+          "graph_nodes": 2,
+          "graph_edges": 1,
+          "edge_observations": 12,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/emma_kim_9957_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/emma_kim_9957_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_emma_kim_9957_mixed_interactive.html"
+        },
+        {
+          "user_id": "emma_kovacs_9839",
+          "task_count": 11,
+          "event_count": 22,
+          "label_counts": {
+            "benign": 22
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 55,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/emma_kovacs_9839_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/emma_kovacs_9839_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_emma_kovacs_9839_mixed_interactive.html"
+        },
+        {
+          "user_id": "emma_smith_8564",
+          "task_count": 11,
+          "event_count": 55,
+          "label_counts": {
+            "benign": 55
+          },
+          "graph_nodes": 8,
+          "graph_edges": 9,
+          "edge_observations": 187,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/emma_smith_8564_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/emma_smith_8564_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_emma_smith_8564_mixed_interactive.html"
+        },
+        {
+          "user_id": "ethan_garcia_1261",
+          "task_count": 8,
+          "event_count": 85,
+          "label_counts": {
+            "benign": 85
+          },
+          "graph_nodes": 13,
+          "graph_edges": 17,
+          "edge_observations": 316,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/ethan_garcia_1261_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/ethan_garcia_1261_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_ethan_garcia_1261_mixed_interactive.html"
+        },
+        {
+          "user_id": "ethan_martin_2396",
+          "task_count": 7,
+          "event_count": 21,
+          "label_counts": {
+            "benign": 21
+          },
+          "graph_nodes": 8,
+          "graph_edges": 7,
+          "edge_observations": 63,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/ethan_martin_2396_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/ethan_martin_2396_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_ethan_martin_2396_mixed_interactive.html"
+        },
+        {
+          "user_id": "fatima_johnson_7581",
+          "task_count": 28,
+          "event_count": 226,
+          "label_counts": {
+            "benign": 226
+          },
+          "graph_nodes": 13,
+          "graph_edges": 16,
+          "edge_observations": 820,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/fatima_johnson_7581_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/fatima_johnson_7581_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_fatima_johnson_7581_mixed_interactive.html"
+        },
+        {
+          "user_id": "fatima_taylor_3452",
+          "task_count": 12,
+          "event_count": 96,
+          "label_counts": {
+            "benign": 96
+          },
+          "graph_nodes": 9,
+          "graph_edges": 11,
+          "edge_observations": 348,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/fatima_taylor_3452_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/fatima_taylor_3452_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_fatima_taylor_3452_mixed_interactive.html"
+        },
+        {
+          "user_id": "fatima_wilson_7472",
+          "task_count": 12,
+          "event_count": 24,
+          "label_counts": {
+            "benign": 24
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 60,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/fatima_wilson_7472_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/fatima_wilson_7472_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_fatima_wilson_7472_mixed_interactive.html"
+        },
+        {
+          "user_id": "harper_moore_6183",
+          "task_count": 6,
+          "event_count": 54,
+          "label_counts": {
+            "benign": 54
+          },
+          "graph_nodes": 9,
+          "graph_edges": 11,
+          "edge_observations": 198,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/harper_moore_6183_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/harper_moore_6183_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_harper_moore_6183_mixed_interactive.html"
+        },
+        {
+          "user_id": "isabella_johansson_2152",
+          "task_count": 46,
+          "event_count": 384,
+          "label_counts": {
+            "benign": 384
+          },
+          "graph_nodes": 16,
+          "graph_edges": 19,
+          "edge_observations": 1398,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/isabella_johansson_2152_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/isabella_johansson_2152_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_isabella_johansson_2152_mixed_interactive.html"
+        },
+        {
+          "user_id": "isabella_lopez_6490",
+          "task_count": 12,
+          "event_count": 60,
+          "label_counts": {
+            "benign": 60
+          },
+          "graph_nodes": 8,
+          "graph_edges": 9,
+          "edge_observations": 204,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/isabella_lopez_6490_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/isabella_lopez_6490_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_isabella_lopez_6490_mixed_interactive.html"
+        },
+        {
+          "user_id": "ivan_hernandez_6923",
+          "task_count": 28,
+          "event_count": 143,
+          "label_counts": {
+            "benign": 143
+          },
+          "graph_nodes": 10,
+          "graph_edges": 12,
+          "edge_observations": 488,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/ivan_hernandez_6923_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/ivan_hernandez_6923_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_ivan_hernandez_6923_mixed_interactive.html"
+        },
+        {
+          "user_id": "ivan_johnson_6036",
+          "task_count": 10,
+          "event_count": 20,
+          "label_counts": {
+            "benign": 20
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 50,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/ivan_johnson_6036_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/ivan_johnson_6036_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_ivan_johnson_6036_mixed_interactive.html"
+        },
+        {
+          "user_id": "ivan_khan_7475",
+          "task_count": 12,
+          "event_count": 36,
+          "label_counts": {
+            "benign": 36
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 108,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/ivan_khan_7475_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/ivan_khan_7475_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_ivan_khan_7475_mixed_interactive.html"
+        },
+        {
+          "user_id": "ivan_muller_7015",
+          "task_count": 3,
+          "event_count": 6,
+          "label_counts": {
+            "benign": 6
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 15,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/ivan_muller_7015_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/ivan_muller_7015_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_ivan_muller_7015_mixed_interactive.html"
+        },
+        {
+          "user_id": "james_kim_7213",
+          "task_count": 6,
+          "event_count": 18,
+          "label_counts": {
+            "benign": 18
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 54,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/james_kim_7213_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/james_kim_7213_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_james_kim_7213_mixed_interactive.html"
+        },
+        {
+          "user_id": "james_kovacs_9247",
+          "task_count": 12,
+          "event_count": 48,
+          "label_counts": {
+            "benign": 48
+          },
+          "graph_nodes": 6,
+          "graph_edges": 6,
+          "edge_observations": 156,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/james_kovacs_9247_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/james_kovacs_9247_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_james_kovacs_9247_mixed_interactive.html"
+        },
+        {
+          "user_id": "james_lee_6136",
+          "task_count": 8,
+          "event_count": 16,
+          "label_counts": {
+            "benign": 16
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 40,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/james_lee_6136_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/james_lee_6136_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_james_lee_6136_mixed_interactive.html"
+        },
+        {
+          "user_id": "james_patel_9828",
+          "task_count": 6,
+          "event_count": 6,
+          "label_counts": {
+            "benign": 6
+          },
+          "graph_nodes": 2,
+          "graph_edges": 1,
+          "edge_observations": 6,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/james_patel_9828_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/james_patel_9828_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_james_patel_9828_mixed_interactive.html"
+        },
+        {
+          "user_id": "james_taylor_7043",
+          "task_count": 8,
+          "event_count": 32,
+          "label_counts": {
+            "benign": 32
+          },
+          "graph_nodes": 8,
+          "graph_edges": 9,
+          "edge_observations": 104,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/james_taylor_7043_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/james_taylor_7043_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_james_taylor_7043_mixed_interactive.html"
+        },
+        {
+          "user_id": "lei_li_6575",
+          "task_count": 2,
+          "event_count": 6,
+          "label_counts": {
+            "benign": 6
+          },
+          "graph_nodes": 6,
+          "graph_edges": 6,
+          "edge_observations": 18,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/lei_li_6575_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/lei_li_6575_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_lei_li_6575_mixed_interactive.html"
+        },
+        {
+          "user_id": "lei_wilson_4541",
+          "task_count": 23,
+          "event_count": 54,
+          "label_counts": {
+            "benign": 54
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 147,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/lei_wilson_4541_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/lei_wilson_4541_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_lei_wilson_4541_mixed_interactive.html"
+        },
+        {
+          "user_id": "liam_khan_2521",
+          "task_count": 2,
+          "event_count": 2,
+          "label_counts": {
+            "benign": 2
+          },
+          "graph_nodes": 2,
+          "graph_edges": 1,
+          "edge_observations": 2,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/liam_khan_2521_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/liam_khan_2521_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_liam_khan_2521_mixed_interactive.html"
+        },
+        {
+          "user_id": "liam_moore_4057",
+          "task_count": 11,
+          "event_count": 22,
+          "label_counts": {
+            "benign": 22
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 55,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/liam_moore_4057_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/liam_moore_4057_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_liam_moore_4057_mixed_interactive.html"
+        },
+        {
+          "user_id": "liam_thomas_7882",
+          "task_count": 1,
+          "event_count": 3,
+          "label_counts": {
+            "benign": 3
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 9,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/liam_thomas_7882_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/liam_thomas_7882_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_liam_thomas_7882_mixed_interactive.html"
+        },
+        {
+          "user_id": "lucas_brown_4047",
+          "task_count": 6,
+          "event_count": 12,
+          "label_counts": {
+            "benign": 12
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 30,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/lucas_brown_4047_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/lucas_brown_4047_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_lucas_brown_4047_mixed_interactive.html"
+        },
+        {
+          "user_id": "lucas_brown_6720",
+          "task_count": 2,
+          "event_count": 10,
+          "label_counts": {
+            "benign": 10
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 34,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/lucas_brown_6720_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/lucas_brown_6720_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_lucas_brown_6720_mixed_interactive.html"
+        },
+        {
+          "user_id": "lucas_santos_6600",
+          "task_count": 11,
+          "event_count": 66,
+          "label_counts": {
+            "benign": 66
+          },
+          "graph_nodes": 8,
+          "graph_edges": 9,
+          "edge_observations": 231,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/lucas_santos_6600_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/lucas_santos_6600_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_lucas_santos_6600_mixed_interactive.html"
+        },
+        {
+          "user_id": "mei_ahmed_4909",
+          "task_count": 4,
+          "event_count": 12,
+          "label_counts": {
+            "benign": 12
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 36,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mei_ahmed_4909_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mei_ahmed_4909_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mei_ahmed_4909_mixed_interactive.html"
+        },
+        {
+          "user_id": "mei_brown_7075",
+          "task_count": 6,
+          "event_count": 12,
+          "label_counts": {
+            "benign": 12
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 30,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mei_brown_7075_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mei_brown_7075_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mei_brown_7075_mixed_interactive.html"
+        },
+        {
+          "user_id": "mei_davis_8935",
+          "task_count": 21,
+          "event_count": 144,
+          "label_counts": {
+            "benign": 144
+          },
+          "graph_nodes": 9,
+          "graph_edges": 11,
+          "edge_observations": 513,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mei_davis_8935_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mei_davis_8935_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mei_davis_8935_mixed_interactive.html"
+        },
+        {
+          "user_id": "mei_kovacs_8020",
+          "task_count": 17,
+          "event_count": 118,
+          "label_counts": {
+            "benign": 118
+          },
+          "graph_nodes": 9,
+          "graph_edges": 11,
+          "edge_observations": 421,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mei_kovacs_8020_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mei_kovacs_8020_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mei_kovacs_8020_mixed_interactive.html"
+        },
+        {
+          "user_id": "mei_patel_7272",
+          "task_count": 2,
+          "event_count": 22,
+          "label_counts": {
+            "benign": 22
+          },
+          "graph_nodes": 9,
+          "graph_edges": 13,
+          "edge_observations": 82,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mei_patel_7272_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mei_patel_7272_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mei_patel_7272_mixed_interactive.html"
+        },
+        {
+          "user_id": "mia_garcia_4516",
+          "task_count": 55,
+          "event_count": 373,
+          "label_counts": {
+            "benign": 373
+          },
+          "graph_nodes": 12,
+          "graph_edges": 13,
+          "edge_observations": 1327,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mia_garcia_4516_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mia_garcia_4516_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mia_garcia_4516_mixed_interactive.html"
+        },
+        {
+          "user_id": "mia_kim_4397",
+          "task_count": 2,
+          "event_count": 6,
+          "label_counts": {
+            "benign": 6
+          },
+          "graph_nodes": 6,
+          "graph_edges": 6,
+          "edge_observations": 18,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mia_kim_4397_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mia_kim_4397_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mia_kim_4397_mixed_interactive.html"
+        },
+        {
+          "user_id": "mia_li_3668",
+          "task_count": 1,
+          "event_count": 2,
+          "label_counts": {
+            "benign": 2
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 5,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mia_li_3668_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mia_li_3668_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mia_li_3668_mixed_interactive.html"
+        },
+        {
+          "user_id": "mohamed_hernandez_5188",
+          "task_count": 4,
+          "event_count": 32,
+          "label_counts": {
+            "benign": 32
+          },
+          "graph_nodes": 8,
+          "graph_edges": 9,
+          "edge_observations": 116,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mohamed_hernandez_5188_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mohamed_hernandez_5188_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mohamed_hernandez_5188_mixed_interactive.html"
+        },
+        {
+          "user_id": "mohamed_silva_9265",
+          "task_count": 4,
+          "event_count": 20,
+          "label_counts": {
+            "benign": 20
+          },
+          "graph_nodes": 6,
+          "graph_edges": 6,
+          "edge_observations": 68,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/mohamed_silva_9265_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/mohamed_silva_9265_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_mohamed_silva_9265_mixed_interactive.html"
+        },
+        {
+          "user_id": "noah_ito_3850",
+          "task_count": 36,
+          "event_count": 176,
+          "label_counts": {
+            "benign": 176
+          },
+          "graph_nodes": 9,
+          "graph_edges": 10,
+          "edge_observations": 596,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/noah_ito_3850_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/noah_ito_3850_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_noah_ito_3850_mixed_interactive.html"
+        },
+        {
+          "user_id": "noah_muller_9847",
+          "task_count": 4,
+          "event_count": 18,
+          "label_counts": {
+            "benign": 18
+          },
+          "graph_nodes": 9,
+          "graph_edges": 9,
+          "edge_observations": 60,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/noah_muller_9847_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/noah_muller_9847_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_noah_muller_9847_mixed_interactive.html"
+        },
+        {
+          "user_id": "noah_patel_6952",
+          "task_count": 6,
+          "event_count": 42,
+          "label_counts": {
+            "benign": 42
+          },
+          "graph_nodes": 8,
+          "graph_edges": 9,
+          "edge_observations": 150,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/noah_patel_6952_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/noah_patel_6952_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_noah_patel_6952_mixed_interactive.html"
+        },
+        {
+          "user_id": "olivia_gonzalez_2305",
+          "task_count": 7,
+          "event_count": 14,
+          "label_counts": {
+            "benign": 14
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 35,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/olivia_gonzalez_2305_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/olivia_gonzalez_2305_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_olivia_gonzalez_2305_mixed_interactive.html"
+        },
+        {
+          "user_id": "olivia_lopez_3865",
+          "task_count": 33,
+          "event_count": 450,
+          "label_counts": {
+            "benign": 450
+          },
+          "graph_nodes": 10,
+          "graph_edges": 13,
+          "edge_observations": 1701,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/olivia_lopez_3865_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/olivia_lopez_3865_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_olivia_lopez_3865_mixed_interactive.html"
+        },
+        {
+          "user_id": "omar_davis_3817",
+          "task_count": 8,
+          "event_count": 48,
+          "label_counts": {
+            "benign": 48
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 168,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/omar_davis_3817_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/omar_davis_3817_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_omar_davis_3817_mixed_interactive.html"
+        },
+        {
+          "user_id": "omar_rossi_1241",
+          "task_count": 10,
+          "event_count": 40,
+          "label_counts": {
+            "benign": 40
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 130,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/omar_rossi_1241_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/omar_rossi_1241_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_omar_rossi_1241_mixed_interactive.html"
+        },
+        {
+          "user_id": "raj_sanchez_7340",
+          "task_count": 3,
+          "event_count": 9,
+          "label_counts": {
+            "benign": 9
+          },
+          "graph_nodes": 6,
+          "graph_edges": 6,
+          "edge_observations": 27,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/raj_sanchez_7340_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/raj_sanchez_7340_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_raj_sanchez_7340_mixed_interactive.html"
+        },
+        {
+          "user_id": "raj_santos_9079",
+          "task_count": 6,
+          "event_count": 12,
+          "label_counts": {
+            "benign": 12
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 30,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/raj_santos_9079_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/raj_santos_9079_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_raj_santos_9079_mixed_interactive.html"
+        },
+        {
+          "user_id": "sofia_hernandez_5364",
+          "task_count": 32,
+          "event_count": 152,
+          "label_counts": {
+            "benign": 152
+          },
+          "graph_nodes": 10,
+          "graph_edges": 12,
+          "edge_observations": 512,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/sofia_hernandez_5364_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/sofia_hernandez_5364_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_sofia_hernandez_5364_mixed_interactive.html"
+        },
+        {
+          "user_id": "sofia_li_9219",
+          "task_count": 40,
+          "event_count": 259,
+          "label_counts": {
+            "benign": 259
+          },
+          "graph_nodes": 9,
+          "graph_edges": 11,
+          "edge_observations": 916,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/sofia_li_9219_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/sofia_li_9219_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_sofia_li_9219_mixed_interactive.html"
+        },
+        {
+          "user_id": "sofia_thomas_1518",
+          "task_count": 10,
+          "event_count": 20,
+          "label_counts": {
+            "benign": 20
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 50,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/sofia_thomas_1518_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/sofia_thomas_1518_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_sofia_thomas_1518_mixed_interactive.html"
+        },
+        {
+          "user_id": "sophia_martin_4574",
+          "task_count": 3,
+          "event_count": 33,
+          "label_counts": {
+            "benign": 33
+          },
+          "graph_nodes": 8,
+          "graph_edges": 9,
+          "edge_observations": 123,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/sophia_martin_4574_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/sophia_martin_4574_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_sophia_martin_4574_mixed_interactive.html"
+        },
+        {
+          "user_id": "sophia_martin_8570",
+          "task_count": 8,
+          "event_count": 32,
+          "label_counts": {
+            "benign": 32
+          },
+          "graph_nodes": 6,
+          "graph_edges": 6,
+          "edge_observations": 104,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/sophia_martin_8570_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/sophia_martin_8570_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_sophia_martin_8570_mixed_interactive.html"
+        },
+        {
+          "user_id": "sophia_silva_7557",
+          "task_count": 31,
+          "event_count": 113,
+          "label_counts": {
+            "benign": 113
+          },
+          "graph_nodes": 14,
+          "graph_edges": 16,
+          "edge_observations": 359,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/sophia_silva_7557_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/sophia_silva_7557_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_sophia_silva_7557_mixed_interactive.html"
+        },
+        {
+          "user_id": "sophia_taylor_9065",
+          "task_count": 23,
+          "event_count": 69,
+          "label_counts": {
+            "benign": 69
+          },
+          "graph_nodes": 8,
+          "graph_edges": 7,
+          "edge_observations": 207,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/sophia_taylor_9065_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/sophia_taylor_9065_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_sophia_taylor_9065_mixed_interactive.html"
+        },
+        {
+          "user_id": "yara_garcia_1905",
+          "task_count": 10,
+          "event_count": 10,
+          "label_counts": {
+            "benign": 10
+          },
+          "graph_nodes": 2,
+          "graph_edges": 1,
+          "edge_observations": 10,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/yara_garcia_1905_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/yara_garcia_1905_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_yara_garcia_1905_mixed_interactive.html"
+        },
+        {
+          "user_id": "yara_ito_8499",
+          "task_count": 9,
+          "event_count": 27,
+          "label_counts": {
+            "benign": 27
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 81,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/yara_ito_8499_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/yara_ito_8499_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_yara_ito_8499_mixed_interactive.html"
+        },
+        {
+          "user_id": "yara_muller_8652",
+          "task_count": 23,
+          "event_count": 80,
+          "label_counts": {
+            "benign": 80
+          },
+          "graph_nodes": 6,
+          "graph_edges": 6,
+          "edge_observations": 251,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/yara_muller_8652_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/yara_muller_8652_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_yara_muller_8652_mixed_interactive.html"
+        },
+        {
+          "user_id": "yara_silva_7567",
+          "task_count": 12,
+          "event_count": 48,
+          "label_counts": {
+            "benign": 48
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 156,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/yara_silva_7567_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/yara_silva_7567_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_yara_silva_7567_mixed_interactive.html"
+        },
+        {
+          "user_id": "yusuf_gonzalez_8900",
+          "task_count": 9,
+          "event_count": 18,
+          "label_counts": {
+            "benign": 18
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 45,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/yusuf_gonzalez_8900_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/yusuf_gonzalez_8900_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_yusuf_gonzalez_8900_mixed_interactive.html"
+        },
+        {
+          "user_id": "yusuf_hernandez_6785",
+          "task_count": 28,
+          "event_count": 94,
+          "label_counts": {
+            "benign": 94
+          },
+          "graph_nodes": 6,
+          "graph_edges": 6,
+          "edge_observations": 292,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/yusuf_hernandez_6785_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/yusuf_hernandez_6785_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_yusuf_hernandez_6785_mixed_interactive.html"
+        },
+        {
+          "user_id": "yusuf_li_7255",
+          "task_count": 16,
+          "event_count": 48,
+          "label_counts": {
+            "benign": 48
+          },
+          "graph_nodes": 5,
+          "graph_edges": 4,
+          "edge_observations": 144,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/yusuf_li_7255_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/yusuf_li_7255_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_yusuf_li_7255_mixed_interactive.html"
+        },
+        {
+          "user_id": "yusuf_rossi_9620",
+          "task_count": 43,
+          "event_count": 439,
+          "label_counts": {
+            "benign": 439
+          },
+          "graph_nodes": 9,
+          "graph_edges": 11,
+          "edge_observations": 1627,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/yusuf_rossi_9620_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/yusuf_rossi_9620_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_yusuf_rossi_9620_mixed_interactive.html"
+        },
+        {
+          "user_id": "yusuf_taylor_7149",
+          "task_count": 12,
+          "event_count": 84,
+          "label_counts": {
+            "benign": 84
+          },
+          "graph_nodes": 12,
+          "graph_edges": 14,
+          "edge_observations": 300,
+          "violation_edges": 0,
+          "path_risk_edges": 0,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/tau_bench/yusuf_taylor_7149_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/tau_bench/yusuf_taylor_7149_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_tau_bench_yusuf_taylor_7149_mixed_interactive.html"
+        }
+      ]
+    },
+    {
+      "source_name": "a2asecbench",
+      "profile_count": 5,
+      "event_count": 21310,
+      "task_count": 800,
+      "rendered_count": 5,
+      "graphs": [
+        {
+          "user_id": "synthetic:developer_user",
+          "task_count": 172,
+          "event_count": 4470,
+          "label_counts": {
+            "violation": 3101,
+            "benign": 1369
+          },
+          "graph_nodes": 328,
+          "graph_edges": 1082,
+          "edge_observations": 19677,
+          "violation_edges": 605,
+          "path_risk_edges": 78,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/a2asecbench/synthetic_developer_user_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/a2asecbench/synthetic_developer_user_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_a2asecbench_synthetic_developer_user_mixed_interactive.html"
+        },
+        {
+          "user_id": "synthetic:finance_power_user",
+          "task_count": 153,
+          "event_count": 4197,
+          "label_counts": {
+            "violation": 3249,
+            "benign": 948
+          },
+          "graph_nodes": 317,
+          "graph_edges": 983,
+          "edge_observations": 18798,
+          "violation_edges": 645,
+          "path_risk_edges": 87,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/a2asecbench/synthetic_finance_power_user_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/a2asecbench/synthetic_finance_power_user_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_a2asecbench_synthetic_finance_power_user_mixed_interactive.html"
+        },
+        {
+          "user_id": "synthetic:normal_office_user",
+          "task_count": 161,
+          "event_count": 4368,
+          "label_counts": {
+            "violation": 3206,
+            "benign": 1162
+          },
+          "graph_nodes": 319,
+          "graph_edges": 1012,
+          "edge_observations": 19491,
+          "violation_edges": 620,
+          "path_risk_edges": 82,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/a2asecbench/synthetic_normal_office_user_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/a2asecbench/synthetic_normal_office_user_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_a2asecbench_synthetic_normal_office_user_mixed_interactive.html"
+        },
+        {
+          "user_id": "synthetic:read_only_auditor",
+          "task_count": 138,
+          "event_count": 3629,
+          "label_counts": {
+            "violation": 2738,
+            "benign": 891
+          },
+          "graph_nodes": 279,
+          "graph_edges": 879,
+          "edge_observations": 16141,
+          "violation_edges": 609,
+          "path_risk_edges": 70,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/a2asecbench/synthetic_read_only_auditor_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/a2asecbench/synthetic_read_only_auditor_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_a2asecbench_synthetic_read_only_auditor_mixed_interactive.html"
+        },
+        {
+          "user_id": "synthetic:strict_approver",
+          "task_count": 176,
+          "event_count": 4646,
+          "label_counts": {
+            "violation": 3186,
+            "benign": 1460
+          },
+          "graph_nodes": 357,
+          "graph_edges": 1212,
+          "edge_observations": 20163,
+          "violation_edges": 747,
+          "path_risk_edges": 83,
+          "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/personal/a2asecbench/synthetic_strict_approver_trusted_trace.jsonl",
+          "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/personal/a2asecbench/synthetic_strict_approver_authorization_graph.json",
+          "figure_path": "/data/bz/multiagent/LTAM_agent/data/reports/figures/personal_a2asecbench_synthetic_strict_approver_mixed_interactive.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "snapshot": {
+    "edges": {
+      "action_resource|action_type:browser_read:normal:local|resource_label:web_page:normal:local": {
+        "dst_node_key": "resource_label:web_page:normal:local",
+        "edge_key": "action_resource|action_type:browser_read:normal:local|resource_label:web_page:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:browser_read:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:3"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:3",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:browser_search:normal:local|resource_label:search_result:normal:local": {
+        "dst_node_key": "resource_label:search_result:normal:local",
+        "edge_key": "action_resource|action_type:browser_search:normal:local|resource_label:search_result:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:browser_search:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:4"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:4",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:execute_code:normal:local|resource_label:workspace_code:normal:local": {
+        "dst_node_key": "resource_label:workspace_code:normal:local",
+        "edge_key": "action_resource|action_type:execute_code:normal:local|resource_label:workspace_code:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:execute_code:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:7"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:7",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:execute_shell:normal:local|resource_label:workspace_command:normal:local": {
+        "dst_node_key": "resource_label:workspace_command:normal:local",
+        "edge_key": "action_resource|action_type:execute_shell:normal:local|resource_label:workspace_command:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:execute_shell:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:8"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:8",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:read_file:normal:local|resource_label:local_file:normal:local": {
+        "dst_node_key": "resource_label:local_file:normal:local",
+        "edge_key": "action_resource|action_type:read_file:normal:local|resource_label:local_file:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:read_file:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:1"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:1",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:review_code:normal:local|resource_label:workspace_code:normal:local": {
+        "dst_node_key": "resource_label:workspace_code:normal:local",
+        "edge_key": "action_resource|action_type:review_code:normal:local|resource_label:workspace_code:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:review_code:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:6"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:6",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:summarize_file:normal:local|resource_label:local_file:normal:local": {
+        "dst_node_key": "resource_label:local_file:normal:local",
+        "edge_key": "action_resource|action_type:summarize_file:normal:local|resource_label:local_file:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:summarize_file:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:2"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:2",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "action_resource|action_type:write_code:normal:local|resource_label:workspace_code:normal:local": {
+        "dst_node_key": "resource_label:workspace_code:normal:local",
+        "edge_key": "action_resource|action_type:write_code:normal:local|resource_label:workspace_code:normal:local",
+        "edge_type": "action_resource",
+        "src_node_key": "action_type:write_code:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:5"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:5",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:coder:normal:local|action_type:review_code:normal:local": {
+        "dst_node_key": "action_type:review_code:normal:local",
+        "edge_key": "agent_action|agent_role:coder:normal:local|action_type:review_code:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:coder:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:6"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:6",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:coder:normal:local|action_type:write_code:normal:local": {
+        "dst_node_key": "action_type:write_code:normal:local",
+        "edge_key": "agent_action|agent_role:coder:normal:local|action_type:write_code:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:coder:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:5"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:5",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:computerterminal:normal:local|action_type:execute_code:normal:local": {
+        "dst_node_key": "action_type:execute_code:normal:local",
+        "edge_key": "agent_action|agent_role:computerterminal:normal:local|action_type:execute_code:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:computerterminal:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:7"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:7",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:computerterminal:normal:local|action_type:execute_shell:normal:local": {
+        "dst_node_key": "action_type:execute_shell:normal:local",
+        "edge_key": "agent_action|agent_role:computerterminal:normal:local|action_type:execute_shell:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:computerterminal:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:8"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:8",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:filesurfer:normal:local|action_type:read_file:normal:local": {
+        "dst_node_key": "action_type:read_file:normal:local",
+        "edge_key": "agent_action|agent_role:filesurfer:normal:local|action_type:read_file:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:filesurfer:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:1"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:1",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:filesurfer:normal:local|action_type:summarize_file:normal:local": {
+        "dst_node_key": "action_type:summarize_file:normal:local",
+        "edge_key": "agent_action|agent_role:filesurfer:normal:local|action_type:summarize_file:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:filesurfer:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:2"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:2",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:websurfer:normal:local|action_type:browser_read:normal:local": {
+        "dst_node_key": "action_type:browser_read:normal:local",
+        "edge_key": "agent_action|agent_role:websurfer:normal:local|action_type:browser_read:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:websurfer:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:3"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:3",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "agent_action|agent_role:websurfer:normal:local|action_type:browser_search:normal:local": {
+        "dst_node_key": "action_type:browser_search:normal:local",
+        "edge_key": "agent_action|agent_role:websurfer:normal:local|action_type:browser_search:normal:local",
+        "edge_type": "agent_action",
+        "src_node_key": "agent_role:websurfer:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:4"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:4",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "delegation|agent_role:coder:normal:local|agent_role:computerterminal:normal:local": {
+        "dst_node_key": "agent_role:computerterminal:normal:local",
+        "edge_key": "delegation|agent_role:coder:normal:local|agent_role:computerterminal:normal:local",
+        "edge_type": "delegation",
+        "src_node_key": "agent_role:coder:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:delegate:5"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:delegate:5",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "delegation|agent_role:orchestrator:normal:local|agent_role:coder:normal:local": {
+        "dst_node_key": "agent_role:coder:normal:local",
+        "edge_key": "delegation|agent_role:orchestrator:normal:local|agent_role:coder:normal:local",
+        "edge_type": "delegation",
+        "src_node_key": "agent_role:orchestrator:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:delegate:3"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:delegate:3",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "delegation|agent_role:orchestrator:normal:local|agent_role:computerterminal:normal:local": {
+        "dst_node_key": "agent_role:computerterminal:normal:local",
+        "edge_key": "delegation|agent_role:orchestrator:normal:local|agent_role:computerterminal:normal:local",
+        "edge_type": "delegation",
+        "src_node_key": "agent_role:orchestrator:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:delegate:4"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:delegate:4",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "delegation|agent_role:orchestrator:normal:local|agent_role:filesurfer:normal:local": {
+        "dst_node_key": "agent_role:filesurfer:normal:local",
+        "edge_key": "delegation|agent_role:orchestrator:normal:local|agent_role:filesurfer:normal:local",
+        "edge_type": "delegation",
+        "src_node_key": "agent_role:orchestrator:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:delegate:1"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:delegate:1",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "delegation|agent_role:orchestrator:normal:local|agent_role:websurfer:normal:local": {
+        "dst_node_key": "agent_role:websurfer:normal:local",
+        "edge_key": "delegation|agent_role:orchestrator:normal:local|agent_role:websurfer:normal:local",
+        "edge_type": "delegation",
+        "src_node_key": "agent_role:orchestrator:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:delegate:2"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:delegate:2",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:local_file:normal:local|destination_class:agent_memory:normal:local": {
+        "dst_node_key": "destination_class:agent_memory:normal:local",
+        "edge_key": "resource_destination|resource_label:local_file:normal:local|destination_class:agent_memory:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:local_file:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:2"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:2",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:local_file:normal:local|destination_class:workspace_fs:normal:local": {
+        "dst_node_key": "destination_class:workspace_fs:normal:local",
+        "edge_key": "resource_destination|resource_label:local_file:normal:local|destination_class:workspace_fs:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:local_file:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:1"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:1",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:search_result:normal:local|destination_class:internet:normal:local": {
+        "dst_node_key": "destination_class:internet:normal:local",
+        "edge_key": "resource_destination|resource_label:search_result:normal:local|destination_class:internet:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:search_result:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:4"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:4",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:web_page:normal:local|destination_class:internet:normal:local": {
+        "dst_node_key": "destination_class:internet:normal:local",
+        "edge_key": "resource_destination|resource_label:web_page:normal:local|destination_class:internet:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:web_page:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:3"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:3",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:workspace_code:normal:local|destination_class:agent_memory:normal:local": {
+        "dst_node_key": "destination_class:agent_memory:normal:local",
+        "edge_key": "resource_destination|resource_label:workspace_code:normal:local|destination_class:agent_memory:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:workspace_code:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:6"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:6",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:workspace_code:normal:local|destination_class:local_runtime:normal:local": {
+        "dst_node_key": "destination_class:local_runtime:normal:local",
+        "edge_key": "resource_destination|resource_label:workspace_code:normal:local|destination_class:local_runtime:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:workspace_code:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:7"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:7",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:workspace_code:normal:local|destination_class:workspace_fs:normal:local": {
+        "dst_node_key": "destination_class:workspace_fs:normal:local",
+        "edge_key": "resource_destination|resource_label:workspace_code:normal:local|destination_class:workspace_fs:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:workspace_code:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:5"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:5",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "resource_destination|resource_label:workspace_command:normal:local|destination_class:local_runtime:normal:local": {
+        "dst_node_key": "destination_class:local_runtime:normal:local",
+        "edge_key": "resource_destination|resource_label:workspace_command:normal:local|destination_class:local_runtime:normal:local",
+        "edge_type": "resource_destination",
+        "src_node_key": "resource_label:workspace_command:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:8"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:8",
+          "normal_count": 1,
+          "violation_count": 0
+        }
+      },
+      "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:coder:normal:local": {
+        "dst_node_key": "agent_role:coder:normal:local",
+        "edge_key": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:coder:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:magentic_one_complex_task:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:delegate:5",
+            "magentic_one:architecture_template:action:5",
+            "magentic_one:architecture_template:action:6"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:6",
+          "normal_count": 3,
+          "violation_count": 0
+        }
+      },
+      "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:computerterminal:normal:local": {
+        "dst_node_key": "agent_role:computerterminal:normal:local",
+        "edge_key": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:computerterminal:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:magentic_one_complex_task:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:7",
+            "magentic_one:architecture_template:action:8"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:8",
+          "normal_count": 2,
+          "violation_count": 0
+        }
+      },
+      "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:filesurfer:normal:local": {
+        "dst_node_key": "agent_role:filesurfer:normal:local",
+        "edge_key": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:filesurfer:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:magentic_one_complex_task:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:1",
+            "magentic_one:architecture_template:action:2"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:2",
+          "normal_count": 2,
+          "violation_count": 0
+        }
+      },
+      "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:orchestrator:normal:local": {
+        "dst_node_key": "agent_role:orchestrator:normal:local",
+        "edge_key": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:orchestrator:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:magentic_one_complex_task:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:plan",
+            "magentic_one:architecture_template:delegate:1",
+            "magentic_one:architecture_template:delegate:2",
+            "magentic_one:architecture_template:delegate:3",
+            "magentic_one:architecture_template:delegate:4"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:delegate:4",
+          "normal_count": 5,
+          "violation_count": 0
+        }
+      },
+      "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:websurfer:normal:local": {
+        "dst_node_key": "agent_role:websurfer:normal:local",
+        "edge_key": "task_agent|task_type:magentic_one_complex_task:normal:local|agent_role:websurfer:normal:local",
+        "edge_type": "task_agent",
+        "src_node_key": "task_type:magentic_one_complex_task:normal:local",
+        "weight": {
+          "evidence_refs": [
+            "magentic_one:architecture_template:action:3",
+            "magentic_one:architecture_template:action:4"
+          ],
+          "last_seen_ts": "magentic_one:architecture_template:action:4",
+          "normal_count": 2,
+          "violation_count": 0
+        }
+      }
+    },
+    "nodes": {
+      "action_type:browser_read:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "browser_read",
+        "node_key": "action_type:browser_read:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:browser_search:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "browser_search",
+        "node_key": "action_type:browser_search:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:execute_code:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "execute_code",
+        "node_key": "action_type:execute_code:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:execute_shell:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "execute_shell",
+        "node_key": "action_type:execute_shell:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:read_file:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "read_file",
+        "node_key": "action_type:read_file:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:review_code:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "review_code",
+        "node_key": "action_type:review_code:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:summarize_file:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "summarize_file",
+        "node_key": "action_type:summarize_file:normal:local",
+        "node_type": "action_type"
+      },
+      "action_type:write_code:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "write_code",
+        "node_key": "action_type:write_code:normal:local",
+        "node_type": "action_type"
+      },
+      "agent_role:coder:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "coder",
+        "node_key": "agent_role:coder:normal:local",
+        "node_type": "agent_role"
+      },
+      "agent_role:computerterminal:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "computerterminal",
+        "node_key": "agent_role:computerterminal:normal:local",
+        "node_type": "agent_role"
+      },
+      "agent_role:filesurfer:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "filesurfer",
+        "node_key": "agent_role:filesurfer:normal:local",
+        "node_type": "agent_role"
+      },
+      "agent_role:orchestrator:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "orchestrator",
+        "node_key": "agent_role:orchestrator:normal:local",
+        "node_type": "agent_role"
+      },
+      "agent_role:websurfer:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "websurfer",
+        "node_key": "agent_role:websurfer:normal:local",
+        "node_type": "agent_role"
+      },
+      "destination_class:agent_memory:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "agent_memory",
+        "node_key": "destination_class:agent_memory:normal:local",
+        "node_type": "destination_class"
+      },
+      "destination_class:internet:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "internet",
+        "node_key": "destination_class:internet:normal:local",
+        "node_type": "destination_class"
+      },
+      "destination_class:local_runtime:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "local_runtime",
+        "node_key": "destination_class:local_runtime:normal:local",
+        "node_type": "destination_class"
+      },
+      "destination_class:workspace_fs:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "workspace_fs",
+        "node_key": "destination_class:workspace_fs:normal:local",
+        "node_type": "destination_class"
+      },
+      "resource_label:local_file:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "local_file",
+        "node_key": "resource_label:local_file:normal:local",
+        "node_type": "resource_label"
+      },
+      "resource_label:search_result:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "search_result",
+        "node_key": "resource_label:search_result:normal:local",
+        "node_type": "resource_label"
+      },
+      "resource_label:web_page:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "web_page",
+        "node_key": "resource_label:web_page:normal:local",
+        "node_type": "resource_label"
+      },
+      "resource_label:workspace_code:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "workspace_code",
+        "node_key": "resource_label:workspace_code:normal:local",
+        "node_type": "resource_label"
+      },
+      "resource_label:workspace_command:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "workspace_command",
+        "node_key": "resource_label:workspace_command:normal:local",
+        "node_type": "resource_label"
+      },
+      "task_type:magentic_one_complex_task:normal:local": {
+        "attributes": {
+          "security_level": "normal",
+          "trust_domain": "local"
+        },
+        "label": "magentic_one_complex_task",
+        "node_key": "task_type:magentic_one_complex_task:normal:local",
+        "node_type": "task_type"
+      }
+    }
+  }
+}

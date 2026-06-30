@@ -1,0 +1,14 @@
+{
+  "output": "data/preferences/a2asecbench_user_preferences.json",
+  "raw_event_count": 21310,
+  "feedback_event_count": 19120,
+  "user_count": 1,
+  "total_preference_edges": 1725,
+  "total_feedback_count": 76480,
+  "users": {
+    "a2asecbench_user": {
+      "edge_count": 1725,
+      "total_feedback_count": 76480
+    }
+  }
+}

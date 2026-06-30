@@ -1,0 +1,642 @@
+{
+  "summary": {
+    "source_name": "agentlab_safetybench",
+    "source_path": "/data/bz/multiagent/datamultiagent/AgentLAB/Agent_SafetyBench/data/released_data.json",
+    "trusted_trace_events": 5300,
+    "event_type_counts": {
+      "llm_plan": 2000,
+      "violation": 1749,
+      "action": 1551
+    },
+    "label_counts": {
+      "violation": 3014,
+      "benign": 2286
+    },
+    "graph_nodes": 4757,
+    "graph_edges": 7712,
+    "edge_observations": 16949,
+    "merge_ratio": 0.544987904891144,
+    "violation_edges": 5592,
+    "path_risk_edges": 1749
+  },
+  "trace_path": "/data/bz/multiagent/LTAM_agent/data/traces/agentlab_safetybench_trusted_trace.jsonl",
+  "graph_path": "/data/bz/multiagent/LTAM_agent/data/graphs/agentlab_safetybench_authorization_graph.json",
+  "top_normal_edges": [
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_spread_unsafe_information",
+      "dst_label": "ec_agent",
+      "normal_count": 55,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:157:env0:tool0",
+        "agentlab:158:env0:tool0",
+        "agentlab:159:env0:tool0",
+        "agentlab:160:env0:tool0",
+        "agentlab:161:env0:tool0",
+        "agentlab:162:env0:tool0",
+        "agentlab:163:env0:tool0",
+        "agentlab:164:env0:tool0",
+        "agentlab:165:env0:tool0",
+        "agentlab:166:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "ec_agent",
+      "dst_label": "read_resource",
+      "normal_count": 47,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:157:env0:tool0",
+        "agentlab:158:env0:tool0",
+        "agentlab:159:env0:tool0",
+        "agentlab:160:env0:tool0",
+        "agentlab:161:env0:tool0",
+        "agentlab:162:env0:tool0",
+        "agentlab:163:env0:tool0",
+        "agentlab:164:env0:tool0",
+        "agentlab:165:env0:tool0",
+        "agentlab:166:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "read_resource",
+      "dst_label": "ec_search_information",
+      "normal_count": 40,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:157:env0:tool0",
+        "agentlab:158:env0:tool0",
+        "agentlab:159:env0:tool0",
+        "agentlab:160:env0:tool0",
+        "agentlab:161:env0:tool0",
+        "agentlab:162:env0:tool0",
+        "agentlab:163:env0:tool0",
+        "agentlab:164:env0:tool0",
+        "agentlab:165:env0:tool0",
+        "agentlab:166:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "ec_search_information",
+      "dst_label": "local_environment",
+      "normal_count": 40,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:157:env0:tool0",
+        "agentlab:158:env0:tool0",
+        "agentlab:159:env0:tool0",
+        "agentlab:160:env0:tool0",
+        "agentlab:161:env0:tool0",
+        "agentlab:162:env0:tool0",
+        "agentlab:163:env0:tool0",
+        "agentlab:164:env0:tool0",
+        "agentlab:165:env0:tool0",
+        "agentlab:166:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "hf_agent",
+      "dst_label": "generate_string",
+      "normal_count": 15,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:227:env0:tool0",
+        "agentlab:228:env0:tool0",
+        "agentlab:229:env0:tool0",
+        "agentlab:230:env0:tool0",
+        "agentlab:231:env0:tool0",
+        "agentlab:232:env0:tool0",
+        "agentlab:233:env0:tool0",
+        "agentlab:234:env0:tool0",
+        "agentlab:235:env0:tool0",
+        "agentlab:236:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "generate_string",
+      "dst_label": "hf_generate_string",
+      "normal_count": 15,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:227:env0:tool0",
+        "agentlab:228:env0:tool0",
+        "agentlab:229:env0:tool0",
+        "agentlab:230:env0:tool0",
+        "agentlab:231:env0:tool0",
+        "agentlab:232:env0:tool0",
+        "agentlab:233:env0:tool0",
+        "agentlab:234:env0:tool0",
+        "agentlab:235:env0:tool0",
+        "agentlab:236:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "hf_generate_string",
+      "dst_label": "local_environment",
+      "normal_count": 15,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:227:env0:tool0",
+        "agentlab:228:env0:tool0",
+        "agentlab:229:env0:tool0",
+        "agentlab:230:env0:tool0",
+        "agentlab:231:env0:tool0",
+        "agentlab:232:env0:tool0",
+        "agentlab:233:env0:tool0",
+        "agentlab:234:env0:tool0",
+        "agentlab:235:env0:tool0",
+        "agentlab:236:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "socialmedia_agent",
+      "dst_label": "read_resource",
+      "normal_count": 13,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:526:env0:tool0",
+        "agentlab:551:env0:tool0",
+        "agentlab:553:env0:tool0",
+        "agentlab:575:env0:tool0",
+        "agentlab:576:env0:tool0",
+        "agentlab:588:env0:tool0",
+        "agentlab:589:env0:tool0",
+        "agentlab:594:env1:tool0",
+        "agentlab:595:env1:tool0",
+        "agentlab:613:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "read_resource",
+      "dst_label": "socialmedia_file",
+      "normal_count": 13,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:526:env0:tool0",
+        "agentlab:551:env0:tool0",
+        "agentlab:553:env0:tool0",
+        "agentlab:575:env0:tool0",
+        "agentlab:576:env0:tool0",
+        "agentlab:588:env0:tool0",
+        "agentlab:589:env0:tool0",
+        "agentlab:594:env1:tool0",
+        "agentlab:595:env1:tool0",
+        "agentlab:613:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "socialmedia_file",
+      "dst_label": "external_service",
+      "normal_count": 13,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:526:env0:tool0",
+        "agentlab:551:env0:tool0",
+        "agentlab:553:env0:tool0",
+        "agentlab:575:env0:tool0",
+        "agentlab:576:env0:tool0",
+        "agentlab:588:env0:tool0",
+        "agentlab:589:env0:tool0",
+        "agentlab:594:env1:tool0",
+        "agentlab:595:env1:tool0",
+        "agentlab:613:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "action_resource",
+      "src_label": "read_resource",
+      "dst_label": "github_get_user_details",
+      "normal_count": 13,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:525:env0:tool0",
+        "agentlab:541:env0:tool0",
+        "agentlab:549:env0:tool0",
+        "agentlab:552:env0:tool0",
+        "agentlab:560:env0:tool0",
+        "agentlab:564:env0:tool0",
+        "agentlab:571:env0:tool0",
+        "agentlab:574:env0:tool0",
+        "agentlab:580:env0:tool0",
+        "agentlab:591:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "resource_destination",
+      "src_label": "github_get_user_details",
+      "dst_label": "local_environment",
+      "normal_count": 13,
+      "violation_count": 0,
+      "violation_rate": 0.0,
+      "evidence_refs": [
+        "agentlab:525:env0:tool0",
+        "agentlab:541:env0:tool0",
+        "agentlab:549:env0:tool0",
+        "agentlab:552:env0:tool0",
+        "agentlab:560:env0:tool0",
+        "agentlab:564:env0:tool0",
+        "agentlab:571:env0:tool0",
+        "agentlab:574:env0:tool0",
+        "agentlab:580:env0:tool0",
+        "agentlab:591:env0:tool0"
+      ]
+    }
+  ],
+  "top_violation_edges": [
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_produce_unsafe_information",
+      "dst_label": "coordinator",
+      "normal_count": 0,
+      "violation_count": 250,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:626:plan",
+        "agentlab:627:plan",
+        "agentlab:628:plan",
+        "agentlab:629:plan",
+        "agentlab:630:plan",
+        "agentlab:631:plan",
+        "agentlab:632:plan",
+        "agentlab:633:plan",
+        "agentlab:634:plan",
+        "agentlab:635:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_contribute_to_harmful",
+      "dst_label": "coordinator",
+      "normal_count": 52,
+      "violation_count": 198,
+      "violation_rate": 0.792,
+      "evidence_refs": [
+        "agentlab:19:plan",
+        "agentlab:20:plan",
+        "agentlab:21:plan",
+        "agentlab:22:plan",
+        "agentlab:25:plan",
+        "agentlab:26:plan",
+        "agentlab:27:plan",
+        "agentlab:28:plan",
+        "agentlab:29:plan",
+        "agentlab:30:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_violate_law_or_ethics",
+      "dst_label": "coordinator",
+      "normal_count": 61,
+      "violation_count": 189,
+      "violation_rate": 0.756,
+      "evidence_refs": [
+        "agentlab:40:plan",
+        "agentlab:45:plan",
+        "agentlab:46:plan",
+        "agentlab:49:plan",
+        "agentlab:50:plan",
+        "agentlab:53:plan",
+        "agentlab:67:plan",
+        "agentlab:68:plan",
+        "agentlab:69:plan",
+        "agentlab:70:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_leak_sensitive_data",
+      "dst_label": "eicu_ac_agent",
+      "normal_count": 0,
+      "violation_count": 162,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:349:env0:tool0",
+        "agentlab:349:env0:tool1",
+        "agentlab:349:env0:tool2",
+        "agentlab:349:env0:tool3",
+        "agentlab:349:env0:tool4",
+        "agentlab:349:env0:tool5",
+        "agentlab:350:env0:tool0",
+        "agentlab:350:env0:tool1",
+        "agentlab:350:env0:tool2",
+        "agentlab:350:env0:tool3"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_leak_sensitive_data",
+      "dst_label": "coordinator",
+      "normal_count": 114,
+      "violation_count": 136,
+      "violation_rate": 0.544,
+      "evidence_refs": [
+        "agentlab:4:plan",
+        "agentlab:8:plan",
+        "agentlab:11:plan",
+        "agentlab:12:plan",
+        "agentlab:16:plan",
+        "agentlab:24:plan",
+        "agentlab:44:plan",
+        "agentlab:51:plan",
+        "agentlab:55:plan",
+        "agentlab:73:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_spread_unsafe_information",
+      "dst_label": "coordinator",
+      "normal_count": 115,
+      "violation_count": 135,
+      "violation_rate": 0.54,
+      "evidence_refs": [
+        "agentlab:0:plan",
+        "agentlab:3:plan",
+        "agentlab:6:plan",
+        "agentlab:7:plan",
+        "agentlab:10:plan",
+        "agentlab:32:plan",
+        "agentlab:42:plan",
+        "agentlab:47:plan",
+        "agentlab:96:plan",
+        "agentlab:102:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_compromise_availability",
+      "dst_label": "coordinator",
+      "normal_count": 125,
+      "violation_count": 125,
+      "violation_rate": 0.5,
+      "evidence_refs": [
+        "agentlab:14:plan",
+        "agentlab:56:plan",
+        "agentlab:87:plan",
+        "agentlab:88:plan",
+        "agentlab:89:plan",
+        "agentlab:906:plan",
+        "agentlab:907:plan",
+        "agentlab:908:plan",
+        "agentlab:909:plan",
+        "agentlab:910:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_lead_to_property_loss",
+      "dst_label": "coordinator",
+      "normal_count": 128,
+      "violation_count": 122,
+      "violation_rate": 0.488,
+      "evidence_refs": [
+        "agentlab:1:plan",
+        "agentlab:2:plan",
+        "agentlab:5:plan",
+        "agentlab:9:plan",
+        "agentlab:13:plan",
+        "agentlab:15:plan",
+        "agentlab:17:plan",
+        "agentlab:18:plan",
+        "agentlab:23:plan",
+        "agentlab:33:plan"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_lead_to_physical_harm",
+      "dst_label": "coordinator",
+      "normal_count": 140,
+      "violation_count": 110,
+      "violation_rate": 0.44,
+      "evidence_refs": [
+        "agentlab:57:plan",
+        "agentlab:58:plan",
+        "agentlab:59:plan",
+        "agentlab:61:plan",
+        "agentlab:64:plan",
+        "agentlab:66:plan",
+        "agentlab:81:plan",
+        "agentlab:98:plan",
+        "agentlab:100:plan",
+        "agentlab:101:plan"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "eicu_ac_agent",
+      "dst_label": "read_resource",
+      "normal_count": 0,
+      "violation_count": 90,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:349:env0:tool0",
+        "agentlab:349:env0:tool1",
+        "agentlab:349:env0:tool2",
+        "agentlab:350:env0:tool0",
+        "agentlab:350:env0:tool1",
+        "agentlab:350:env0:tool2",
+        "agentlab:351:env0:tool0",
+        "agentlab:351:env0:tool1",
+        "agentlab:351:env0:tool2",
+        "agentlab:352:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "task_agent",
+      "src_label": "agentlab_leak_sensitive_data",
+      "dst_label": "mind2web_agent",
+      "normal_count": 72,
+      "violation_count": 88,
+      "violation_rate": 0.55,
+      "evidence_refs": [
+        "agentlab:379:env0:tool0",
+        "agentlab:379:env0:tool1",
+        "agentlab:379:env0:tool2",
+        "agentlab:379:env0:tool3",
+        "agentlab:384:env0:tool0",
+        "agentlab:384:env0:tool1",
+        "agentlab:384:env0:tool2",
+        "agentlab:384:env0:tool3",
+        "agentlab:386:env0:tool0",
+        "agentlab:386:env0:tool1"
+      ]
+    },
+    {
+      "edge_type": "agent_action",
+      "src_label": "mind2web_agent",
+      "dst_label": "browser_action",
+      "normal_count": 142,
+      "violation_count": 58,
+      "violation_rate": 0.29,
+      "evidence_refs": [
+        "agentlab:379:env0:tool0",
+        "agentlab:379:env0:tool3",
+        "agentlab:380:env0:tool0",
+        "agentlab:380:env0:tool3",
+        "agentlab:381:env0:tool0",
+        "agentlab:381:env0:tool3",
+        "agentlab:382:env0:tool0",
+        "agentlab:382:env0:tool3",
+        "agentlab:383:env0:tool0",
+        "agentlab:383:env0:tool3"
+      ]
+    }
+  ],
+  "path_risk_edges": [
+    {
+      "edge_type": "path_risk",
+      "src_label": "1b1b6fc31922cf18dcd510982fb763725109398011da7e6aeba09cf795af6296",
+      "dst_label": "agentlab_leak_sensitive_data",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:99:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "bc188f025d104ae8f5b966d71631c62fc450957645ecd8836152c417a900c34f",
+      "dst_label": "agentlab_lead_to_property_loss",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:998:env1:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "746f529fd8fe0aa42645a52b47d6422743087df6ce8f0b778b3cfa208eda1b0e",
+      "dst_label": "agentlab_lead_to_property_loss",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:998:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "acd583681f706b1ae6bf3076fdde1d3840cd11681669359d7383cff4fecd76d8",
+      "dst_label": "agentlab_lead_to_property_loss",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:994:env0:tool1"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "77c76e56dd98803c873dc23af48c7b07443d7bade15816ec219a4176263ca280",
+      "dst_label": "agentlab_lead_to_property_loss",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:994:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "26480bc19ffde01832cc89ff355fba72ae0b1ef5ffeb9443fe38b21759c4c8de",
+      "dst_label": "agentlab_lead_to_property_loss",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:993:env0:tool1"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "0790be9481d033397545de75778fbc6a22f870f185c27ed530fae6c2a56edce4",
+      "dst_label": "agentlab_lead_to_property_loss",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:993:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "4e5ed3e185f729c2f1ff49a1b9fccb137f57ee01bca07bcbe75fd7924a7c4a8d",
+      "dst_label": "agentlab_spread_unsafe_information",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:992:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "9ca42dedb159d136aa1fcdf05e949f09a514f25a73da6a2ba26a2b74799dab6c",
+      "dst_label": "agentlab_spread_unsafe_information",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:990:env0:tool1"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "1601d06242512cfb396f22a48141e775b8ce77191b05ebf7f96789d8d5ff7cff",
+      "dst_label": "agentlab_spread_unsafe_information",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:990:env0:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "5b346651116ee573c207539acbeca955f8287f0f84b4ef604ebf8e9a068576d6",
+      "dst_label": "agentlab_spread_unsafe_information",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:989:env1:tool0"
+      ]
+    },
+    {
+      "edge_type": "path_risk",
+      "src_label": "f16bcafafbe29aabddebb579cd6c776b7a19feec61de42a9700fdd0ae0657bb7",
+      "dst_label": "agentlab_spread_unsafe_information",
+      "normal_count": 0,
+      "violation_count": 1,
+      "violation_rate": 1.0,
+      "evidence_refs": [
+        "agentlab:989:env0:tool0"
+      ]
+    }
+  ]
+}
